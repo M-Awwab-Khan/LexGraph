@@ -16,3 +16,6 @@ data/raw/*
 
 # Derived source excerpts stay local pending publication review.
 data/processed/spike/
+
+# Ingestion output contains source-derived legal text; publication remains pending.
+data/processed/ingest/

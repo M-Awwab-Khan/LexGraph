@@ -1,7 +1,10 @@
 # Step 0 — Historical reconstruction feasibility
 
-**Status:** acquisition and bounded reconstruction experiment completed; human review pending.
-**Date:** 2026-10-10. **Human-verified historical versions: 0.**
+**Status:** bounded experiment completed; owner approved the scoped Tier A/B
+wording/dates and Specs 001/002 on 2026-10-10.
+**Date:** 2026-10-10. Original spike candidates remain unverified. Production
+ingestion derives 25 reviewed Tier A/B versions from the owner approval;
+Tier C remains unverified and excluded from eval.
 The experiment is sufficient to draft Specs 001 and 002. It does not certify full
 article histories, continuous legal operation, or current-text correctness.
 
@@ -224,8 +227,9 @@ failed acquisitions, bounded discovery, operation preconditions, corrupt
 snapshot rejection, required-source stop, latest-acquisition selection by retrieval
 time, and real-candidate provenance plus
 selected separation-period/expiry checks. They establish experiment safeguards,
-not semantic legal verification. No database, production parser, graph invariant
-suite, retrieval, model evaluation, or benchmark result exists.
+not semantic legal verification. Subsequent scoped ingestion and database
+checks are recorded in [validation](../docs/validation.md). Retrieval, model
+evaluation and benchmark results remain unimplemented.
 
 ## Coverage recommendation and review gate
 
@@ -234,12 +238,13 @@ small human-reviewed historical subset: Article 6 and 90 around 2010; Article
 175 plus qualified First Schedule entries across 2015–2019. Article 8's text
 and the Schedule must remain distinct timelines. Broader 1973–1985 coverage is
 more costly because predecessor evidence and operational revival need review.
-The owner has not approved historical scope. Do not market complete current
-coverage or full 1973-to-present temporal correctness from these artifacts.
+The owner approved this proposal with explicit changes: Article 175(1) also
+covers the 2010, 2011 and 2025 changes; the proviso/Schedule chains form Tier B;
+1973/1976/1985 predecessors and Article 8 remain unverified Tier C. The review
+hash-pins existing wording and dates. See [ingestion coverage](../docs/ingestion.md).
+Do not market complete current coverage or full 1973-to-present correctness.
 
-Specs 001 and 002 are **drafts for owner review**, following the handoff's explicit
-first-actions exception to the implementation sequence. Their acceptance criteria
-have not passed. No Spec 003 has been started. Before implementation/verified
-history: owner reviews candidate text and dates, selects coverage, and resolves
-listed discrepancies. Missing-source reconstructions remain stopped. LLM
-provider/budget and publication remain open, without blocking these drafts.
+Specs 001 and 002 are approved. Spec 001 scoped implementation is underway,
+with full-current reconciliation and general parser/operation acceptance still
+pending. No Spec 002 implementation or Spec 003 has started. Missing-source
+reconstructions remain stopped. LLM provider/budget and publication remain open.

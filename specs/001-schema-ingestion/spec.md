@@ -1,8 +1,8 @@
 # Feature Specification: Constitutional schema and ingestion
 
-**Feature Branch:** `001-schema-ingestion` (proposed; not created)
+**Feature Branch:** `001-schema-ingestion`
 **Created:** 2026-10-10
-**Status:** Draft for owner review; implementation and acceptance not started
+**Status:** Owner approved; scoped implementation tested; full acceptance pending
 **Input:** HANDOFF_LexGraphPK.md, constitution 1.0.0, Step 0 findings.
 
 ## User Scenarios & Testing
@@ -158,11 +158,14 @@ ArticleVersion remains a design choice for the plan; mixed overlaps are forbidde
 
 ## Assumptions and open review gates
 
-The four spike samples inform schema; 21 experimental candidates are not approved
-fixtures. Owner must select the historical subset and review exact wording,
-boundaries, source conflicts and suspension/revival treatment. Recommend bounded
-2010 and 2015–2019 windows first. Current display acquisition is complete for the
-linked inventory, while full current-text legal reconciliation remains pending.
-No database provisioned; provider/budget and publication are open. These choices
-do not authorize implementation of later specs. Follow constitution 1.0.0 and
-stop before Spec 003. This draft makes no benchmark or production claims.
+The owner approved both specs and exact reconstructed wording/dates on
+2026-10-10. The hash-pinned review is in `docs/reviews/owner-2026-10-10.json`.
+Tier A: Article 6/90 around the 2010 amendment and Article 175(1) in 2010,
+2011 and 2025. Tier B: Article 175(3) proviso and temporary Schedule entries
+across 2015–2019. Tier C: 1973/1976/1985 predecessors and Article 8 remain
+unverified context and are excluded from evaluation, overriding the general
+wording approval. See `docs/ingestion.md` for exact bounded coverage.
+Postgres + pgvector is running locally. Full primary-edition reconciliation,
+ambiguous clause extraction and broader instrument classification remain
+pending; Spec 001 acceptance is not complete. Spec 002 implementation and
+Spec 003 remain unstarted. Provider/budget and publication remain open.

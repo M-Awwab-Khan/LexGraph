@@ -1,7 +1,8 @@
 # LexGraph-PK
 
 Temporal, citation-constrained constitutional Q&A for Pakistan. The repository
-has a source feasibility experiment and two draft specs; no QA app or graph exists.
+has a local Postgres graph, a tested ingestion pipeline and two approved specs.
+A QA application and evaluation harness have not been built.
 
 Read [handoff](HANDOFF_LexGraphPK.md), [constitution](constitution.md),
 [decisions](docs/decisions.md) and [actual spike findings](spikes/history-reconstruction.md).
@@ -16,22 +17,23 @@ and 308 displayed article identifiers, including lettered/omitted provisions.
 These counts do not establish complete current or historical legal coverage.
 
 The bounded spike generated 21 article text candidates and three events for
-temporary First Schedule entries. **Zero historical versions are human verified.**
+temporary First Schedule entries. The owner approved a bounded Tier A/B subset; ingestion derives **25 reviewed
+versions**. Older predecessors and Article 8 remain unverified context.
 Local review artifacts are in `data/processed/spike/`; raw and derived source files
 are ignored pending publication/licensing review. Conflicting dates, retained
 expired text, incomplete transcriptions and revival dates are documented.
 
 [Spec 001](specs/001-schema-ingestion/spec.md) and
-[Spec 002](specs/002-evaluation/spec.md), with proposed plans/tasks, are drafts for
-owner review. Acceptance has not passed. **Spec 003 has not been started**;
+[Spec 002](specs/002-evaluation/spec.md), are owner-approved. Spec 001 implementation is underway; full acceptance has
+not passed. **Spec 003 has not been started**;
 the handoff requires a report/review stop first. Work one implementation spec at
-a time. LEGAL-UQA, original gold questions, harness, database and model systems
+a time. LEGAL-UQA, original gold questions, harness and model systems
 have not been built/acquired; no benchmark results exist.
 
 The owner selected Postgres + pgvector and Spec Kit. Specify CLI 1.1.3 was
 confirmed in the prior session. Generic command instructions are in
 `.specify/commands/`; automatic Codex slash registration is not configured.
-LLM provider/budget, approved historical coverage and publication remain open.
+LLM provider/budget and publication remain open.
 
 ## Repeat the source experiment
 
@@ -58,10 +60,17 @@ experiment selects the latest retrieved snapshot per URL, records exact hashes
 in every candidate, and leaves all candidates `verified:false`. It is a bounded
 research script, not the production ingester or legal verification procedure.
 
-## Owner review next
+## Run the scoped ingestion
 
-Review the spike's text/date discrepancies and select a historical subset;
-confirm the spec drafts and review candidate wording/boundaries before any
-verified history. Recommended initial history is the 2010 Article 6/90 changes
-and Article 175 plus scoped Schedule entries across 2015–2019. Broader 1973/1985
-and emergency coverage remains uncertified.
+See [ingestion and coverage](docs/ingestion.md) for database setup, normalization,
+review policy and remaining acceptance gaps.
+
+```sh
+python3 -m src.ingest.pipeline
+python3 -m src.ingest.load --migrate
+python3 -m pytest tests/test_source_spike.py tests/test_ingestion.py -q
+```
+
+The loader uses container-local `psql` in `lexgraph-pk-db`, database
+`lexgraph_pk`; no database port is published. Raw and generated text stay ignored.
+Spec 002 implementation waits for Spec 001 acceptance. Spec 003 is unstarted.

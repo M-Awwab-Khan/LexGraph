@@ -80,3 +80,30 @@ metadata, findings and spec drafts. The acquired rights page reserves HTML
 formatting/presentation rights and attributes historical note wording to its
 1986 editor. Publication of HTML, notes or derived datasets remains a separate
 owner/licensing decision; no legal conclusion about redistribution is asserted.
+
+## ADR 010 — Owner-approved tiers and immutable review (2026-10-10)
+
+Record the owner's exact wording/scope approval and pin original candidate text,
+dates and evidence hashes. Derive verified Tier A/B slices only; keep all original
+whole-article predecessor candidates and the Article 8 chain Tier C, unverified
+and excluded from eval. The Tier C instruction limits the general wording
+approval. Approval cannot authorize later edits with different bytes.
+
+## ADR 011 — Bounded amended-text coverage (2026-10-10)
+
+Use explicit coverage windows, not operational legal-force certification. For
+Article 6/90 retain only Apr 18 and Apr 19, 2010 as boundary demo days; these
+coverage limits are not additional legal commencement dates. Article 175(1)
+starts Apr 19, 2010, changes Jan 1, 2011 and Nov 13, 2025, and ends exclusively
+Nov 22, 2025 (the Nov 21 source edition). Keep proviso and Schedule timelines
+independent. Expiry boundaries are exclusive Jan 7, 2017/2019. Nothing certifies
+present-day 2026 text or the abeyance/revival period.
+
+## ADR 012 — Local Postgres and source ambiguity quarantine (2026-10-10)
+
+Use the cached pgvector pg17 image in an isolated Docker container with a named
+volume and no published ports. Run migrations/load through container-local psql.
+Do not silently repair duplicate clause labels in Articles 63, 260 and 274:
+retain whole display text unverified, stop clause extraction and log discrepancies.
+Structural IDs and source hashes are deterministic; two fresh imports and repeat
+imports are compared independently from database run timestamps.
