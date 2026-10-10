@@ -13,3 +13,6 @@ node_modules/
 # Source HTML is retained locally; publication rights are not yet resolved.
 data/raw/*
 !data/raw/.gitkeep
+
+# Derived source excerpts stay local pending publication review.
+data/processed/spike/

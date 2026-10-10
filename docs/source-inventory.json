@@ -1,0 +1,2046 @@
+{
+  "scope": "acquisition metadata only; not ingestion or enactment certification",
+  "snapshot_count": 152,
+  "unique_urls": 152,
+  "total_bytes": 9056198,
+  "same_site_successes": 144,
+  "failures": [
+    {
+      "url": "https://www.pakistani.org/pakistan/constitution/post_03nov07/proclamation_of_emergency_20071103.html",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "pending": [],
+  "part_chapter_pages": 33,
+  "display_identifier_count": 308,
+  "sources": [
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/order5.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/order5.html",
+      "retrieved_at": "2026-10-10T09:33:58.830132+00:00",
+      "sha256": "110ace5dbc6f2e282e99133eaf1cb9d75ac35e7634ead445ab9448c784f40a7e",
+      "size_bytes": 2656,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/amendments/11amendment.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/amendments/11amendment.html",
+      "retrieved_at": "2026-10-10T09:33:27.617535+00:00",
+      "sha256": "763fe09623030946539600f2e28ac743344e970419814464ca45f7f03dcfcb0a",
+      "size_bytes": 8602,
+      "content_type": "text/html",
+      "category": "proposal; index does not classify as enacted",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/part6.ch2.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/part6.ch2.html",
+      "retrieved_at": "2026-10-10T09:33:51.344328+00:00",
+      "sha256": "dd4c7c530c68cc7e5e0ba382434cb850da5b7da8798ffa45d00fe540df36a2aa",
+      "size_bytes": 28750,
+      "content_type": "text/html",
+      "category": "current-display part/chapter",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/annex.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/annex.html",
+      "retrieved_at": "2026-10-10T09:33:36.228729+00:00",
+      "sha256": "9c0882289154793698fad757c27d409ba2f48acb61661d7b46eb8438ea9136c8",
+      "size_bytes": 17119,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/schedules/schedule5.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/schedules/schedule5.html",
+      "retrieved_at": "2026-10-10T09:34:03.126366+00:00",
+      "sha256": "49655e6069896c0e6c77dfedbb7fec4766aad8fc71c8e01965b43fc3dba5dbea",
+      "size_bytes": 28931,
+      "content_type": "text/html",
+      "category": "schedule or preserved historical schedule",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/schedules/schedule2.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/schedules/schedule2.html",
+      "retrieved_at": "2026-10-10T09:34:01.283942+00:00",
+      "sha256": "14ba47cf9e85d138e79477c2c4825026b46c089a6372e28060e3c3d999e4fe8d",
+      "size_bytes": 30121,
+      "content_type": "text/html",
+      "category": "schedule or preserved historical schedule",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/amendments/8amendment.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/amendments/8amendment.html",
+      "retrieved_at": "2026-10-10T09:33:33.120575+00:00",
+      "sha256": "2ae6a88b7c85943230e7e92ebe7bf88a678d5f94bca449bdb0683cbaa3290829",
+      "size_bytes": 28139,
+      "content_type": "text/html",
+      "category": "amendment transcription, proposal, or commentary; enactment must be classified from evidence",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/",
+      "retrieved_at": "2026-10-10T09:31:47.950633+00:00",
+      "sha256": "1f7f9f261d8f9a7c5c662563ff92af8e5c019d934659574dee95198cfdfe3210",
+      "size_bytes": 21479,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/ce11_2000.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/ce11_2000.html",
+      "retrieved_at": "2026-10-10T09:33:57.496490+00:00",
+      "sha256": "ce7470a4531b1e642b195d18eccfe37591b65399050703fcf7c97bc4c11a70e0",
+      "size_bytes": 3155,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/amendments/3amendment.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/amendments/3amendment.html",
+      "retrieved_at": "2026-10-10T09:33:32.010656+00:00",
+      "sha256": "0b58ce11a5fd32254b28f106fb4d2c775d24199f9d9de990600ad5ec819fcf3e",
+      "size_bytes": 16680,
+      "content_type": "text/html",
+      "category": "amendment transcription, proposal, or commentary; enactment must be classified from evidence",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/schedules/schedule7_18amendment_delete.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/schedules/schedule7_18amendment_delete.html",
+      "retrieved_at": "2026-10-10T09:34:03.433652+00:00",
+      "sha256": "2ed4fcc3e8131642fb2e55672ac03aa6dd72cc57bdc4492baa8190342174e068",
+      "size_bytes": 16378,
+      "content_type": "text/html",
+      "category": "schedule or preserved historical schedule",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/orders/po24_1985.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/orders/po24_1985.html",
+      "retrieved_at": "2026-10-10T09:33:41.970363+00:00",
+      "sha256": "694ab93ff488d1f162aae6faa34721902ba5213b9559de4349182560331d836b",
+      "size_bytes": 20719,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://na.gov.pk/uploads/documents/691ec19a6a212_270.pdf",
+      "resolved_url": "https://na.gov.pk/uploads/documents/691ec19a6a212_270.pdf",
+      "retrieved_at": "2026-10-10T09:35:49.397317+00:00",
+      "sha256": "303d09fab0516c1fd723f36f5a401fbab872091fe1b5213a192e172b39b275d1",
+      "size_bytes": 1069582,
+      "content_type": "application/pdf",
+      "category": "official Gazette or consolidated constitution",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/",
+      "retrieved_at": "2026-10-10T09:33:54.738676+00:00",
+      "sha256": "4d33434bb0ef78abd66ff046c0debdb2949b5a15e74dc4a28673a9eb21cec603",
+      "size_bytes": 3752,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/pco_amend_9_1999.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/pco_amend_9_1999.html",
+      "retrieved_at": "2026-10-10T09:33:59.646483+00:00",
+      "sha256": "a3c5b458ba67be3b8ea91564f919165a8e14858d9d0681cd2b9f4c00fa8d9ff4",
+      "size_bytes": 4484,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/part7.ch3A.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/part7.ch3A.html",
+      "retrieved_at": "2026-10-10T09:33:54.218994+00:00",
+      "sha256": "759e66b75ae096c2a89a29dd6c4bcdd1926e4dc2f30a6339b06d2bc17998915a",
+      "size_bytes": 87969,
+      "content_type": "text/html",
+      "category": "current-display part/chapter",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/schedules/schedule1.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/schedules/schedule1.html",
+      "retrieved_at": "2026-10-10T09:34:01.277065+00:00",
+      "sha256": "afdafb081da22c83e10cf3b17b285634d07982dfc8c42ac04dfe60b60f97cb67",
+      "size_bytes": 36430,
+      "content_type": "text/html",
+      "category": "schedule or preserved historical schedule",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/part10.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/part10.html",
+      "retrieved_at": "2026-10-10T09:33:37.308561+00:00",
+      "sha256": "05bcb60e35ca3b99c116e98e6d7e939b3cafdd106fb66ebb9d3a672cf2c96690",
+      "size_bytes": 54076,
+      "content_type": "text/html",
+      "category": "current-display part/chapter",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/musharraf_address_13oct1999.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/musharraf_address_13oct1999.html",
+      "retrieved_at": "2026-10-10T09:33:55.037031+00:00",
+      "sha256": "d5ad9b6d76e6aab21c85463abed7277f461ea8c297a14bc623e46e23cbee7285",
+      "size_bytes": 3931,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/orders/po2_1984.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/orders/po2_1984.html",
+      "retrieved_at": "2026-10-10T09:33:42.958768+00:00",
+      "sha256": "b391a6ebacae5ae167115d6bf78b09622dd6c2a38c8ccfb66a1b1b9131fb027a",
+      "size_bytes": 14220,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.na.gov.pk/uploads/documents/1491974219_713.pdf",
+      "resolved_url": "https://www.na.gov.pk/uploads/documents/1491974219_713.pdf",
+      "retrieved_at": "2026-10-10T09:38:00.035607+00:00",
+      "sha256": "a336b994235d9495f342494df5e61e4b7f5cd74cbd504200290b60578a0a00ac",
+      "size_bytes": 235145,
+      "content_type": "application/pdf",
+      "category": "official Gazette or consolidated constitution",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/part7.ch3.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/part7.ch3.html",
+      "retrieved_at": "2026-10-10T09:33:52.888556+00:00",
+      "sha256": "da262cc26cb95a3e4e49f723c0f31f5423b560f08b44877533d205264dad63e5",
+      "size_bytes": 101529,
+      "content_type": "text/html",
+      "category": "current-display part/chapter",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.na.gov.pk/uploads/documents/1420800195_264.pdf",
+      "resolved_url": "https://www.na.gov.pk/uploads/documents/1420800195_264.pdf",
+      "retrieved_at": "2026-10-10T09:36:30.791501+00:00",
+      "sha256": "44b7d39c986cf3aada7406e3f5aaf98cd3d4294610c1bc26250b2b91779a8b03",
+      "size_bytes": 225145,
+      "content_type": "application/pdf",
+      "category": "official Gazette or consolidated constitution",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/part12.ch7.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/part12.ch7.html",
+      "retrieved_at": "2026-10-10T09:33:47.254202+00:00",
+      "sha256": "84df0898e063ae75fd11325886dca9aa7a6bb10d5a7cbe2c84ab6d916f82b354",
+      "size_bytes": 121329,
+      "content_type": "text/html",
+      "category": "current-display part/chapter",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/part11.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/part11.html",
+      "retrieved_at": "2026-10-10T09:33:44.737418+00:00",
+      "sha256": "cedfd869394f49391c1c166bca20b6b0c053e502ceb2d7534444e3063e8abcea",
+      "size_bytes": 29472,
+      "content_type": "text/html",
+      "category": "current-display part/chapter",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/orders/po1_1980.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/orders/po1_1980.html",
+      "retrieved_at": "2026-10-10T09:33:41.100635+00:00",
+      "sha256": "7ae605573d62fb37c23e4236311a3697dd8ea0412db7a829bd3250e32ae7fb40",
+      "size_bytes": 44650,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/orders/po12_1981.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/orders/po12_1981.html",
+      "retrieved_at": "2026-10-10T09:33:39.266110+00:00",
+      "sha256": "6db6f7d4f707ee47614eb1db08747f79968ffea66d93c3489c04904ad710d8a0",
+      "size_bytes": 14439,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/amendments/4amendment.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/amendments/4amendment.html",
+      "retrieved_at": "2026-10-10T09:33:32.197978+00:00",
+      "sha256": "8a774054634893f7e56bfde041d9aa7b258fff9b1395f18ddb68f648880aaa4c",
+      "size_bytes": 46833,
+      "content_type": "text/html",
+      "category": "amendment transcription, proposal, or commentary; enactment must be classified from evidence",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/ce9_2002.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/ce9_2002.html",
+      "retrieved_at": "2026-10-10T09:33:58.149413+00:00",
+      "sha256": "70c2b2e8e23c15d0fdb94f8771e54e330a77030b7b0dde4143829ea6bcaad3ac",
+      "size_bytes": 6754,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/musharraf_const_revival/lfo.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/musharraf_const_revival/lfo.html",
+      "retrieved_at": "2026-10-10T09:33:35.265931+00:00",
+      "sha256": "d5e3f84ced2d6f9f14c394d8fe30987fcffdfc4b14b7306c74f453d70c849ea7",
+      "size_bytes": 123222,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/orders/po5_1982.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/orders/po5_1982.html",
+      "retrieved_at": "2026-10-10T09:33:43.893949+00:00",
+      "sha256": "152b06a52f7a1f6afa919d3c05edb5f6ba4db40d877e91f7b6641c53385f92f1",
+      "size_bytes": 23882,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/amendments/17amendment.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/amendments/17amendment.html",
+      "retrieved_at": "2026-10-10T09:33:29.437804+00:00",
+      "sha256": "c17052b28901644e3b565b9ff6b80e49313dfa9deea01fc7a13c71fd39590c6a",
+      "size_bytes": 32923,
+      "content_type": "text/html",
+      "category": "amendment transcription, proposal, or commentary; enactment must be classified from evidence",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/part4.ch2.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/part4.ch2.html",
+      "retrieved_at": "2026-10-10T09:33:49.914296+00:00",
+      "sha256": "1add5a9247cf1786f1c9f945e467461c7e085279b5bfc9926af3eb317328980b",
+      "size_bytes": 106146,
+      "content_type": "text/html",
+      "category": "current-display part/chapter",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/ce10_2000.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/ce10_2000.html",
+      "retrieved_at": "2026-10-10T09:33:56.795114+00:00",
+      "sha256": "4cf53b2e7cd6dd6ec5130c96fc125aa3559c05902200c9ee7756181de15a3cfc",
+      "size_bytes": 2980,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/ce9_2000.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/ce9_2000.html",
+      "retrieved_at": "2026-10-10T09:33:58.149022+00:00",
+      "sha256": "b020508fac1cd0a80e87de16cdd22badfec9542eb9d20b797a420fce358f1391",
+      "size_bytes": 2964,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/schedules/schedule3.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/schedules/schedule3.html",
+      "retrieved_at": "2026-10-10T09:34:02.512706+00:00",
+      "sha256": "f4e7a4a9c93d70476e481ac8817e7d43b163ce55e7bb43530ba71f042e3da6b7",
+      "size_bytes": 48933,
+      "content_type": "text/html",
+      "category": "schedule or preserved historical schedule",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/orders/po11_1985.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/orders/po11_1985.html",
+      "retrieved_at": "2026-10-10T09:33:39.051253+00:00",
+      "sha256": "5f9a6f8b0ba3be705bb3b512766afd9663f4d09fb929cc63874ac9d4ab19d3f5",
+      "size_bytes": 16941,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/orders/po5_1981.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/orders/po5_1981.html",
+      "retrieved_at": "2026-10-10T09:33:43.871968+00:00",
+      "sha256": "9aa50f975b3942533a9fe011b0eff371f6dd55fcf164146c6af072ae6a02f9ba",
+      "size_bytes": 16287,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/orders/withdrawal_of_martial_law.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/orders/withdrawal_of_martial_law.html",
+      "retrieved_at": "2026-10-10T09:33:44.509472+00:00",
+      "sha256": "4893c7242d52fc8f3e28d6eb49c0a75e08d3e50673afd4605dc04c5e1a86fd31",
+      "size_bytes": 8569,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/amendments/15amendment_new.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/amendments/15amendment_new.html",
+      "retrieved_at": "2026-10-10T09:33:28.316171+00:00",
+      "sha256": "80bddc565c81dfe3f0631fcbe0177551c1784d6bada1e54e2768d332fb373c6c",
+      "size_bytes": 3688,
+      "content_type": "text/html",
+      "category": "proposal; index does not classify as enacted",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/orders/po4_1980.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/orders/po4_1980.html",
+      "retrieved_at": "2026-10-10T09:33:42.957693+00:00",
+      "sha256": "78b2df14fbd6063a769636755a578258c6efc40ddecfbcba8afb15bd2a8d0809",
+      "size_bytes": 20141,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/orders/pending_proceedings.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/orders/pending_proceedings.html",
+      "retrieved_at": "2026-10-10T09:33:39.070058+00:00",
+      "sha256": "7b49a63a98b44c16c542ee63f638ab276bcc456096520d684d06918ba18c620d",
+      "size_bytes": 19317,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/part3.ch2.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/part3.ch2.html",
+      "retrieved_at": "2026-10-10T09:33:49.516412+00:00",
+      "sha256": "bcdb97325827b24fcf36591576d14f9cf64e5f90f0ed3edf747ca1abc82ea2aa",
+      "size_bytes": 309158,
+      "content_type": "text/html",
+      "category": "current-display part/chapter",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/amendments/15amendment.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/amendments/15amendment.html",
+      "retrieved_at": "2026-10-10T09:33:28.434471+00:00",
+      "sha256": "103c4533801a97a9cd1f0fcf1b43b895de017da18d09d51921c19e57df983085",
+      "size_bytes": 12309,
+      "content_type": "text/html",
+      "category": "proposal; index does not classify as enacted",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/amendments/14amendment.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/amendments/14amendment.html",
+      "retrieved_at": "2026-10-10T09:33:28.385301+00:00",
+      "sha256": "156193d2a58e0067c9e05f711f92aa659b7367ca1960d7ccb0ea9457f4fc9f57",
+      "size_bytes": 11570,
+      "content_type": "text/html",
+      "category": "amendment transcription, proposal, or commentary; enactment must be classified from evidence",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/amendments/20amendment.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/amendments/20amendment.html",
+      "retrieved_at": "2026-10-10T09:33:30.257848+00:00",
+      "sha256": "4a0cb011d55816530a9ab9815ca466abd792b37e6b80ed3b7547e87aa49e7518",
+      "size_bytes": 32099,
+      "content_type": "text/html",
+      "category": "amendment transcription, proposal, or commentary; enactment must be classified from evidence",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/orders/po16_1980.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/orders/po16_1980.html",
+      "retrieved_at": "2026-10-10T09:33:40.930261+00:00",
+      "sha256": "0abf3ae4777a3273e1f742147431db5813945a4e43ee4971f45a55526fc2263b",
+      "size_bytes": 14337,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/part12.ch3.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/part12.ch3.html",
+      "retrieved_at": "2026-10-10T09:33:45.617881+00:00",
+      "sha256": "7bd87355dde450307b07bd111f49f90014c831820bb35000d8f3cbf603871ad5",
+      "size_bytes": 36024,
+      "content_type": "text/html",
+      "category": "current-display part/chapter",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/amendments/16thamendment_Dawn_8Jan1999.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/amendments/16thamendment_Dawn_8Jan1999.html",
+      "retrieved_at": "2026-10-10T09:33:29.231209+00:00",
+      "sha256": "4c3cc9f4c806ee6976f9fa0cbc4d03b96efccbccc60be75f4d902a617750c6af",
+      "size_bytes": 2855,
+      "content_type": "text/html",
+      "category": "amendment transcription, proposal, or commentary; enactment must be classified from evidence",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/part12.ch5.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/part12.ch5.html",
+      "retrieved_at": "2026-10-10T09:33:45.820663+00:00",
+      "sha256": "94abea6c4dc9a541c8001164dac87bf4f7f643ab6809fd462bc113ae241ad24f",
+      "size_bytes": 47741,
+      "content_type": "text/html",
+      "category": "current-display part/chapter",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/part7.ch4.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/part7.ch4.html",
+      "retrieved_at": "2026-10-10T09:33:54.028011+00:00",
+      "sha256": "7c416f36124311151565d00f15cb7bc0ba9598b2e6ea7845e9c2aff2c4ea267c",
+      "size_bytes": 89890,
+      "content_type": "text/html",
+      "category": "current-display part/chapter",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/part5.ch2.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/part5.ch2.html",
+      "retrieved_at": "2026-10-10T09:33:50.427023+00:00",
+      "sha256": "b3cdef3e535118878921a3463f24976450dbe6f8f77d94f780367dc607166825",
+      "size_bytes": 30064,
+      "content_type": "text/html",
+      "category": "current-display part/chapter",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/orders/enforcement_of_constitution_order.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/orders/enforcement_of_constitution_order.html",
+      "retrieved_at": "2026-10-10T09:33:38.199999+00:00",
+      "sha256": "fc20648b93a865112007c600fcbb7c91fb6bf5c285b759b98d2ebd45d8846e7c",
+      "size_bytes": 7294,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/copyright.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/copyright.html",
+      "retrieved_at": "2026-10-10T09:33:34.673799+00:00",
+      "sha256": "03e769e2863e9df4e3a4a8993702ae2b08308a71c5b529b7bc81c9bd63ef2593",
+      "size_bytes": 4775,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/pco_amendment_2000.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/pco_amendment_2000.html",
+      "retrieved_at": "2026-10-10T09:34:00.466140+00:00",
+      "sha256": "016b01ad65c9dabad71945b08065fcaceca584006a78c59e1cf7d656f00642ed",
+      "size_bytes": 1123,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/part12.ch1.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/part12.ch1.html",
+      "retrieved_at": "2026-10-10T09:33:44.716954+00:00",
+      "sha256": "ae91c438bfedce00f66fa5c6692123042fd900c5a7cf0800a7a4c9ef6721b23a",
+      "size_bytes": 20060,
+      "content_type": "text/html",
+      "category": "current-display part/chapter",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/order7.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/order7.html",
+      "retrieved_at": "2026-10-10T09:33:58.829696+00:00",
+      "sha256": "2c91eef13017a3637cc580a1592646d94cfc7237dd1d958f8e4155c4e85f49e1",
+      "size_bytes": 5323,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/part2.ch1.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/part2.ch1.html",
+      "retrieved_at": "2026-10-10T09:33:47.253864+00:00",
+      "sha256": "a78b0ae3c996e3ad7392abaa9c92ce4a0eda0ac460f5afc6ff20f39d38c0b50a",
+      "size_bytes": 74058,
+      "content_type": "text/html",
+      "category": "current-display part/chapter",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/orders/omission_of_212a.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/orders/omission_of_212a.html",
+      "retrieved_at": "2026-10-10T09:33:38.868848+00:00",
+      "sha256": "50354ada3da8a6d76e0115a68dcf374d813e460312bad6bc98f5fe0c7badf153",
+      "size_bytes": 7222,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/orders/po13_1982.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/orders/po13_1982.html",
+      "retrieved_at": "2026-10-10T09:33:40.099171+00:00",
+      "sha256": "98f74340ccc01a2467d9cde1b8a6f2ef88b28d9af98980f85003075f86d5dcd1",
+      "size_bytes": 14620,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/part7.ch1A.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/part7.ch1A.html",
+      "retrieved_at": "2026-10-10T09:33:52.171867+00:00",
+      "sha256": "5ef7a852f1e390913e91afecc566e6fed392ef5e5e10d663f130d96d9004bf04",
+      "size_bytes": 32834,
+      "content_type": "text/html",
+      "category": "current-display part/chapter",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/part7.ch2.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/part7.ch2.html",
+      "retrieved_at": "2026-10-10T09:33:52.620766+00:00",
+      "sha256": "74d47998b155eaa1151876d68496dbaf6846e175a0fe8082ca2da46e4ce375a1",
+      "size_bytes": 80400,
+      "content_type": "text/html",
+      "category": "current-display part/chapter",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.na.gov.pk/uploads/documents/1491460727_515.pdf",
+      "resolved_url": "https://www.na.gov.pk/uploads/documents/1491460727_515.pdf",
+      "retrieved_at": "2026-10-10T09:36:09.041930+00:00",
+      "sha256": "ae72b6fc44d91a6a834425c2d5e161893449c35902e275a90a4fb7a0e4f5aed7",
+      "size_bytes": 94373,
+      "content_type": "application/pdf",
+      "category": "official Gazette or consolidated constitution",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/post_03nov07/pco_1_2007_orig.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/post_03nov07/pco_1_2007_orig.html",
+      "retrieved_at": "2026-10-10T09:33:55.961823+00:00",
+      "sha256": "2baf358d8366d65c6dd52b179d4016d1ef6250301055fb18d93c71a14d033607",
+      "size_bytes": 7074,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/otherdocs/cowasjee_20000709.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/otherdocs/cowasjee_20000709.html",
+      "retrieved_at": "2026-10-10T09:33:36.613852+00:00",
+      "sha256": "715a3f274719deea1f6dfef1f16dabc312730785fe0502323f89b7535984c877",
+      "size_bytes": 7808,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/part7.ch3A_po1_1980_subs.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/part7.ch3A_po1_1980_subs.html",
+      "retrieved_at": "2026-10-10T09:33:56.177945+00:00",
+      "sha256": "ef235a0ab89108f3245dcfe8b6207b2a73e1cc2ba10fc775d7fc2028da97ce5b",
+      "size_bytes": 26721,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/amendments/2amendment.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/amendments/2amendment.html",
+      "retrieved_at": "2026-10-10T09:33:32.011660+00:00",
+      "sha256": "b9119ac871b8b5caf24b898e8fb4b7e7a2edbd1e9e5c7c91177acd6bad95d65f",
+      "size_bytes": 15578,
+      "content_type": "text/html",
+      "category": "amendment transcription, proposal, or commentary; enactment must be classified from evidence",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/proclamation_of_emergency_14oct1999.orig.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/proclamation_of_emergency_14oct1999.orig.html",
+      "retrieved_at": "2026-10-10T09:34:01.087526+00:00",
+      "sha256": "3eda454849049d8bc576eb8489af5fa87eb0e5516a2de43ebda59fdf2e4aff3c",
+      "size_bytes": 2305,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://na.gov.pk/uploads/documents/1491460727_515.pdf",
+      "resolved_url": "https://na.gov.pk/uploads/documents/1491460727_515.pdf",
+      "retrieved_at": "2026-10-10T09:35:44.594427+00:00",
+      "sha256": "ae72b6fc44d91a6a834425c2d5e161893449c35902e275a90a4fb7a0e4f5aed7",
+      "size_bytes": 94373,
+      "content_type": "application/pdf",
+      "category": "official Gazette or consolidated constitution",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/orders/po7_1981.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/orders/po7_1981.html",
+      "retrieved_at": "2026-10-10T09:33:43.910690+00:00",
+      "sha256": "9e4ad771c3a20ecc05b1f6ada6c02cb9a91550529fa5aedfc2b939f4d6433d5a",
+      "size_bytes": 14917,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/orders/continuance.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/orders/continuance.html",
+      "retrieved_at": "2026-10-10T09:33:38.400771+00:00",
+      "sha256": "82daccbaa49b6e00a01a9199e4ec00e926055a6aa0a6e753e92b27407d284a36",
+      "size_bytes": 15020,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/order4.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/order4.html",
+      "retrieved_at": "2026-10-10T09:33:58.825517+00:00",
+      "sha256": "6daaf08c47297c3884b475ff874cb4c3f075932065dd759de472e8216d1bca25",
+      "size_bytes": 4966,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/part12.ch2.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/part12.ch2.html",
+      "retrieved_at": "2026-10-10T09:33:45.625377+00:00",
+      "sha256": "fa8b75aa134f7d42a53edd2924f5cd5fad6ce8e7cdc381ad0733f70404cfb78e",
+      "size_bytes": 34087,
+      "content_type": "text/html",
+      "category": "current-display part/chapter",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/amendments/TheNews_16thAmendment_28July1999.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/amendments/TheNews_16thAmendment_28July1999.html",
+      "retrieved_at": "2026-10-10T09:33:33.956532+00:00",
+      "sha256": "823c4aa4e26b506c6ebbd99690c82c65c52a29f99a675426438cd40736da33e9",
+      "size_bytes": 7531,
+      "content_type": "text/html",
+      "category": "amendment transcription, proposal, or commentary; enactment must be classified from evidence",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/musharraf_const_revival/",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/musharraf_const_revival/",
+      "retrieved_at": "2026-10-10T09:33:34.669748+00:00",
+      "sha256": "c37b9c03043d1d77097c5ba053d1366aafe5a254a7067dcff664919e38291260",
+      "size_bytes": 4104,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/pco1_1999.orig.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/pco1_1999.orig.html",
+      "retrieved_at": "2026-10-10T09:33:59.431629+00:00",
+      "sha256": "9440199fef9d04dd85461bb1e1c26d1e5dfd1c762085eadbd0869fab0510c79e",
+      "size_bytes": 4871,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/amendments/1amendment.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/amendments/1amendment.html",
+      "retrieved_at": "2026-10-10T09:33:30.115729+00:00",
+      "sha256": "aafa374ee68e44997ee93e01ff8930901943be31a99bd4fce878edf5e210fe22",
+      "size_bytes": 31704,
+      "content_type": "text/html",
+      "category": "amendment transcription, proposal, or commentary; enactment must be classified from evidence",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/amendments/21amendment.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/amendments/21amendment.html",
+      "retrieved_at": "2026-10-10T09:33:30.986320+00:00",
+      "sha256": "e37d7d064109d92bceb504f4543194f2545039ecf73f0aa6a7a913c09b4efd05",
+      "size_bytes": 20116,
+      "content_type": "text/html",
+      "category": "amendment transcription, proposal, or commentary; enactment must be classified from evidence",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/post_03nov07/pco_amend_2007.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/post_03nov07/pco_amend_2007.html",
+      "retrieved_at": "2026-10-10T09:33:57.498374+00:00",
+      "sha256": "d771dbf59f1b5a0443ac0507d8606c252fa40726efec726abb2f6e44e3ae7122",
+      "size_bytes": 2979,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/part12.ch4.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/part12.ch4.html",
+      "retrieved_at": "2026-10-10T09:33:45.819471+00:00",
+      "sha256": "8ec27694c23859dba696e2e71f4349f8db48047f44723a7f3ceea3193e5c388f",
+      "size_bytes": 41537,
+      "content_type": "text/html",
+      "category": "current-display part/chapter",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/part6.ch1.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/part6.ch1.html",
+      "retrieved_at": "2026-10-10T09:33:51.341026+00:00",
+      "sha256": "16a7eb0448ff121f2f0dcd45862e703383409248294bf8776ed04c0ef463a8bb",
+      "size_bytes": 38351,
+      "content_type": "text/html",
+      "category": "current-display part/chapter",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/orders/po14_1981.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/orders/po14_1981.html",
+      "retrieved_at": "2026-10-10T09:33:40.882278+00:00",
+      "sha256": "7510a0be5e5e9983a1a73a3ffc8fa74b8d78c1eadb2072b45aba6506bf90719a",
+      "size_bytes": 14504,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/post_03nov07/po7_2007.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/post_03nov07/po7_2007.html",
+      "retrieved_at": "2026-10-10T09:33:56.791748+00:00",
+      "sha256": "a26d0be4777ff21c1e90e6e1e0b09f30e570962ec740c6c52b232b672807a2f7",
+      "size_bytes": 17320,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/orders/po14_1980.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/orders/po14_1980.html",
+      "retrieved_at": "2026-10-10T09:33:40.098162+00:00",
+      "sha256": "831e67984460c0682cf3ea2db610379de80b50cd3409689414a7ad10965c5bc7",
+      "size_bytes": 14621,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/part3.ch3.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/part3.ch3.html",
+      "retrieved_at": "2026-10-10T09:33:48.591424+00:00",
+      "sha256": "5e1e19e59e2be68c875132153942ad0d9d573bd2de74fece1641287849ec9a53",
+      "size_bytes": 74474,
+      "content_type": "text/html",
+      "category": "current-display part/chapter",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/amendments/13amendment.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/amendments/13amendment.html",
+      "retrieved_at": "2026-10-10T09:33:27.713860+00:00",
+      "sha256": "aaba13fdea30e82c67008d8119a35d357da1b7297d0bef6be6dc90405af2f928",
+      "size_bytes": 8940,
+      "content_type": "text/html",
+      "category": "amendment transcription, proposal, or commentary; enactment must be classified from evidence",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/part2.ch2.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/part2.ch2.html",
+      "retrieved_at": "2026-10-10T09:33:46.850351+00:00",
+      "sha256": "20b719044219e0cf4915c5a9c21e3b698f290aff0f6717922bba2469f28bea80",
+      "size_bytes": 31811,
+      "content_type": "text/html",
+      "category": "current-display part/chapter",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/amendments/9amendment.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/amendments/9amendment.html",
+      "retrieved_at": "2026-10-10T09:33:32.934950+00:00",
+      "sha256": "9df0c444bcdf4fe05470cf6ef93fcdffd998d39e86380f9c86d30edabcaf00e5",
+      "size_bytes": 11106,
+      "content_type": "text/html",
+      "category": "proposal; index does not classify as enacted",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/part9.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/part9.html",
+      "retrieved_at": "2026-10-10T09:33:55.036799+00:00",
+      "sha256": "faa32fab2594ac6995de21b4fe7f93a1da72f347f860b4a7b33003802b33aa92",
+      "size_bytes": 30907,
+      "content_type": "text/html",
+      "category": "current-display part/chapter",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.na.gov.pk/uploads/documents/1493112906_562.pdf",
+      "resolved_url": "https://www.na.gov.pk/uploads/documents/1493112906_562.pdf",
+      "retrieved_at": "2026-10-10T09:38:00.679463+00:00",
+      "sha256": "0b01cbbbf8ad8f32d385a942f36279110151666531cfd897ee0a127e967deade",
+      "size_bytes": 722379,
+      "content_type": "application/pdf",
+      "category": "official Gazette or consolidated constitution",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/order8.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/order8.html",
+      "retrieved_at": "2026-10-10T09:33:59.431138+00:00",
+      "sha256": "2f32f4afed317d85b4918bc36a1514342ae5537a222031214e8d218921a6e89e",
+      "size_bytes": 5913,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/ce2_2001.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/ce2_2001.html",
+      "retrieved_at": "2026-10-10T09:33:57.502406+00:00",
+      "sha256": "c41ca93abf7748e0f68f077c5f2759a69bd4075fbb2ac90b1009635ad8ff8053",
+      "size_bytes": 2667,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/proclamation_of_emergency_14oct1999.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/proclamation_of_emergency_14oct1999.html",
+      "retrieved_at": "2026-10-10T09:34:00.467220+00:00",
+      "sha256": "6c7b0d895e9cbe883497d2cc139038f78f55b17fa7af56e395bff54a57f75965",
+      "size_bytes": 3309,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/part8.ch1.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/part8.ch1.html",
+      "retrieved_at": "2026-10-10T09:33:54.023191+00:00",
+      "sha256": "45e2c9b183240e3ccebd3a9d6ea163383f5f16bd83bbaf7a76146647bfeeeafd",
+      "size_bytes": 60905,
+      "content_type": "text/html",
+      "category": "current-display part/chapter",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/ce3_2001.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/ce3_2001.html",
+      "retrieved_at": "2026-10-10T09:33:57.498573+00:00",
+      "sha256": "cd24693d1e65065141d1c6dfb8e87efbc9d34c212d6a7c5785d8062bf46d62be",
+      "size_bytes": 5238,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/orders/po12_1982.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/orders/po12_1982.html",
+      "retrieved_at": "2026-10-10T09:33:40.084472+00:00",
+      "sha256": "e2ebfb3ab2d964bbcf8df9466c81c5e8d1239c36eab05848df228cba2ffa8c4d",
+      "size_bytes": 16980,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/part7.ch1.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/part7.ch1.html",
+      "retrieved_at": "2026-10-10T09:33:52.377527+00:00",
+      "sha256": "8876b51f0dbc964b3f9ec6c7c70dc4e9c6e5e1cb59f80310017b76dcaa002c82",
+      "size_bytes": 82902,
+      "content_type": "text/html",
+      "category": "current-display part/chapter",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/post_03nov07/pco_1_2007.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/post_03nov07/pco_1_2007.html",
+      "retrieved_at": "2026-10-10T09:33:55.962359+00:00",
+      "sha256": "9712a3336553013b3bb4c638431cf09693d2ff313025aaba1a8ed85b282e36db",
+      "size_bytes": 7675,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/orders/po4_1983.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/orders/po4_1983.html",
+      "retrieved_at": "2026-10-10T09:33:42.953429+00:00",
+      "sha256": "0af066e1b76ded41292d9f7a916306d001cbff2311f2277c770dd2ce4a10693d",
+      "size_bytes": 15217,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/orders/po1_1984.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/orders/po1_1984.html",
+      "retrieved_at": "2026-10-10T09:33:40.945587+00:00",
+      "sha256": "51530b99b74bd6be63d1cd6f4711268cb0ce5624c82863604ba57141c8ec6bcb",
+      "size_bytes": 16614,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/part6.ch3.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/part6.ch3.html",
+      "retrieved_at": "2026-10-10T09:33:51.355926+00:00",
+      "sha256": "5e92a88ce15464a1a28d9630f6fab73bf4f27e8014a0d147f1290ec55e9f7175",
+      "size_bytes": 19164,
+      "content_type": "text/html",
+      "category": "current-display part/chapter",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/part1.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/part1.html",
+      "retrieved_at": "2026-10-10T09:33:37.045479+00:00",
+      "sha256": "2a7782f31de94ba3c21c4a74ae0f21c1a96992462105b9e1da0900d9aa04b5d9",
+      "size_bytes": 32247,
+      "content_type": "text/html",
+      "category": "current-display part/chapter",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/amendments/Dawn_16thAmendment_28July1999.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/amendments/Dawn_16thAmendment_28July1999.html",
+      "retrieved_at": "2026-10-10T09:33:33.951682+00:00",
+      "sha256": "4e9dc00121f97d93789850cd236729ab4f5f23051264d2b7ea2801511cf1cf74",
+      "size_bytes": 7110,
+      "content_type": "text/html",
+      "category": "amendment transcription, proposal, or commentary; enactment must be classified from evidence",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/ce6_1999.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/ce6_1999.html",
+      "retrieved_at": "2026-10-10T09:33:58.115246+00:00",
+      "sha256": "984333fcae541db0af95ec633319e7bf009c0e36f57a85533c1fc3a60a16b648",
+      "size_bytes": 5548,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/amendments/15thamendment_stages.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/amendments/15thamendment_stages.html",
+      "retrieved_at": "2026-10-10T09:33:28.491928+00:00",
+      "sha256": "e08cbd770e728551ca9e73575dd06cef2ef22f3b0a05b93fe4e9d418d5437089",
+      "size_bytes": 3122,
+      "content_type": "text/html",
+      "category": "amendment transcription, proposal, or commentary; enactment must be classified from evidence",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/amendments/Dawn_16thAmend_4june1999.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/amendments/Dawn_16thAmend_4june1999.html",
+      "retrieved_at": "2026-10-10T09:33:33.956073+00:00",
+      "sha256": "63ccd4332369c03101e554879ee6fe1731139845c5038c32a20fdf44a1244d46",
+      "size_bytes": 6029,
+      "content_type": "text/html",
+      "category": "amendment transcription, proposal, or commentary; enactment must be classified from evidence",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/musharraf_const_revival/lfo_2ndamendment.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/musharraf_const_revival/lfo_2ndamendment.html",
+      "retrieved_at": "2026-10-10T09:33:36.005024+00:00",
+      "sha256": "2bebcced3edff3d9e40beeff8a792ed066547bac962602e2ccafd11f926e8eaf",
+      "size_bytes": 543,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/musharraf_address_17oct1999.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/musharraf_address_17oct1999.html",
+      "retrieved_at": "2026-10-10T09:33:59.017938+00:00",
+      "sha256": "04b254065525f43701b50e22cb1408941efb8725d43b24bc78c078bab21fc79e",
+      "size_bytes": 13419,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/ce6_2002.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/ce6_2002.html",
+      "retrieved_at": "2026-10-10T09:33:58.134497+00:00",
+      "sha256": "38ff95e804ff3476e16a7559903cec1a6d188b0f5e9b200d2c7de44daf0c062a",
+      "size_bytes": 2669,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/part4.ch3.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/part4.ch3.html",
+      "retrieved_at": "2026-10-10T09:33:49.729040+00:00",
+      "sha256": "f7519fad151df09c307ca17e8c4bda83f2af43cf1189d109a69f64278963c991",
+      "size_bytes": 70914,
+      "content_type": "text/html",
+      "category": "current-display part/chapter",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/annex_objres.html",
+      "resolved_url": "http://www.pakistani.org/pakistan/constitution/annex.html",
+      "retrieved_at": "2026-10-10T09:33:35.269380+00:00",
+      "sha256": "9c0882289154793698fad757c27d409ba2f48acb61661d7b46eb8438ea9136c8",
+      "size_bytes": 17119,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/musharraf_const_revival/ce29_2002.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/musharraf_const_revival/ce29_2002.html",
+      "retrieved_at": "2026-10-10T09:33:36.215895+00:00",
+      "sha256": "06fd0fcede6bbf5ce66a6daa1a78098967f0695ea40a9cc84c8734608b61ed83",
+      "size_bytes": 21031,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/schedules/schedule6_18amendment_delete.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/schedules/schedule6_18amendment_delete.html",
+      "retrieved_at": "2026-10-10T09:34:03.131534+00:00",
+      "sha256": "992c0d8c87f07ead9b0d347888b756d9bc6c9af591c253bd2f112bc2fc0af1de",
+      "size_bytes": 22820,
+      "content_type": "text/html",
+      "category": "schedule or preserved historical schedule",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/orders/po13_1981.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/orders/po13_1981.html",
+      "retrieved_at": "2026-10-10T09:33:40.104112+00:00",
+      "sha256": "95784f23dc28065106846c81b509568d453df9ee0f38fcd75e8c5f0902d67f2a",
+      "size_bytes": 15238,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/pco_amendment_2000_dawn.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/pco_amendment_2000_dawn.html",
+      "retrieved_at": "2026-10-10T09:34:02.009356+00:00",
+      "sha256": "9ef83a22dcc6a68dadaa07ffff4c295cd303f790b7559cfb3405f811f15067ef",
+      "size_bytes": 2331,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/post_03nov07/",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/post_03nov07/",
+      "retrieved_at": "2026-10-10T09:33:54.749526+00:00",
+      "sha256": "39c2e542156a5a6934c80c806f4a901a00ed3572dc0e7d5d169d3b5ae578ae73",
+      "size_bytes": 3390,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/orders/index.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/orders/index.html",
+      "retrieved_at": "2026-10-10T09:33:35.997393+00:00",
+      "sha256": "c513b3c3d500618f2be7859a6c40b43260408ff362f3afbc28a4929240e45cdc",
+      "size_bytes": 11605,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/schedules/schedule4.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/schedules/schedule4.html",
+      "retrieved_at": "2026-10-10T09:34:03.130666+00:00",
+      "sha256": "542a5cb7de3c139777682b0b63be1140c5ca7dd25d934fe612d7a597a636cc12",
+      "size_bytes": 68934,
+      "content_type": "text/html",
+      "category": "schedule or preserved historical schedule",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/orders/enforcement_of_constitution_moj.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/orders/enforcement_of_constitution_moj.html",
+      "retrieved_at": "2026-10-10T09:33:38.189262+00:00",
+      "sha256": "44e27036e833833dc182da490d038f8251bfa29f12dee569be1c7daf0e61e30e",
+      "size_bytes": 7365,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/orders/mlproclaim.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/orders/mlproclaim.html",
+      "retrieved_at": "2026-10-10T09:33:38.189490+00:00",
+      "sha256": "728e2b852442b35896fc430f428910bc91fa9d97c10f09c3fa355bfb7bdd5a96",
+      "size_bytes": 7831,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/amendments/16amendment.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/amendments/16amendment.html",
+      "retrieved_at": "2026-10-10T09:33:29.236150+00:00",
+      "sha256": "92626fe84c913a8c22ff40335807a953ceb20c783eb27a8fa0fa529c49ee7af1",
+      "size_bytes": 8708,
+      "content_type": "text/html",
+      "category": "amendment transcription, proposal, or commentary; enactment must be classified from evidence",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/amendments/12amendment.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/amendments/12amendment.html",
+      "retrieved_at": "2026-10-10T09:33:27.885839+00:00",
+      "sha256": "413cf0f860ea9e9d99f07cf4d2b9ceb88966247309a5969183776b1da3a5ccbf",
+      "size_bytes": 13737,
+      "content_type": "text/html",
+      "category": "amendment transcription, proposal, or commentary; enactment must be classified from evidence",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/orders/po21_1979.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/orders/po21_1979.html",
+      "retrieved_at": "2026-10-10T09:33:41.937302+00:00",
+      "sha256": "5ab1a1b71c1476c4e205931c28aaf641140e746cec076aa4126cfb07bb977cbf",
+      "size_bytes": 16715,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/orders/po2_1982.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/orders/po2_1982.html",
+      "retrieved_at": "2026-10-10T09:33:41.936234+00:00",
+      "sha256": "bed73c42e366b33db494da5f9aab6cdd9ba6ec531753b1e9fa323994b967b99c",
+      "size_bytes": 14514,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/preamble.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/preamble.html",
+      "retrieved_at": "2026-10-10T09:34:01.293666+00:00",
+      "sha256": "0cef8d9dc3025c9d38c9116b05ac71102024da8830719ff6ec98fac9f0d30225",
+      "size_bytes": 16124,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/amendments/10amendment.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/amendments/10amendment.html",
+      "retrieved_at": "2026-10-10T09:33:27.592392+00:00",
+      "sha256": "b2b7419a2c22216fa815c716a111eb67db7847686375beb6562edeb705927b02",
+      "size_bytes": 8260,
+      "content_type": "text/html",
+      "category": "amendment transcription, proposal, or commentary; enactment must be classified from evidence",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/post_03nov07/emergency_revocation_order.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/post_03nov07/emergency_revocation_order.html",
+      "retrieved_at": "2026-10-10T09:33:55.962574+00:00",
+      "sha256": "7ef122d58ceae1ceefdf0e3bd93b47503eba662d11ed5b86e628a8f77b187a10",
+      "size_bytes": 9695,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/amendments/5amendment.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/amendments/5amendment.html",
+      "retrieved_at": "2026-10-10T09:33:32.221830+00:00",
+      "sha256": "1bb56df1aa8a2930a19c77edf5cef8f91a8e82b7619d3e1c7164bbabbb2e874f",
+      "size_bytes": 40794,
+      "content_type": "text/html",
+      "category": "amendment transcription, proposal, or commentary; enactment must be classified from evidence",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/post_03nov07/po5_2007.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/post_03nov07/po5_2007.html",
+      "retrieved_at": "2026-10-10T09:33:56.790801+00:00",
+      "sha256": "a230bec8126642f5824c4e339193414b4048dbff4bd145076c4ea9820c381522",
+      "size_bytes": 13141,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/orders/po14_1985.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/orders/po14_1985.html",
+      "retrieved_at": "2026-10-10T09:33:37.425075+00:00",
+      "sha256": "0608513c948f06e67f09feb0e65bd767677a15c827df45c328c3950eb0982f8c",
+      "size_bytes": 181701,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/part4.ch1.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/part4.ch1.html",
+      "retrieved_at": "2026-10-10T09:33:48.591061+00:00",
+      "sha256": "55e991c92bfc0ecf8fa235e8cef9e930592cd4d2f35a75200429d0a011012fb5",
+      "size_bytes": 41577,
+      "content_type": "text/html",
+      "category": "current-display part/chapter",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/amendments/18amendment.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/amendments/18amendment.html",
+      "retrieved_at": "2026-10-10T09:33:30.054846+00:00",
+      "sha256": "99a6f159ee399b7da1c5684652bdd0fe415cf063bb1043022c8ea64b3851b9e2",
+      "size_bytes": 248050,
+      "content_type": "text/html",
+      "category": "amendment transcription, proposal, or commentary; enactment must be classified from evidence",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/orders/po3_1979.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/orders/po3_1979.html",
+      "retrieved_at": "2026-10-10T09:33:42.955105+00:00",
+      "sha256": "43dbd97f5078dcb2daad06b392453307c4c616e3ddde3b64b88b343ca5e3443f",
+      "size_bytes": 28906,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/schedules/schedule2_po14_1985_subs.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/schedules/schedule2_po14_1985_subs.html",
+      "retrieved_at": "2026-10-10T09:34:02.205212+00:00",
+      "sha256": "2bc091494c12401a9f3114b81a5a6d4e106ae8118803de89ab51f42941457174",
+      "size_bytes": 26760,
+      "content_type": "text/html",
+      "category": "schedule or preserved historical schedule",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.na.gov.pk/uploads/documents/691ec19a6a212_270.pdf",
+      "resolved_url": "https://www.na.gov.pk/uploads/documents/691ec19a6a212_270.pdf",
+      "retrieved_at": "2026-10-10T09:36:11.894964+00:00",
+      "sha256": "303d09fab0516c1fd723f36f5a401fbab872091fe1b5213a192e172b39b275d1",
+      "size_bytes": 1069582,
+      "content_type": "application/pdf",
+      "category": "official Gazette or consolidated constitution",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/amendments/TheNews_16thAmend_4june1999.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/amendments/TheNews_16thAmend_4june1999.html",
+      "retrieved_at": "2026-10-10T09:33:33.951936+00:00",
+      "sha256": "7c08f8508698b68d147d710544901b4583b1319817f1fd62cebb771c3c5564c8",
+      "size_bytes": 4655,
+      "content_type": "text/html",
+      "category": "amendment transcription, proposal, or commentary; enactment must be classified from evidence",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/schedules/schedule1_4amendment_subs.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/schedules/schedule1_4amendment_subs.html",
+      "retrieved_at": "2026-10-10T09:34:02.203748+00:00",
+      "sha256": "37f5fc1de09de5a69bffb214d3fead81bb043da66e81bb1ca3567c722df36347",
+      "size_bytes": 28345,
+      "content_type": "text/html",
+      "category": "schedule or preserved historical schedule",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/pco1_1999.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/pco1_1999.html",
+      "retrieved_at": "2026-10-10T09:33:59.449892+00:00",
+      "sha256": "41bcf7e7c7b6a6fe480268b07648dfaf054dcae58377a0bc143b3d7f63802242",
+      "size_bytes": 8154,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/part5.ch3.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/part5.ch3.html",
+      "retrieved_at": "2026-10-10T09:33:51.535407+00:00",
+      "sha256": "9f11201dfc728957f26c10eb5b892e34a25d451ac76dbdf231df6080b05bf41d",
+      "size_bytes": 56320,
+      "content_type": "text/html",
+      "category": "current-display part/chapter",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/part12.ch6.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/part12.ch6.html",
+      "retrieved_at": "2026-10-10T09:33:46.643847+00:00",
+      "sha256": "521f108f8d0f850509cfdef1374a1e8e74493c96bb54225288ca02e668570c6b",
+      "size_bytes": 17201,
+      "content_type": "text/html",
+      "category": "current-display part/chapter",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/amendments/6amendment.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/amendments/6amendment.html",
+      "retrieved_at": "2026-10-10T09:33:32.916157+00:00",
+      "sha256": "8b093454660b42472ddd2f2033f048a9f0e716ad40c6a7b7539ec04aa5876334",
+      "size_bytes": 19245,
+      "content_type": "text/html",
+      "category": "amendment transcription, proposal, or commentary; enactment must be classified from evidence",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/pco_amendment_3.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/pco_amendment_3.html",
+      "retrieved_at": "2026-10-10T09:34:00.466588+00:00",
+      "sha256": "0326fd41c2717c0deaffdb65c629ce03d1bfd6e6f170ed85bfd222e81f4455f6",
+      "size_bytes": 1904,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/part3.ch1.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/part3.ch1.html",
+      "retrieved_at": "2026-10-10T09:33:48.590379+00:00",
+      "sha256": "cf57504205b2d553c1d2995b0c15689a2e9d04edd4e703ab7fc741cf23c3f23e",
+      "size_bytes": 61809,
+      "content_type": "text/html",
+      "category": "current-display part/chapter",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/orders/po7_1983.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/orders/po7_1983.html",
+      "retrieved_at": "2026-10-10T09:33:43.886058+00:00",
+      "sha256": "0b7b6a7507e53b2b72823605838e842125d75371cef9c70b48361952bec01b6a",
+      "size_bytes": 14311,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/part8.ch2.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/part8.ch2.html",
+      "retrieved_at": "2026-10-10T09:33:54.021523+00:00",
+      "sha256": "e7f62933fdcc86d5ac8cf3801bacbf9015775d4e3e80357a85589983dd81b1aa",
+      "size_bytes": 44457,
+      "content_type": "text/html",
+      "category": "current-display part/chapter",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/orders/po20_1985.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/orders/po20_1985.html",
+      "retrieved_at": "2026-10-10T09:33:41.955883+00:00",
+      "sha256": "b69fafba5ae179f3552f2ac3248c13443510fdbb2cf9643da3488b1fd332b8e9",
+      "size_bytes": 19960,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/amendments/19amendment.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/amendments/19amendment.html",
+      "retrieved_at": "2026-10-10T09:33:30.121482+00:00",
+      "sha256": "cbc3133c075b15dcbb3f644b1890080ff47041fdb5a1370b659f77943d7725f8",
+      "size_bytes": 29888,
+      "content_type": "text/html",
+      "category": "amendment transcription, proposal, or commentary; enactment must be classified from evidence",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/pco_amendment_1999.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/post_12oct99/pco_amendment_1999.html",
+      "retrieved_at": "2026-10-10T09:34:00.469551+00:00",
+      "sha256": "4ae7fb22d769f9282dba02509abfa59e3b850a9b64438f73dfb043f15d020664",
+      "size_bytes": 1922,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/amendments/7amendment.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/amendments/7amendment.html",
+      "retrieved_at": "2026-10-10T09:33:32.923285+00:00",
+      "sha256": "3002f260dea428c31c9f17c0cfa9c75dab8cf6b02802c0caf3cb3e79d96ccee1",
+      "size_bytes": 20732,
+      "content_type": "text/html",
+      "category": "amendment transcription, proposal, or commentary; enactment must be classified from evidence",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.na.gov.pk/uploads/documents/6926e060076ed_467.pdf",
+      "resolved_url": "https://www.na.gov.pk/uploads/documents/6926e060076ed_467.pdf",
+      "retrieved_at": "2026-10-10T09:36:30.185985+00:00",
+      "sha256": "1a6740ea1af759b4baa5ddf50ef9a242475876eaa5e996f765dff8f0ecd170f1",
+      "size_bytes": 1412030,
+      "content_type": "application/pdf",
+      "category": "official Gazette or consolidated constitution",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/orders/po9_1983.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/orders/po9_1983.html",
+      "retrieved_at": "2026-10-10T09:33:44.681201+00:00",
+      "sha256": "2e67f830d45c9bc4c9580460c4c208054d4f2aff59a548a4888dff0807c79d10",
+      "size_bytes": 14566,
+      "content_type": "text/html",
+      "category": "constitutional supporting document",
+      "verified": false
+    },
+    {
+      "requested_url": "https://www.pakistani.org/pakistan/constitution/part5.ch1.html",
+      "resolved_url": "https://www.pakistani.org/pakistan/constitution/part5.ch1.html",
+      "retrieved_at": "2026-10-10T09:33:49.561929+00:00",
+      "sha256": "6f42bd691404e174f425af209be2c2e6f3a7d99ffd88b7b333dc2bbaea187ccd",
+      "size_bytes": 29891,
+      "content_type": "text/html",
+      "category": "current-display part/chapter",
+      "verified": false
+    }
+  ],
+  "article_inventory": [
+    {
+      "url": "https://www.pakistani.org/pakistan/constitution/part6.ch2.html",
+      "display_identifiers": [
+        "166",
+        "167",
+        "168",
+        "169",
+        "170",
+        "171"
+      ],
+      "includes_omitted_provisions": true
+    },
+    {
+      "url": "https://www.pakistani.org/pakistan/constitution/part7.ch3A.html",
+      "display_identifiers": [
+        "203A",
+        "203B",
+        "203C",
+        "203D",
+        "203E",
+        "203F",
+        "203G",
+        "203H",
+        "203J"
+      ],
+      "includes_omitted_provisions": true
+    },
+    {
+      "url": "https://www.pakistani.org/pakistan/constitution/part10.html",
+      "display_identifiers": [
+        "232",
+        "233",
+        "234",
+        "235",
+        "236",
+        "237"
+      ],
+      "includes_omitted_provisions": true
+    },
+    {
+      "url": "https://www.pakistani.org/pakistan/constitution/part7.ch3.html",
+      "display_identifiers": [
+        "192",
+        "193",
+        "194",
+        "195",
+        "196",
+        "197",
+        "198",
+        "199",
+        "200",
+        "201",
+        "202",
+        "202A",
+        "203"
+      ],
+      "includes_omitted_provisions": true
+    },
+    {
+      "url": "https://www.pakistani.org/pakistan/constitution/part12.ch7.html",
+      "display_identifiers": [
+        "267",
+        "267A",
+        "267B",
+        "268",
+        "269",
+        "270",
+        "270A",
+        "270B",
+        "271",
+        "272",
+        "273",
+        "274",
+        "275",
+        "276",
+        "277",
+        "278",
+        "279",
+        "280"
+      ],
+      "includes_omitted_provisions": true
+    },
+    {
+      "url": "https://www.pakistani.org/pakistan/constitution/part11.html",
+      "display_identifiers": [
+        "238",
+        "239"
+      ],
+      "includes_omitted_provisions": true
+    },
+    {
+      "url": "https://www.pakistani.org/pakistan/constitution/part4.ch2.html",
+      "display_identifiers": [
+        "106",
+        "107",
+        "108",
+        "109",
+        "110",
+        "111",
+        "112",
+        "113",
+        "114",
+        "115",
+        "116",
+        "117",
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125",
+        "126",
+        "127",
+        "128"
+      ],
+      "includes_omitted_provisions": true
+    },
+    {
+      "url": "https://www.pakistani.org/pakistan/constitution/part3.ch2.html",
+      "display_identifiers": [
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "60",
+        "61",
+        "62",
+        "63",
+        "63A",
+        "64",
+        "65",
+        "66",
+        "67",
+        "68",
+        "69",
+        "70",
+        "72",
+        "73",
+        "74",
+        "75",
+        "76",
+        "77",
+        "78",
+        "79",
+        "80",
+        "81",
+        "82",
+        "83",
+        "84",
+        "85",
+        "86",
+        "87",
+        "88",
+        "89"
+      ],
+      "includes_omitted_provisions": true
+    },
+    {
+      "url": "https://www.pakistani.org/pakistan/constitution/part12.ch3.html",
+      "display_identifiers": [
+        "246"
+      ],
+      "includes_omitted_provisions": true
+    },
+    {
+      "url": "https://www.pakistani.org/pakistan/constitution/part12.ch5.html",
+      "display_identifiers": [
+        "260",
+        "261",
+        "262",
+        "263",
+        "264"
+      ],
+      "includes_omitted_provisions": true
+    },
+    {
+      "url": "https://www.pakistani.org/pakistan/constitution/part7.ch4.html",
+      "display_identifiers": [
+        "204",
+        "205",
+        "206",
+        "207",
+        "208",
+        "209",
+        "210",
+        "211",
+        "212"
+      ],
+      "includes_omitted_provisions": true
+    },
+    {
+      "url": "https://www.pakistani.org/pakistan/constitution/part5.ch2.html",
+      "display_identifiers": [
+        "145",
+        "146",
+        "147",
+        "148",
+        "149",
+        "150",
+        "151",
+        "152"
+      ],
+      "includes_omitted_provisions": true
+    },
+    {
+      "url": "https://www.pakistani.org/pakistan/constitution/part12.ch1.html",
+      "display_identifiers": [
+        "240",
+        "241",
+        "242"
+      ],
+      "includes_omitted_provisions": true
+    },
+    {
+      "url": "https://www.pakistani.org/pakistan/constitution/part2.ch1.html",
+      "display_identifiers": [
+        "7",
+        "8",
+        "9",
+        "9A",
+        "10",
+        "10A",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "19A",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "25A",
+        "26",
+        "27",
+        "28"
+      ],
+      "includes_omitted_provisions": true
+    },
+    {
+      "url": "https://www.pakistani.org/pakistan/constitution/part7.ch1A.html",
+      "display_identifiers": [
+        "175B",
+        "175C",
+        "175D",
+        "175E",
+        "175F",
+        "175G",
+        "175H",
+        "175I",
+        "175J",
+        "175K",
+        "175L"
+      ],
+      "includes_omitted_provisions": true
+    },
+    {
+      "url": "https://www.pakistani.org/pakistan/constitution/part7.ch2.html",
+      "display_identifiers": [
+        "176",
+        "177",
+        "178",
+        "179",
+        "180",
+        "181",
+        "182",
+        "183",
+        "185",
+        "187",
+        "188",
+        "189",
+        "190",
+        "191"
+      ],
+      "includes_omitted_provisions": true
+    },
+    {
+      "url": "https://www.pakistani.org/pakistan/constitution/part12.ch2.html",
+      "display_identifiers": [
+        "243",
+        "244",
+        "245"
+      ],
+      "includes_omitted_provisions": true
+    },
+    {
+      "url": "https://www.pakistani.org/pakistan/constitution/part12.ch4.html",
+      "display_identifiers": [
+        "248",
+        "249",
+        "250",
+        "251",
+        "252",
+        "253",
+        "254",
+        "255",
+        "256",
+        "257",
+        "258",
+        "259"
+      ],
+      "includes_omitted_provisions": true
+    },
+    {
+      "url": "https://www.pakistani.org/pakistan/constitution/part6.ch1.html",
+      "display_identifiers": [
+        "160",
+        "161",
+        "162",
+        "163",
+        "164",
+        "165",
+        "165A"
+      ],
+      "includes_omitted_provisions": true
+    },
+    {
+      "url": "https://www.pakistani.org/pakistan/constitution/part3.ch3.html",
+      "display_identifiers": [
+        "90",
+        "91",
+        "92",
+        "93",
+        "94",
+        "95",
+        "97",
+        "98",
+        "99",
+        "100"
+      ],
+      "includes_omitted_provisions": true
+    },
+    {
+      "url": "https://www.pakistani.org/pakistan/constitution/part2.ch2.html",
+      "display_identifiers": [
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40"
+      ],
+      "includes_omitted_provisions": true
+    },
+    {
+      "url": "https://www.pakistani.org/pakistan/constitution/part9.html",
+      "display_identifiers": [
+        "227",
+        "228",
+        "229",
+        "230",
+        "231"
+      ],
+      "includes_omitted_provisions": true
+    },
+    {
+      "url": "https://www.pakistani.org/pakistan/constitution/part8.ch1.html",
+      "display_identifiers": [
+        "213",
+        "214",
+        "215",
+        "216",
+        "217",
+        "218",
+        "219",
+        "220",
+        "221"
+      ],
+      "includes_omitted_provisions": true
+    },
+    {
+      "url": "https://www.pakistani.org/pakistan/constitution/part7.ch1.html",
+      "display_identifiers": [
+        "175",
+        "175A"
+      ],
+      "includes_omitted_provisions": true
+    },
+    {
+      "url": "https://www.pakistani.org/pakistan/constitution/part6.ch3.html",
+      "display_identifiers": [
+        "172",
+        "173",
+        "174"
+      ],
+      "includes_omitted_provisions": true
+    },
+    {
+      "url": "https://www.pakistani.org/pakistan/constitution/part1.html",
+      "display_identifiers": [
+        "1",
+        "2",
+        "2A",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "includes_omitted_provisions": true
+    },
+    {
+      "url": "https://www.pakistani.org/pakistan/constitution/part4.ch3.html",
+      "display_identifiers": [
+        "129",
+        "130",
+        "131",
+        "132",
+        "133",
+        "136",
+        "137",
+        "138",
+        "139",
+        "140",
+        "140A"
+      ],
+      "includes_omitted_provisions": true
+    },
+    {
+      "url": "https://www.pakistani.org/pakistan/constitution/part4.ch1.html",
+      "display_identifiers": [
+        "101",
+        "102",
+        "103",
+        "104",
+        "105"
+      ],
+      "includes_omitted_provisions": true
+    },
+    {
+      "url": "https://www.pakistani.org/pakistan/constitution/part5.ch3.html",
+      "display_identifiers": [
+        "153",
+        "154",
+        "155",
+        "156",
+        "157",
+        "158",
+        "159"
+      ],
+      "includes_omitted_provisions": true
+    },
+    {
+      "url": "https://www.pakistani.org/pakistan/constitution/part12.ch6.html",
+      "display_identifiers": [
+        "265",
+        "266"
+      ],
+      "includes_omitted_provisions": true
+    },
+    {
+      "url": "https://www.pakistani.org/pakistan/constitution/part3.ch1.html",
+      "display_identifiers": [
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46",
+        "47",
+        "48",
+        "49"
+      ],
+      "includes_omitted_provisions": true
+    },
+    {
+      "url": "https://www.pakistani.org/pakistan/constitution/part8.ch2.html",
+      "display_identifiers": [
+        "222",
+        "223",
+        "224",
+        "224A",
+        "225",
+        "226"
+      ],
+      "includes_omitted_provisions": true
+    },
+    {
+      "url": "https://www.pakistani.org/pakistan/constitution/part5.ch1.html",
+      "display_identifiers": [
+        "141",
+        "142",
+        "143",
+        "144"
+      ],
+      "includes_omitted_provisions": true
+    }
+  ]
+}
