@@ -1,44 +1,67 @@
 # LexGraph-PK
 
-Temporal, citation-constrained constitutional Q&A for Pakistan. This repository
-is at the scaffolding and data feasibility stage; no QA application or graph exists.
+Temporal, citation-constrained constitutional Q&A for Pakistan. The repository
+has a source feasibility experiment and two draft specs; no QA app or graph exists.
 
-Read [the handoff](HANDOFF_LexGraphPK.md), [constitution](constitution.md),
-[decisions](docs/decisions.md), and [spike status](spikes/history-reconstruction.md).
+Read [handoff](HANDOFF_LexGraphPK.md), [constitution](constitution.md),
+[decisions](docs/decisions.md) and [actual spike findings](spikes/history-reconstruction.md).
 
-## Setup and current state
+## Current state — 2026-10-10
 
-Specify CLI 1.1.3 is installed. Spec Kit templates, shell scripts, workflow, and
-command instructions are under `.specify/`. Its generic integration stores
-instructions under `.specify/commands/` because `.codex/` is read-only here.
-Automatic Codex slash-command registration has not been configured.
+Shell downloads work. Git is initialized and the initial scaffold is committed.
+152 original source snapshots are retained locally with SHA-256 and provenance,
+including linked constitutional chapters, schedules, amendments/orders and primary
+Gazette PDFs. [Acquisition inventory](docs/source-inventory.json) records one 404
+and 308 displayed article identifiers, including lettered/omitted provisions.
+These counts do not establish complete current or historical legal coverage.
 
-The owner selected Postgres + pgvector. LLM provider/budget, verified historical
-coverage, publication, and source licensing remain open. No provider is configured.
+The bounded spike generated 21 article text candidates and three events for
+temporary First Schedule entries. **Zero historical versions are human verified.**
+Local review artifacts are in `data/processed/spike/`; raw and derived source files
+are ignored pending publication/licensing review. Conflicting dates, retained
+expired text, incomplete transcriptions and revival dates are documented.
 
-The data spike is blocked: shell DNS prevents downloading original source bytes.
-Browser inspection alone does not satisfy the snapshot requirement. Specs 001
-and 002 will be drafted after the spike; Spec 003 requires the handoff review stop.
+[Spec 001](specs/001-schema-ingestion/spec.md) and
+[Spec 002](specs/002-evaluation/spec.md), with proposed plans/tasks, are drafts for
+owner review. Acceptance has not passed. **Spec 003 has not been started**;
+the handoff requires a report/review stop first. Work one implementation spec at
+a time. LEGAL-UQA, original gold questions, harness, database and model systems
+have not been built/acquired; no benchmark results exist.
 
-## Snapshot a source
+The owner selected Postgres + pgvector and Spec Kit. Specify CLI 1.1.3 was
+confirmed in the prior session. Generic command instructions are in
+`.specify/commands/`; automatic Codex slash registration is not configured.
+LLM provider/budget, approved historical coverage and publication remain open.
 
-The acquisition utility uses Python 3's standard library:
+## Repeat the source experiment
+
+The snapshot utility uses Python 3's standard library:
 
 ```sh
 python3 scripts/snapshot_source.py https://www.pakistani.org/pakistan/constitution/
+python3 scripts/acquire_constitution.py
+python3 scripts/reconstruct_spike.py
+python3 -m pytest tests/test_source_spike.py -q
 ```
 
-Each successful acquisition creates a separate directory in `data/raw/` with
-`source.bin` (original response bytes) and `manifest.json` (URLs, UTC acquisition
-time, SHA-256, size, HTTP metadata, and `verified: false`). It preserves earlier
-snapshots. Download failures return a nonzero exit code and create no snapshot.
-The index must be followed by snapshots of its linked source documents.
+The bounded crawler inventories same-site constitutional HTML, including proposals
+and commentary; a successful download does not classify enactment. Its recorded
+404 makes the acquisition command return nonzero. External primary PDF URLs are
+listed in the inventory and must be snapshotted separately. Reconstruction reads
+local sources and fails on missing documents, ambiguous operations or bad hashes.
+It needs `beautifulsoup4` and `pdftotext`; tests need pytest (see
+[spike requirements](requirements-spike.txt)). System tools were already available.
 
-Raw source files stay local and are ignored by Git pending publication review.
-The source site's HTML rights statement is recorded in the decisions document.
+Each standalone acquisition creates a new `data/raw/snapshot-*` containing
+original `source.bin` and `manifest.json`. Earlier snapshots are preserved. The
+experiment selects the latest retrieved snapshot per URL, records exact hashes
+in every candidate, and leaves all candidates `verified:false`. It is a bounded
+research script, not the production ingester or legal verification procedure.
 
-## Repository limitations
+## Owner review next
 
-The existing `.git/` is an empty read-only placeholder, so Git cannot recognize
-this as a repository or create commits here. Files are saved in the workspace;
-the requested initial commit remains pending writable repository metadata.
+Review the spike's text/date discrepancies and select a historical subset;
+confirm the spec drafts and review candidate wording/boundaries before any
+verified history. Recommended initial history is the 2010 Article 6/90 changes
+and Article 175 plus scoped Schedule entries across 2015–2019. Broader 1973/1985
+and emergency coverage remains uncertified.

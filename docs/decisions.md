@@ -4,8 +4,8 @@
 
 The owner installed Specify CLI 1.1.3 and requested that work resume.
 Initialized its bundled templates offline with the generic integration and shell
-scripts, storing commands in `.specify/commands/`. The workspace's `.codex`,
-`.agents`, and `.git` directories are read-only placeholders. Generic integration
+scripts, storing commands in `.specify/commands/`. In the prior session, the workspace's `.codex`,
+`.agents`, and `.git` directories were read-only placeholders. Generic integration
 avoids writing into them. Codex slash-command registration is not installed.
 The command instructions remain available as repository files.
 
@@ -15,7 +15,7 @@ The owner selected Postgres + pgvector in this conversation. Spec 001 must use
 that choice once the spike establishes its schema and ingestion requirements.
 No database has been provisioned yet.
 
-## ADR 003 — Source acquisition gate (2026-10-10)
+## ADR 003 — Source acquisition gate (2026-10-10; superseded by ADR 006)
 
 Shell requests to GitHub and pakistani.org fail DNS resolution in this environment.
 Browser inspection can find sources but does not provide their original response
@@ -36,3 +36,47 @@ The source site reserves rights in HTML presentation. Raw downloads remain local
 and ignored by Git pending a publication/licensing decision. This is not a legal
 conclusion about redistribution of constitutional text or derived datasets.
 Source: https://www.pakistani.org/pakistan/constitution/copyright.html
+
+
+## ADR 006 — Acquisition restored and primary-source reconciliation (2026-10-10)
+
+HTTPS acquisition succeeded and Git metadata is now writable. Initialized Git
+and created the requested scaffold commit. Supersedes ADR 003's DNS blocker.
+Acquired the linked HTML inventory plus primary National Assembly Gazette PDFs.
+Original byte/hash checks pass. One 2007 proclamation link returns 404; affected
+reconstructions stop and no content is invented.
+
+Choose primary amending instruments to resolve publisher conflicts, but retain
+both assertions and require human approval. The 23rd Gazette distinguishes
+assent from retrospective effect and sunset; the displayed Article 175 retains
+expired text. Fifth Amendment and Fourth Amendment Gazette checks exposed
+missing/wrong footnotes and incomplete HTML operations. Even the official
+consolidation contains a Fourth Amendment footnote year inconsistent with its
+Gazette. None of these judgments makes candidate wording human verified.
+
+## ADR 007 — Bounded textual spike and draft scope (2026-10-10)
+
+Generate review candidates for Articles 6, 8, 90 and 175, and only the temporary
+First Schedule entry subset. Store `text_change_date`, not certified legal-force
+intervals: amendment date and revival are distinct. Do not infer continuous
+operability through suspension/emergency or extrapolate unknown history.
+The handoff's explicit first actions authorize drafts of Specs 001 and 002 from
+these findings; this does not waive implementation acceptance ordering. Stop
+before Spec 003. Historical coverage recommendation awaits the owner's decision.
+
+## ADR 008 — Research control and benchmark edition (2026-10-10)
+
+The handoff requires an offline no-retrieval model comparator. Keep it isolated
+from product QA, which always requires retrieved evidence. No-retrieval citation
+and retrieval metrics are N/A where unavailable, not perfect scores. Benchmark
+context dates cannot default silently to today: LEGAL-UQA predates later changes;
+unknown edition alignment must be reviewed/quarantined before temporal scoring.
+No provider/budget selected and no paid model runs authorized by these drafts.
+
+## ADR 009 — Publication and review artifacts (2026-10-10)
+
+Keep raw and derived source HTML/text local and ignored; commit code, source
+metadata, findings and spec drafts. The acquired rights page reserves HTML
+formatting/presentation rights and attributes historical note wording to its
+1986 editor. Publication of HTML, notes or derived datasets remains a separate
+owner/licensing decision; no legal conclusion about redistribution is asserted.
