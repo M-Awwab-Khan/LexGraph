@@ -14,7 +14,7 @@ class Adapter(Protocol):
     config:dict
     def answer(self,request:dict)->dict:...
 
-def run(cases,adapter,registry,approvals,*,fixture=False,judgments=None,budget=16,manifests=None,output_root=None):
+def run(cases,adapter,registry,approvals,*,fixture=False,judgments=None,budget=16,manifests=None,output_root=None,judge=None):
     if adapter.fixture_only!=fixture:raise ValueError('Fixture adapter cannot be presented as a real system')
     if adapter.system_type not in ('lexgraph','flat_rag','no_retrieval'):raise ValueError('Unsupported system adapter')
     for q in cases:validate_gold(q,registry,approvals,fixture)
@@ -44,18 +44,26 @@ def run(cases,adapter,registry,approvals,*,fixture=False,judgments=None,budget=1
             if adapter.system_type=='no_retrieval' and (output.get('supplied_evidence') or output.get('retrieved_evidence')):raise ValueError('No-retrieval control must not retrieve evidence')
         except Exception as exc:
             output={'status':'timeout' if isinstance(exc,TimeoutError) else 'error','answer':'','claims':[],'supplied_evidence':[],'retrieved_evidence':[],'abstained':False,'error':str(exc),'usage':{'input_tokens':0 if fixture else None,'output_tokens':0 if fixture else None,'cost':0 if fixture else None}}
-        decision=(judgments or {}).get(q['id']);judge_error=None
+        decision=(judgments or {}).get(q['id']);judge_error=None;judge_audit=None
+        if judge is not None and output.get('status')=='ok':
+            try:
+                judge_audit=judge(q,output,registry)
+                decision=judge_audit['decision']
+            except Exception as exc:
+                judge_error=type(exc).__name__
+                judge_audit={'error_type':type(exc).__name__}
+                decision=None
         if decision is not None:
             try:validate_decision(decision,output,q)
             except (ValueError,KeyError,TypeError) as exc:judge_error=str(exc);decision=None
-        scores.append(score(q,output,registry,adapter.system_type,decision));records.append({'id':q['id'],'output':output,'judgment':decision,'judgment_error':judge_error,'elapsed_seconds':time.perf_counter()-start})
+        scores.append(score(q,output,registry,adapter.system_type,decision));records.append({'id':q['id'],'output':output,'judgment':decision,'judgment_error':judge_error,'judge_audit':judge_audit,'elapsed_seconds':time.perf_counter()-start})
     strata={}
     for q in cases:
         key=q['dataset']+'/'+q['primary_type'];strata[key]=aggregate([s for s in scores if s['dataset']+'/'+s['stratum']==key])
     def total_usage(key):
-        values=[r['output'].get('usage',{}).get(key) for r in records]
+        values=[(r['output'].get('usage') or {}).get(key) for r in records]
         return sum(values) if all(isinstance(v,(int,float)) and not isinstance(v,bool) and v>=0 for v in values) else None
-    logical={'kind':'fixture-only smoke; not benchmark results' if fixture else 'real-evaluation','system_type':adapter.system_type,'config':adapter.config,'evidence_budget':budget,'manifests':manifests or {},'evidence_registry_sha256':digest(normalized_json(registry)),'cases_sha256':digest(normalized_json(cases)),'outputs':[{'id':r['id'],'output':r['output'],'judgment':r['judgment'],'judgment_error':r['judgment_error']} for r in records],'scores':scores,'aggregate':aggregate(scores),'strata':strata,'human_review_required':[] if fixture else human_sample(cases,scores),'human_review_completed':False if not fixture else None,'costs':{'input_tokens':total_usage('input_tokens'),'output_tokens':total_usage('output_tokens'),'cost':total_usage('cost')}}
+    logical={'kind':'fixture-only smoke; not benchmark results' if fixture else 'real-evaluation','system_type':adapter.system_type,'config':adapter.config,'evidence_budget':budget,'manifests':manifests or {},'evidence_registry_sha256':digest(normalized_json(registry)),'cases_sha256':digest(normalized_json(cases)),'outputs':[{'id':r['id'],'output':r['output'],'judgment':r['judgment'],'judgment_error':r['judgment_error'],'judge_audit':r['judge_audit']} for r in records],'scores':scores,'aggregate':aggregate(scores),'strata':strata,'human_review_required':[] if fixture else human_sample(cases,scores),'human_review_completed':False if not fixture else None,'costs':{'input_tokens':total_usage('input_tokens'),'output_tokens':total_usage('output_tokens'),'cost':total_usage('cost')},'judge_costs':{'input_tokens':sum((r.get('judge_audit') or {}).get('raw',{}).get('usage',{}).get('input_tokens',0) for r in records if (r.get('judge_audit') or {}).get('raw',{}).get('usage')),'output_tokens':sum((r.get('judge_audit') or {}).get('raw',{}).get('usage',{}).get('output_tokens',0) for r in records if (r.get('judge_audit') or {}).get('raw',{}).get('usage')),'cost':None}}
     logical['logical_sha256']=digest(normalized_json(logical))
     if output_root:
         directory=Path(output_root)/(datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')+'-'+uuid.uuid4().hex[:8]);directory.mkdir(parents=True,exist_ok=False)

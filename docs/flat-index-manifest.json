@@ -1,0 +1,495 @@
+{
+  "corpus_sha256": "dd525979ed5b36eedf7b37eb2cb05737e73678a8066f417d3d6f3988dc60c18e",
+  "index_id": "29a937868a34e22cb38008859f250090596281244bd1ea406b711e3686f9080f",
+  "dimension": 3072,
+  "evidence_units": 37,
+  "chunks": 37,
+  "parity": [
+    {
+      "as_of": "2010-04-18",
+      "retrieved": 2,
+      "rank_match": true
+    },
+    {
+      "as_of": "2010-04-19",
+      "retrieved": 3,
+      "rank_match": true
+    },
+    {
+      "as_of": "2017-01-07",
+      "retrieved": 10,
+      "rank_match": true
+    },
+    {
+      "as_of": "2019-01-07",
+      "retrieved": 6,
+      "rank_match": true
+    },
+    {
+      "as_of": "2026-10-11",
+      "retrieved": 0,
+      "rank_match": true
+    }
+  ],
+  "cache_directory": "data/processed/baseline/df46aa6f0a4a64a02a7e657634340b1c1738f857f5b153f6bb20626d11753e05",
+  "embedding_events": [
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_QUERY",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    }
+  ],
+  "query_probe_events": [
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_DOCUMENT",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    },
+    {
+      "task": "RETRIEVAL_QUERY",
+      "count": 1,
+      "input_tokens": null,
+      "cost": null
+    }
+  ]
+}

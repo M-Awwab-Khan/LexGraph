@@ -182,3 +182,33 @@ the source chat model for generation/judging and preserve its embedding model
 setting. The optional Google factory loads .env without overriding process
 settings. Credential equality and mappings were checked without displaying
 values; the source environment is unchanged. No live provider call was made.
+
+
+## ADR 020 — Bounded flat corpus and separate vector schema (2026-10-11)
+
+Use the same approved evidence universe for baseline and later graph comparisons:
+25 provision versions plus 12 qualified relation assertions, all as flat documents.
+Exclude unreviewed broad current displays. Relation assertions are data, not graph
+traversal. Absent states are explicit metadata. Fixed 1200/120 character chunking
+currently yields 37 chunks. Apply date filtering for all systems; differences
+should measure retrieval/generation rather than giving a baseline expired text.
+Exact cosine ranking uses a separate baseline Postgres schema and top-k 16.
+The small active corpus often fits that budget; record this comparison limit.
+
+## ADR 021 — Judge uses actual cited passages (2026-10-11)
+
+Spec 002's first judge prompt supplied gold evidence but lacked actual retrieved
+passages. Introduce judge-v2 before any live development/held-out judgments so
+semantic citation support uses the supplied cited text. Preserve raw judgments,
+prompts, invalid responses and usage; do not infer support merely from node-ID
+resolution or full gold wording. Original gold and split hashes remain unchanged.
+
+## ADR 022 — Model-backed dev review precedes held-out execution (2026-10-11)
+
+The owner authorized Spec 003 and existing credentials/unlimited budget. Minimal
+chat and document/query embedding probes succeeded. Development runs are allowed
+under that authorization; human judge calibration is a separate required gate
+before held-out execution. Pin model/index/prompt/split configuration in the
+calibration ledger. Do not treat gold approval as approval of model outputs or
+self-approve the required human sample. Financial charges stay unknown rather
+than substituting zero for missing billing data.

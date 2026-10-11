@@ -11,7 +11,10 @@ class ModelInterface:
         if not provider or not model:
             raise ValueError('Explicit provider and model names required')
         self.client = client
-        self.config = {'provider': provider, 'model': model, 'interface': 'invoke-v1'}
+        self.config = {'provider': provider, 'model': model, 'interface': 'invoke-v1',
+                       'temperature':getattr(client,'temperature',None),
+                       'max_output_tokens':getattr(client,'max_output_tokens',None),
+                       'timeout':getattr(client,'timeout',None),'max_retries':getattr(client,'max_retries',None)}
 
     def invoke(self, instructions: str, data: str):
         response = self.client.invoke([('system', instructions), ('human', data)])
@@ -23,7 +26,8 @@ class ModelInterface:
         if not isinstance(content, str) or not content.strip():
             raise ValueError('Expected nonempty text response')
         return {'text': content, 'usage': getattr(response, 'usage_metadata', None),
-                'cost': None, 'config': self.config.copy()}
+                'cost': None, 'config': self.config.copy(),
+                'response_metadata': {k:v for k,v in getattr(response,'response_metadata',{}).items() if k in ('model_name','finish_reason','model_provider')}}
 
     def judge(self, question, answer, registry):
         request = prompt(question, answer, registry)
@@ -49,7 +53,8 @@ def google_client(*, model: str, backend: str, project: str | None = None,
     load_dotenv(Path(__file__).resolve().parents[2] / ".env", override=False)
     from langchain_google_genai import ChatGoogleGenerativeAI
     options = {'model': model, 'vertexai': backend == 'vertex',
-               'temperature': 0, 'timeout': 60, 'max_retries': 0}
+               'temperature': 0, 'timeout': 60, 'max_retries': 0,
+               'max_output_tokens': 8192, 'response_mime_type': 'application/json'}
     if backend == 'vertex':
         options['project'] = project
         if location:

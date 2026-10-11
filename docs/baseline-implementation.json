@@ -1,0 +1,22 @@
+{
+  "scope": "Source files loaded for first held-out baseline/control runs; frozen before outputs inspected",
+  "files": {
+    "eval/harness/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "eval/harness/core.py": "9c852bc6c0003c34db849639b5a2312b830ba2475d4bafb749d9869ba9bb926c",
+    "eval/harness/data.py": "13d1e86e0f7735555752dc326bd9d11aa82c939e944f7de71851b4b215507c06",
+    "eval/harness/judge.py": "e338c4c7edff39bc61ae7650bc8875083fbd2986fc0ef98ffe2e7cd09f867b8a",
+    "eval/harness/models.py": "a29bfbc59c171b7e8df047dffa82a2a266ec3512b10f0657a9fa5d80af85ffba",
+    "eval/harness/runner.py": "69268e5e783521eebe2a6aa216088ce6733c2cb6462fd9f815193964c9837d7c",
+    "eval/harness/smoke.py": "5fcf4264cffaca329354f51508cac74aa72444ce4ed9250a34a67d9336653958",
+    "requirements-baseline.lock.txt": "e42244c1b0a682e3eb80d980cefc8f24420287e7ebd36ca33f98fa087dda7c46",
+    "scripts/build_flat_index.py": "04cce6fc623d9f9c6b8fbc4e3abd7a6204ae86aac88e3191185bfe6850d18707",
+    "scripts/probe_vertex.py": "6ff74d26f5b7029b45e67582f119f3dcac76a505cf917fa1b5eac371fdefcf0d",
+    "scripts/run_flat_evaluation.py": "9f1abfde366cb765d5b21159402236559283f95b5e87d0602424aff709f9381a",
+    "src/baseline/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/baseline/adapters.py": "89a9300fabef395ebf214197e865d5841c88716e3c6520f5a5fc758ac91e24ba",
+    "src/baseline/corpus.py": "ee58f9ddc7d8b0ac78c02092812d07bac676a7229b5866960ec735ab2e5de32b",
+    "src/baseline/index.py": "9750fcce50505e6ed51b9450f94417fdb6e48bcf653cf7a2d7cbed19f87985ff",
+    "src/baseline/provider.py": "0e5292853116e128f55ad85ef4a25b7b4cce3240144e1bfe5583b6e65101e8d0"
+  },
+  "implementation_sha256": "488457684d7b4542bddd3fd67f14eb3c7ea6fcb6fed3f9bf7e126e005ef034db"
+}

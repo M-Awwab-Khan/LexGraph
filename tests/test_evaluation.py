@@ -170,3 +170,13 @@ def test_abstention_flag_does_not_override_wrong_or_missing_judgment(f):
     assert s['required_abstention']['value']==0 and s['temporal']['value']==0
     pending=score(q,answer,r,'lexgraph')
     assert pending['required_abstention']['value'] is None
+
+
+def test_refusal_temporal_failure_and_abstention_recall_not_inflated(f):
+    qs,r,a,o,j=f
+    covered=qs[0];refusal=copy.deepcopy(o[covered['id']]);refusal.update(abstained=True,claims=[])
+    decision=copy.deepcopy(j[covered['id']]);decision.update(accuracy=0,temporal_correct=True,claim_support=[])
+    assert score(covered,refusal,r,'no_retrieval',decision)['temporal']['value']==0
+    abstention=next(q for q in qs if q['requires_abstention'])
+    s=score(abstention,o[abstention['id']],r,'lexgraph',j[abstention['id']])
+    assert s['all_gold_recall']['denominator']==0 and aggregate([s])['all_gold_recall']['value'] is None
