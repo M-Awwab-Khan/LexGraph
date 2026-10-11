@@ -16,7 +16,7 @@ cases. Model-backed comparisons and human judge calibration await later adapters
 - [x] T011 Define rubric/human protocol; record generic Gemini/Vertex and unlimited budget.
 - [x] T012 Record SC-001–007 offline acceptance and report before Spec 003.
 
-Conditional later work: select actual model names/configure credentials, calibrate
+Conditional later work: verify configured Vertex models/credentials against the live SDK, calibrate
 judge on dev, execute real adapters and log the required human sample. SC-007 is
 not exercised because no real evaluation ran. All 619 benchmark rows stay
 quarantined pending reviewed dates/evidence mappings. See docs/evaluation.md.

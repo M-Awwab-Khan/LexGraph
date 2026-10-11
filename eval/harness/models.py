@@ -44,6 +44,9 @@ def google_client(*, model: str, backend: str, project: str | None = None,
         raise ValueError('Explicit model and gemini/vertex backend required')
     if backend == 'vertex' and not project:
         raise ValueError('Vertex project required')
+    from pathlib import Path
+    from dotenv import load_dotenv
+    load_dotenv(Path(__file__).resolve().parents[2] / ".env", override=False)
     from langchain_google_genai import ChatGoogleGenerativeAI
     options = {'model': model, 'vertexai': backend == 'vertex',
                'temperature': 0, 'timeout': 60, 'max_retries': 0}

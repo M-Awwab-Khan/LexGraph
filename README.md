@@ -35,8 +35,9 @@ offline harness and generic model boundary pass 19 tests; no benchmark results e
 The owner selected Postgres + pgvector and Spec Kit. Specify CLI 1.1.3 was
 confirmed in the prior session. Generic command instructions are in
 `.specify/commands/`; automatic Codex slash registration is not configured.
-The owner selected generic Gemini/Vertex access and unlimited spending. Model
-names and credentials remain to configure; publication remains open.
+The owner selected generic Gemini/Vertex access and unlimited spending. Vertex
+credentials and model settings are copied locally with owner authorization;
+live-provider verification and publication remain open.
 
 ## Repeat the source experiment
 

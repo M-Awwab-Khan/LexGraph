@@ -169,3 +169,16 @@ injected invoke interface and lazy Google factory; do not couple harness metrics
 to a provider. Credentials stay external and explicit generation/judge model
 names remain unset. No live model calls were made. Unknown usage/cost stays null;
 unlimited budget does not mean unlogged spending.
+
+
+## ADR 019 — Reuse owner-authorized Vertex credentials (2026-10-11)
+
+Owner authorized using the AI credentials already configured in medi-connect's
+web environment, while displaying variable names only. Copy the service-account
+JSON into LexGraph's ignored .credentials directory and map Vertex project/region
+to GOOGLE_CLOUD_PROJECT/GOOGLE_CLOUD_LOCATION in ignored .env. Local credential
+and environment files use mode 0600; the credential directory uses 0700. Reuse
+the source chat model for generation/judging and preserve its embedding model
+setting. The optional Google factory loads .env without overriding process
+settings. Credential equality and mappings were checked without displaying
+values; the source environment is unchanged. No live provider call was made.

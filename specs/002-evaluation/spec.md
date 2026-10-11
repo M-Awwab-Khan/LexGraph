@@ -167,8 +167,8 @@ IDs and unverified spike text cannot be scored as approved evidence.
 
 All 50 original gold cases were approved separately by the owner. Storage and
 Spec Kit remain decided. Generic LangChain-compatible Gemini/Vertex access and
-unlimited spending are approved. Model names, credentials, real adapters and
-judge calibration remain to configure. All 619 LEGAL-UQA rows are acquired but
+unlimited spending are approved. Vertex credentials and model settings are configured locally using the owner-authorized
+medi-connect environment. Real adapters and judge calibration remain to build. All 619 LEGAL-UQA rows are acquired but
 quarantined pending reviewed date/evidence alignment. Publication/licensing is
 still open. See docs/evaluation.md and docs/evaluation-acceptance.json. No real
 benchmark runs exist. Stop and report before Spec 003.

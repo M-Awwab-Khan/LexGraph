@@ -53,7 +53,7 @@
   "limitations": [
     "All LEGAL-UQA rows need reviewed as_of/evidence alignment and gold approval",
     "No original multi-hop/Schedule dev cases: connected family held out; judge calibration gap recorded",
-    "No live model SDK/API verification or generation/judge model selection",
+    "Vertex credentials/models configured locally; no live SDK/API verification",
     "No real baseline/graph performance results; no model-output human reviews",
     "Dataset/source redistribution pending licensing review"
   ],
@@ -64,5 +64,13 @@
     "deselected_local_source_tests": 3,
     "seconds": 0.83,
     "hosted_ci_executed": false
+  },
+  "credentials_update": {
+    "source": "owner-authorized medi-connect web environment",
+    "values_logged": false,
+    "credentials_ignored": true,
+    "permissions_verified": true,
+    "model_calls": 0,
+    "evaluation_regression_tests_passed": 19
   }
 }

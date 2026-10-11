@@ -1,0 +1,3 @@
+# Optional live-provider integration; install before model-backed runs.
+langchain-google-genai>=4,<5
+python-dotenv>=1,<2

@@ -119,7 +119,8 @@ No real judge calibration or human model-output review has happened yet.
 
 The owner selected a generic interface, Gemini API or Vertex AI credentials,
 and unlimited spending. [Configuration](../eval/provider-config.json) records
-this decision; generation and judge model names remain unset.
+this decision; generation and judge model names now use the existing Vertex chat-model setting.
+The existing Vertex embedding-model setting is also recorded.
 `eval.harness.models.ModelInterface` accepts an injected `.invoke(messages)`
 client, records provider/model and token usage, and validates JSON judge output.
 The optional `google_client` factory lazily imports `langchain-google-genai`
@@ -128,7 +129,12 @@ to [LangChain's official reference](https://reference.langchain.com/python/langc
 Supply explicit model/backend; Vertex additionally requires a project. Configure
 keys through environment variables (`GOOGLE_API_KEY`/`GEMINI_API_KEY`) or Vertex
 Application Default Credentials, outside Git. Do not put keys in chat, manifests
-or source. The SDK has not been installed or tested against a live provider here.
+or source. The owner subsequently authorized reusing medi-connect AI credentials. They are
+copied into ignored `.credentials/vertex-service-account.json` (mode 0600);
+ignored `.env` holds the ADC path and project/region/model configuration. The
+Google factory loads this local environment without overriding existing process
+variables. Install `requirements-models.txt` before using it.
+The SDK has not been installed or tested against a live provider here.
 The model boundary was tested using an injected fake client. No paid calls ran.
 
 ## Acceptance and next gate
