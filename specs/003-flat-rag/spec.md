@@ -1,7 +1,7 @@
 # Feature Specification: Flat-RAG baseline
 
 **Branch:** 003-flat-rag | **Created:** 2026-10-11
-**Status:** Authorized by owner; implementation starting.
+**Status:** Accepted for the bounded first-run baseline; owner calibration and held-out human reviews complete.
 **Input:** Accepted Spec 001 graph, Spec 002 frozen gold and adapter contracts.
 
 ## User Scenarios & Testing

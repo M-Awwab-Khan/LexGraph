@@ -38,7 +38,7 @@ def make_index(corpus,embedder):
               'vectors_sha256':digest(normalized_json(vectors))}
     manifest['index_id']=digest(normalized_json(manifest))
     return {'manifest':manifest,'chunks':corpus['chunks'],'vectors':vectors,
-            'embedding_events':getattr(embedder,'events',[])}
+            'embedding_events':list(getattr(embedder,'events',[]))}
 
 def validate_index(index):
     manifest=index['manifest'];vectors=index['vectors'];chunks=index['chunks']

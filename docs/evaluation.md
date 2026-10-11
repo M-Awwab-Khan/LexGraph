@@ -105,7 +105,7 @@ references; required abstention is reported separately. No-retrieval citation
 and retrieval metrics are N/A with reasons. Results report strata and all
 exclusions, denominators, pending judgments and failures.
 
-Judge prompt `LexGraphPK-judge-v1` hides system identity and treats answer/evidence
+The Spec 003 judge prompt `LexGraphPK-judge-v2` supplies actual cited passages, hides system identity and treats answer/evidence
 JSON as untrusted data. Its output schema is validated; invalid decisions remain
 pending and auditable. Before real held-out runs, calibrate on dev questions and
 record judge/human agreement and disagreements. Each real system run requires
@@ -113,7 +113,7 @@ human review of at least 10% (minimum 10, capped at run size), plus every bounda
 case and disputed decision. Save item ID, run hash, original judgment, reviewer,
 time, revised score and rationale; do not overwrite original judgments. A real
 run cannot be called human-reviewed until every required ID has such a record.
-No real judge calibration or human model-output review has happened yet.
+Both development calibration packs and both required held-out review samples were approved by the owner during Spec 003. See [reviewed baseline results](flat-baseline.md).
 
 ## Model interface
 
@@ -134,8 +134,7 @@ copied into ignored `.credentials/vertex-service-account.json` (mode 0600);
 ignored `.env` holds the ADC path and project/region/model configuration. The
 Google factory loads this local environment without overriding existing process
 variables. Install `requirements-models.txt` before using it.
-The SDK has not been installed or tested against a live provider here.
-The model boundary was tested using an injected fake client. No paid calls ran.
+Spec 003 installed the SDK in the isolated project virtual environment, verified live Vertex chat and document/query embeddings, and ran generation and judging. Exact dependency versions are pinned in `requirements-baseline.lock.txt`; billing charges remain unknown.
 
 ## Acceptance and next gate
 
@@ -143,5 +142,5 @@ The model boundary was tested using an injected fake client. No paid calls ran.
 model quality. Eleven fixtures exercise correct/partial/incorrect/unsupported,
 wrong-date/fabricated/unsupplied/missing citations, abstention/refusal and an
 intentional timeout. Repeat runs match logically. [Acceptance metadata](evaluation-acceptance.json)
-records SC-001–006 offline checks; SC-007 has no real run to review yet.
-Spec 003 has not started. The handoff requires reporting to the owner first.
+records the original SC-001–006 offline checks and subsequent live review completion.
+[Spec 003 acceptance](flat-baseline-acceptance.json) records the completed baseline and human-review gates. Spec 004 has not started.

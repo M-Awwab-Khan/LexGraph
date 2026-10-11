@@ -43,8 +43,10 @@ class FlatAdapter:
         day=request.get('as_of') or datetime.now(timezone.utc).date().isoformat();date.fromisoformat(day)
         raw=None;context=[];mapping={};prompt=None;event_start=len(getattr(self.embedder,'events',[]))
         try:
-            query=self.embedder.query(request['question'])
-            context=self.index.search(query,day,min(self.top_k,request.get('evidence_budget',16)))
+            # Coverage is local metadata: unknown dates need no remote embedding.
+            if any(c['covered_from']<=day<c['covered_until'] for c in self.index.index['chunks']):
+                query=self.embedder.query(request['question'])
+                context=self.index.search(query,day,min(self.top_k,request.get('evidence_budget',16)))
             mapping={c['id']:c['evidence_units'] for c in context}
             # The model receives no distances, gold cases, or hidden answers.
             passages=[{k:c[k] for k in ('id','label','text','state','covered_from','covered_until','evidence_units','sources')} for c in context]

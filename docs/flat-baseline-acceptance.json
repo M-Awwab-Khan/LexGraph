@@ -1,0 +1,136 @@
+{
+  "status": "accepted for bounded first-run baseline; owner human reviews complete",
+  "recorded_at": "2026-10-11T17:09:47.211797+00:00",
+  "branch": "003-flat-rag",
+  "first_run_implementation_commit": "d58dbdc",
+  "first_run_source_manifest": "docs/baseline-implementation.json",
+  "corpus_sha256": "dd525979ed5b36eedf7b37eb2cb05737e73678a8066f417d3d6f3988dc60c18e",
+  "index_id": "29a937868a34e22cb38008859f250090596281244bd1ea406b711e3686f9080f",
+  "dimension": 3072,
+  "reviewed_units": 37,
+  "chunks": 37,
+  "criteria": {
+    "SC-001": "PASS: deterministic reviewed-only corpus, exact span/provenance and hash tests",
+    "SC-002": "PASS: immutable vector validation/date/tie tests and five live pgvector/reference parity dates",
+    "SC-003": "PASS: schema/citation/control tests; uncovered dates now need no remote call; first-run failures preserved",
+    "SC-004": "PASS: 54 offline regressions, 11 database checks; source-independent CI selection tested",
+    "SC-005": "PASS: actual authorized Vertex chat and document/query probes succeeded; failures/usage logged",
+    "SC-006": "PASS: both seven-item dev packs reviewed and explicitly approved before held-out execution",
+    "SC-007": "PASS: 43 held-out attempts/system, failures retained; 23-item required human sample/system approved; two schema-only judge corrections audited"
+  },
+  "validation": {
+    "offline": {
+      "passed": 54,
+      "seconds": 30.97
+    },
+    "database": {
+      "passed": 11,
+      "seconds": 121.22
+    },
+    "baseline_and_harness_after_reliability_fixes": {
+      "passed": 26
+    },
+    "source_independent_ci_selection": {
+      "passed": 22,
+      "deselected_local_tests": 4
+    },
+    "hosted_ci_executed": false,
+    "fixture_logical_sha256": "96a2c9a333aff099fe87f3d8ebe6f9ba3e642f8eb227119fef85ae9c1c3dcc87"
+  },
+  "calibration_approval": "docs/reviews/baseline-calibration-owner.json",
+  "heldout_approval": "docs/reviews/baseline-heldout-owner.json",
+  "heldout_results": "results/flat-baseline-heldout.json",
+  "systems": {
+    "flat_rag": {
+      "attempted": 43,
+      "failures": 8,
+      "accuracy": {
+        "numerator": 58,
+        "denominator": 86,
+        "value": 0.6744186046511628,
+        "pending": 0,
+        "excluded": 0,
+        "reason": null
+      },
+      "temporal": {
+        "numerator": 29,
+        "denominator": 43,
+        "value": 0.6744186046511628,
+        "pending": 0,
+        "excluded": 0,
+        "reason": null
+      },
+      "citation_completeness": {
+        "numerator": 19,
+        "denominator": 42,
+        "value": 0.4523809523809524,
+        "pending": 0,
+        "excluded": 1,
+        "reason": null
+      },
+      "retrieval_recall": {
+        "numerator": 61,
+        "denominator": 71,
+        "value": 0.8591549295774648,
+        "pending": 0,
+        "excluded": 1,
+        "reason": null
+      },
+      "human_reviewed": 23,
+      "run_sha256": "6b67d9a7cce4dd162cea7f2745ec4d1ef7d0339c65587b41d6f2c280273f1b29"
+    },
+    "no_retrieval": {
+      "attempted": 43,
+      "failures": 1,
+      "accuracy": {
+        "numerator": 10,
+        "denominator": 86,
+        "value": 0.11627906976744186,
+        "pending": 0,
+        "excluded": 0,
+        "reason": null
+      },
+      "temporal": {
+        "numerator": 5,
+        "denominator": 43,
+        "value": 0.11627906976744186,
+        "pending": 0,
+        "excluded": 0,
+        "reason": null
+      },
+      "citation_completeness": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "pending": 0,
+        "excluded": 43,
+        "reason": "not-applicable/zero-denominator"
+      },
+      "retrieval_recall": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "pending": 0,
+        "excluded": 43,
+        "reason": "not-applicable/zero-denominator"
+      },
+      "human_reviewed": 23,
+      "run_sha256": "7f67ad0fd020c10e87534d2141aa86af5a00f95280f726896644ec1e15962f9d"
+    }
+  },
+  "post_first_run_changes": [
+    "Generic local-coverage guard removes needless remote embedding for uncovered dates; validated offline, no held-out rerun",
+    "Embedding usage counters copied into cache snapshots; metadata duplicates removed",
+    "Provider auto_truncate=False made explicit as already declared"
+  ],
+  "limitations": [
+    "First flat run includes eight HTTP 429 failures; control includes one HTTP 504 failure",
+    "Small approved corpus often fits entirely within evidence budget 16",
+    "Strict compound-gold citation completeness remains separate from accuracy and support precision",
+    "Dev set lacks multi-hop/Schedule calibration cases",
+    "619 LEGAL-UQA rows quarantined; broader current wording remains unverified",
+    "No graph retrieval/system comparison yet; billing charges unknown/null",
+    "First-run results measure d58dbdc; later reliability fixes were not rerun on held-out data"
+  ],
+  "next": "Spec 004 deterministic graph query API; not started"
+}

@@ -39,7 +39,7 @@ class VertexEmbeddings:
             from google.genai import types
             vectors=[]
             for text in texts:
-                r=self.genai.models.embed_content(model=self.model,contents=text,config=types.EmbedContentConfig(task_type=task))
+                r=self.genai.models.embed_content(model=self.model,contents=text,config=types.EmbedContentConfig(task_type=task,auto_truncate=False))
                 vectors.append(r.embeddings[0].values)
                 self.events.append({'task':task,'count':1,'input_tokens':None,'cost':None})
             return vectors

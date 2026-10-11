@@ -147,3 +147,24 @@ See evaluation-acceptance.json and evaluation.md. SC-001–006 pass offline;
 SC-007 is conditional on a real run, with a defined minimum human-review protocol
 but no real run reviewed. These checks provide no model-performance evidence.
 Spec 003 remains unstarted, per the handoff report gate.
+
+
+## Spec 003 acceptance — 2026-10-11
+
+54 offline tests passed in 30.97s; 11 Docker/Postgres integration tests passed in
+121.22s. CI's source-independent selection passed 22 checks with four explicitly
+local-source checks deselected. Baseline/harness tests passed 26 checks after
+post-run reliability fixes. All ingestion fingerprints/invariants remain intact.
+The constitution mirror is unchanged.
+
+Actual Vertex chat/document/query probes succeeded. A 37-chunk, 3072-dimension
+pgvector index matches reference ranking on five dates. Both seven-case dev packs
+were owner-reviewed before held-out calls. Both held-out systems attempted all
+43 items. Owner reviewed 23 required cases/system and approved two schema-only
+judge corrections; no pending judgments remain. Flat accuracy is 58/86, control
+10/86, including eight HTTP 429 and one HTTP 504 failures respectively.
+
+Acceptance and exact limitations are in flat-baseline-acceptance.json. Raw reports
+are immutable; later local-coverage/usage/truncation safeguards do not replace
+first-run scores. No graph comparison or LEGAL-UQA scoring occurred. Spec 004
+remains unstarted.

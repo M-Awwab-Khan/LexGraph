@@ -30,7 +30,7 @@
     "cases": 11,
     "intentional_timeouts": 1,
     "repeat_logical_match": true,
-    "logical_sha256": "65aa8c731b7583767089798675d1cf1cfac5516c5a66bcf8e4b8f8efef2926fc",
+    "logical_sha256": "96a2c9a333aff099fe87f3d8ebe6f9ba3e642f8eb227119fef85ae9c1c3dcc87",
     "benchmark_results": false
   },
   "tests": {
@@ -72,5 +72,14 @@
     "permissions_verified": true,
     "model_calls": 0,
     "evaluation_regression_tests_passed": 19
+  },
+  "subsequent_spec_003": {
+    "acceptance": "docs/flat-baseline-acceptance.json",
+    "judge_prompt": "LexGraphPK-judge-v2",
+    "real_dev_runs": 2,
+    "real_heldout_runs": 2,
+    "human_reviews_complete": true,
+    "heldout_ledger": "docs/reviews/baseline-heldout-owner.json",
+    "fixture_metadata_and_zero_evidence_denominator_updated": true
   }
 }

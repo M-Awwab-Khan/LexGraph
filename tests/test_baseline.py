@@ -87,6 +87,9 @@ def test_adapter_only_sees_retrieved_evidence_and_flags_citations(corpus):
     model.reply['claims'][0]['citations']=[]
     assert adapter.answer({'question':'test','as_of':'2011-01-01'})['verifier_flags'][0]['kind']=='missing-citation'
     count=len(model.calls)
+    class OfflineEmbedding(Embedding):
+        def query(self,text):raise AssertionError('No remote call for an uncovered date')
+    adapter.embedder=OfflineEmbedding()
     empty=adapter.answer({'question':'test','as_of':'2026-10-11'})
     assert empty['abstained'] and empty['claims']==[] and len(model.calls)==count
 

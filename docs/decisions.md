@@ -212,3 +212,28 @@ before held-out execution. Pin model/index/prompt/split configuration in the
 calibration ledger. Do not treat gold approval as approval of model outputs or
 self-approve the required human sample. Financial charges stay unknown rather
 than substituting zero for missing billing data.
+
+
+## ADR 023 — Preserve first held-out failures and reviewed score revisions (2026-10-11)
+
+The first held-out runs attempted 43 items per system. Flat-RAG recorded eight
+HTTP 429 failures; control recorded one HTTP 504 failure. No failed item was
+retried or dropped. Two malformed judge schemas left scores pending. The owner
+reviewed 23 required items per system and explicitly approved schema-only fixes
+for flat original/029 and control original/042; both accuracy scores remain zero.
+The ledger and effective summary preserve original raw judgments separately.
+Flat accuracy is 58/86 and control 10/86, including provider failures. Citation
+precision on cited claims is not completeness: strict gold-claim completeness
+is 19/42 for flat-RAG. No graph performance claim follows from these numbers.
+
+## ADR 024 — Post-run reliability fixes do not rewrite held-out performance (2026-10-11)
+
+Uncovered dates previously requested a remote query embedding before returning
+an empty result; this produced an avoidable rate-limit failure on a required
+abstention. Check local reviewed date coverage first, so unknown dates abstain
+without any model/embedding call. This is a generic coverage/failure safeguard,
+not question-specific retrieval tuning. First held-out artifacts remain unchanged;
+no held-out rerun or replacement score is reported. Also snapshot embedding usage
+lists rather than sharing mutable counters, and explicitly disable provider
+embedding truncation as declared in the configuration. First run implementation
+is pinned at d58dbdc; subsequent fixes are distinguished in acceptance metadata.

@@ -104,3 +104,52 @@ reviewer/time, correction and rationale. Preserve original model/judge outputs.
 No held-out score may guide changes to retrieval, prompts, questions or gold.
 Results remain provisional until the required review is recorded. A graph-quality
 comparison must wait until later graph adapters exist.
+
+
+## Recorded development calibration
+
+Both seven-item dev runs completed without generation failures. The owner reviewed
+and approved both concrete model/judge packs; approval, configuration hash and
+run hashes are in docs/reviews/baseline-calibration-owner.json. The approved review
+explicitly flags an incorrect closed-book refusal which the judge had labeled
+temporally correct. Deterministic scoring counts this refusal as a failure.
+Cases requiring abstention have no gold retrieval units and do not inflate the
+all-gold recall denominator. Prior raw dev reports are preserved; these scoring
+corrections apply to the subsequent held-out runs. Dev scores are calibration
+data, not held-out performance claims.
+
+
+## First held-out results and acceptance
+
+43 questions per system. Owner reviewed 23 required cases per system, including
+all selected boundary/dispute cases and the two malformed judges. The two approved
+schema corrections retain accuracy 0, leaving original model outputs untouched.
+Effective human-review status and scores live in the tracked summary; immutable
+raw reports retain their initial human_review_completed:false status and link to
+the external approval ledger for final interpretation.
+
+| Metric | Flat-RAG | Closed-book control |
+|---|---:|---:|
+| Accuracy | 58/86 = 67.4% | 10/86 = 11.6% |
+| Temporal correctness | 29/43 = 67.4% | 5/43 = 11.6% |
+| Gold-claim citation completeness | 19/42 = 45.2% | N/A |
+| Retrieval recall of gold units | 61/71 = 85.9% | N/A |
+| Failed provider attempts | 8/43 (HTTP 429) | 1/43 (HTTP 504) |
+
+Cited-claim support precision is 100% under the reviewed judge decisions, but
+this excludes citation-free refusals and failed requests; it must not be presented
+as complete coverage. Completeness uses the frozen compound-gold/all-required-unit
+mapping and may penalize fragmented claims/citations even when answer accuracy is
+correct. The control's questions ask about reviewed evidence scope; these results
+must not be generalized to model legal knowledge. Actual token usage is recorded;
+unknown failure usage and monetary charges remain null, not zero.
+
+No failed item was retried, removed or replaced. Unlimited spending does not lift
+Vertex request/capacity limits. Future comparisons should explicitly account for
+provider availability. After the first runs, a generic coverage guard was added
+so uncovered dates need no remote embedding; usage snapshot sharing was corrected,
+and provider truncation was disabled explicitly. These are later reliability
+changes, not a revised held-out score. First-run implementation remains pinned at
+d58dbdc; no held-out rerun or test-driven prompt/ranking adjustment was made.
+See docs/flat-baseline-acceptance.json and results/flat-baseline-heldout.json.
+Spec 004 has not started.

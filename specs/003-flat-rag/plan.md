@@ -36,3 +36,10 @@ Independent chunk/hash/date/cosine/schema/citation failure tests; original harne
 regression; live connectivity and Postgres parity; dev and held-out reports with
 exact source/index/model/prompt hashes. One question group stays in one split;
 held-out outputs never guide implementation tuning.
+
+## Completion
+
+All acceptance criteria are recorded in docs/flat-baseline-acceptance.json. First
+held-out runs and required human review are complete; provider failures remain
+in denominators. Subsequent reliability fixes are distinguished from d58dbdc
+first-run results and have not been rerun against held-out questions.
