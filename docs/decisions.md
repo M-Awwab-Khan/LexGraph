@@ -139,3 +139,33 @@ coverage baseline. Baseline dates are demonstration limits, not commencement.
 Postgres checks event dates against effective/sunset instrument dates. Broad
 unknown/proposal/order context never creates dated AMENDS. No extra historical
 wording is promoted by this revision; existing owner approval suffices.
+
+
+## ADR 016 — Dataset edition and license uncertainty (2026-10-11)
+
+Pin HF revision and author repository commit. Import every HF row and preserve
+bilingual fields; reconcile 621 author CSV rows to 619 distinct question texts
+without combining differing duplicate answers. Exact context correspondence is
+not a reviewed legal date: the linked PDF cutoff is 2018-05-31 while the paper
+bibliography calls it 2023. Quarantine all 619 until reviewed row-level alignment.
+Repository MIT is recorded separately from absent HF license metadata; publication
+remains undecided.
+
+## ADR 017 — Gold approval and connected-family held-out split (2026-10-11)
+
+Owner reviewed the concrete pack and replied “yes i saw, and i approve it”. Pin
+all 50 case hashes and accepted graph bundle in a separate approval ledger; keep
+approved candidate bytes unchanged. Four cases test required abstention. Freeze
+whole-provision groups before model runs and hold out the connected temporary
+proviso/Schedule family. This yields 7 dev and 43 test originals; no multi-hop or
+Schedule dev examples remain. Record calibration limitations instead of leaking
+boundary variants into dev or changing splits after results.
+
+## ADR 018 — Generic Google model access and owner spending choice (2026-10-11)
+
+Owner requested a generic interface such as LangChain/LangGraph, plans to supply
+Gemini/Vertex credentials, and explicitly set an unlimited cap. Implement an
+injected invoke interface and lazy Google factory; do not couple harness metrics
+to a provider. Credentials stay external and explicit generation/judge model
+names remain unset. No live model calls were made. Unknown usage/cost stays null;
+unlimited budget does not mean unlogged spending.

@@ -1,0 +1,15 @@
+{
+  "framework": "langchain-compatible invoke interface",
+  "preferred_backends": [
+    "Gemini API",
+    "Vertex AI"
+  ],
+  "generation_model": null,
+  "judge_model": null,
+  "spending_cap": null,
+  "spending_cap_policy": "unlimited, explicitly approved by owner",
+  "credentials": "owner will configure keys/Vertex credentials outside Git",
+  "model_calls_performed": 0,
+  "owner_statement": "for now use a generic interface like langchain/langgraph for model interaction, i will put in my gemini api key/vertex ai api key to use it, the spending cap is unlimited",
+  "recorded_at": "2026-10-11T16:10:12.624396+00:00"
+}

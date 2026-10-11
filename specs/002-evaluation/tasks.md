@@ -1,16 +1,22 @@
 # Tasks: Evaluation set and harness
 
-**Status:** Future work; no task checked complete. Depends on accepted Spec 001.
+**Status:** Offline implementation complete; owner approved all 50 original gold
+cases. Model-backed comparisons and human judge calibration await later adapters.
 
-- [ ] T001 Review spec; confirm graph coverage and stable reviewed gold identities.
-- [ ] T002 Locate author-associated LEGAL-UQA distribution, license and revision; snapshot.
-- [ ] T003 Normalize source rows and reconcile count/duplicates/edition alignment.
-- [ ] T004 Propose 50 original cases with claims, dated evidence and judgment flags.
-- [ ] T005 Obtain owner gold sign-off; quarantine unapproved/out-of-coverage cases.
-- [ ] T006 Freeze grouped dev/test split and offline smoke subset with hashes/seed.
-- [ ] T007 Define common adapters and immutable run/output record contracts.
-- [ ] T008 Implement ID/membership/date/gold checks with invalid-evidence fixtures.
-- [ ] T009 Implement metric denominators, N/A rules, failure reporting and fixture adapters.
-- [ ] T010 Run deterministic smoke suite and repeat-run equivalence check.
-- [ ] T011 Review judge rubric/provider/budget and human calibration protocol.
-- [ ] T012 Produce SC-001–007 acceptance evidence and report before Spec 003.
+- [x] T001 Review spec and accepted graph coverage/identities.
+- [x] T002 Acquire pinned author-associated LEGAL-UQA and license metadata.
+- [x] T003 Normalize 619 rows; reconcile author duplicates and edition limitations.
+- [x] T004 Author 50 dated original cases with claims and evidence.
+- [x] T005 Record exact owner gold approval; validate all 50 hash pins.
+- [x] T006 Freeze grouped split and synthetic smoke cases with hashes/seed.
+- [x] T007 Implement common adapters and immutable run/output contracts.
+- [x] T008 Implement ID/membership/date/gold checks and invalid fixtures.
+- [x] T009 Implement denominators, N/A rules, failures and fixture adapters.
+- [x] T010 Run deterministic smoke and repeat equivalence checks.
+- [x] T011 Define rubric/human protocol; record generic Gemini/Vertex and unlimited budget.
+- [x] T012 Record SC-001–007 offline acceptance and report before Spec 003.
+
+Conditional later work: select actual model names/configure credentials, calibrate
+judge on dev, execute real adapters and log the required human sample. SC-007 is
+not exercised because no real evaluation ran. All 619 benchmark rows stay
+quarantined pending reviewed dates/evidence mappings. See docs/evaluation.md.

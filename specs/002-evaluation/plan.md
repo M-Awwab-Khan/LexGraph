@@ -1,6 +1,6 @@
 # Implementation Plan: Evaluation set and harness
 
-**Status:** Proposed draft. Implement only after Spec 001 acceptance.
+**Status:** Offline implementation complete after Spec 001 acceptance.
 **Spec:** [spec.md](spec.md).
 
 ## Constitution check
@@ -31,5 +31,6 @@ when those systems and provider configurations exist. No fabricated real scores.
 
 ## Stop
 
-Review Spec 001 and this draft with the owner before starting Spec 003. Pending
-review is visible; drafting this plan does not imply Spec 001 acceptance.
+Report offline acceptance and exclusions to the owner before starting Spec 003.
+Spec 001 acceptance and all 50 original gold approvals are recorded. Real system
+adapters, judge calibration and model-output human review belong to later runs.

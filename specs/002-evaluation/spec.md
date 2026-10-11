@@ -1,8 +1,8 @@
 # Feature Specification: Evaluation set and harness
 
-**Feature Branch:** `002-evaluation` (proposed; not created)
+**Feature Branch:** `002-evaluation`
 **Created:** 2026-10-10
-**Status:** Owner approved; ready for implementation after completed Spec 001 scoped acceptance
+**Status:** Offline implementation accepted; 50 original gold cases owner-approved; real comparisons pending
 **Input:** Handoff, constitution 1.0.0, source/reconstruction spike and approved Spec 001.
 
 ## User Scenarios & Testing
@@ -87,7 +87,7 @@ mapping ambiguity; retroactive changes; future dates outside source coverage.
 - **FR-001:** Acquire LEGAL-UQA from an author-associated public distribution
   linked by the paper, pin revision/license/hash, and retain raw provenance.
   [Paper](https://arxiv.org/abs/2410.13013) title and 619-pair description were
-  verified on 2026-10-10; dataset distribution and license have not been acquired.
+  verified on 2026-10-10; pinned distribution and license metadata now acquired (docs/legal-uqa-manifest.json).
 - **FR-002:** Normalize into one explicit question schema: ID, source dataset and
   row ID, English question/answer/context, original Urdu fields, primary/secondary
   tags, `as_of`, date basis, gold citations/claims, review status, legal-judgment
@@ -163,10 +163,12 @@ IDs and unverified spike text cannot be scored as approved evidence.
   are logged in any real evaluated run. Judge-human disagreements and revisions
   remain auditable; calibration is on dev data, never held-out test feedback.
 
-## Open decisions and dependencies
+## Remaining dependencies
 
-Owner's approved historical scope and human reviews; dataset license/revision and
-edition alignment; accepted graph IDs; LLM provider, generation/judge budget and
-judge calibration. None is silently selected. Postgres + pgvector and Spec Kit
-are already decided. No dataset, original gold set, harness or benchmark run has
-been implemented in this draft. Stop and report before Spec 003.
+All 50 original gold cases were approved separately by the owner. Storage and
+Spec Kit remain decided. Generic LangChain-compatible Gemini/Vertex access and
+unlimited spending are approved. Model names, credentials, real adapters and
+judge calibration remain to configure. All 619 LEGAL-UQA rows are acquired but
+quarantined pending reviewed date/evidence alignment. Publication/licensing is
+still open. See docs/evaluation.md and docs/evaluation-acceptance.json. No real
+benchmark runs exist. Stop and report before Spec 003.

@@ -121,9 +121,29 @@ structural identity coverage. Passing does not certify all current wording,
 operational legal-force history or 2026 currency. Unknown/proposed documents
 cannot create dated AMENDS. Source defects outside approved scope remain
 quarantined; no inferred fixes or unsupported legal dates are emitted.
-Spec 002 implementation and Spec 003 remain unstarted.
+Spec 001 acceptance was followed by the offline Spec 002 implementation below.
 
 The final normalized fingerprint comparison, including the ingestion manifest,
 was rerun after expansion: **1 passed, 10 deselected in 18.68s**. Both databases
 match all 12 tables with only ingestion-run timestamps excluded. Whitespace and
 constitution mirror checks passed; raw and derived legal text remain ignored.
+
+
+## Spec 002 offline acceptance — 2026-10-11
+
+LEGAL-UQA: 619/619 imported; zero unexplained losses/duplicate IDs/missing fields;
+all 619 contexts exactly match author context IDs. All remain quarantined pending
+reviewed dates and evidence mapping. The linked PDF's 2018 edition cutoff is not
+silently replaced by the paper's bibliography year or retrieval date.
+
+Owner approved all 50 original gold cases; exact case/pack hashes and all dated
+graph IDs validate. Frozen originals have 7 dev / 43 test cases; whole connected
+Schedule/proviso family remains held out. No held-out model scores were inspected.
+Offline evaluation tests: **19 passed in 2.31s**. The synthetic smoke suite repeats
+with identical logical results and contains 11 attempts, including one intentional
+timeout. The generic model interface is fake-client tested; no actual model calls.
+
+See evaluation-acceptance.json and evaluation.md. SC-001–006 pass offline;
+SC-007 is conditional on a real run, with a defined minimum human-review protocol
+but no real run reviewed. These checks provide no model-performance evidence.
+Spec 003 remains unstarted, per the handoff report gate.
