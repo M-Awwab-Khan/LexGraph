@@ -237,3 +237,18 @@ no held-out rerun or replacement score is reported. Also snapshot embedding usag
 lists rather than sharing mutable counters, and explicitly disable provider
 embedding truncation as declared in the configuration. First run implementation
 is pinned at d58dbdc; subsequent fixes are distinguished in acceptance metadata.
+
+## ADR 025 — Owner-requested sequential retry follow-up (2026-10-11)
+
+The owner requested retrying the nine failed requests sequentially. The eight
+flat-RAG failures occurred at query embedding before context/generation; the
+control failure occurred during generation. Use concurrency one and a 15-second
+pause between questions. Original first-run reports and approved scores remain
+unchanged. Seven flat retries and the control retry returned answers; one flat
+generation returned HTTP 504. No embedding HTTP 429 recurred. One retry judge
+call failed; a separate sequential judge-only attempt on the saved answer
+succeeded. Preserve all attempts and distinguish the generic local coverage
+guard already implemented after the first run. The owner reviewed and approved
+all nine retry cases including the follow-up judgment. Combined follow-up
+accuracy is 70/86 (81.4%) flat-RAG and 10/86 (11.6%) control. This is an approved
+conditional retry experiment, not a replacement of the first-run benchmark.

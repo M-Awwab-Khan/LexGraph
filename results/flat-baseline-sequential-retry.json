@@ -1,0 +1,899 @@
+{
+  "kind": "sequential failed-request retry follow-up; original results unchanged",
+  "recorded_at": "2026-10-11T18:05:21.594268+00:00",
+  "human_review_completed": true,
+  "concurrency": 1,
+  "pause_seconds": 15,
+  "retry_records": {
+    "flat_rag": {
+      "original/008": {
+        "report_directory": "results/runs/baseline-retry-20261011T175323Z-866d451a/flat_rag/original-008/20261011T175352Z-c0934b1b",
+        "logical_sha256": "59ac64b6131e481c6de9df450baebf313f2546a4d55ec72742358740d745b131",
+        "status": "ok",
+        "judgment_error": null,
+        "score": {
+          "id": "original/008",
+          "dataset": "original",
+          "stratum": "temporal",
+          "failed": false,
+          "failure": null,
+          "accuracy": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1.0,
+            "reason": null
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "reason": "not an abstention case"
+          },
+          "temporal": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0,
+            "reason": null
+          },
+          "citation_resolution": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0,
+            "reason": null
+          },
+          "citation_completeness": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0,
+            "reason": null
+          },
+          "retrieval_recall": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0,
+            "reason": null
+          },
+          "judge_disputed": false
+        }
+      },
+      "original/009": {
+        "report_directory": "results/runs/baseline-retry-20261011T175323Z-866d451a/flat_rag/original-009/20261011T175522Z-dc7f054e",
+        "logical_sha256": "3883be8afe9e57b2215f4e50fbffef4045b7bfad836977c24781c3c410402036",
+        "status": "ok",
+        "judgment_error": null,
+        "score": {
+          "id": "original/009",
+          "dataset": "original",
+          "stratum": "temporal",
+          "failed": false,
+          "failure": null,
+          "accuracy": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1.0,
+            "reason": null
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "reason": "not an abstention case"
+          },
+          "temporal": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0,
+            "reason": null
+          },
+          "citation_resolution": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1.0,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1.0,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1.0,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1.0,
+            "reason": null
+          },
+          "citation_completeness": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0,
+            "reason": null
+          },
+          "retrieval_recall": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0,
+            "reason": null
+          },
+          "judge_disputed": false
+        },
+        "judge_followup": "results/runs/baseline-retry-20261011T175323Z-866d451a/judge-followup-12af84e8/flat_rag-original-009.json",
+        "judge_followup_sha256": "55d7ac09b8b3d1616881a0ea5180d8c4bb49c4882fecaab53c9ff95832c6a4a6"
+      },
+      "original/010": {
+        "report_directory": "results/runs/baseline-retry-20261011T175323Z-866d451a/flat_rag/original-010/20261011T175637Z-aafa9a63",
+        "logical_sha256": "1a1f1db4513946aae4a18eb8145e21c5f67b3cee8fe4892c82b98e3ef1b41f6f",
+        "status": "error",
+        "judgment_error": null,
+        "score": {
+          "id": "original/010",
+          "dataset": "original",
+          "stratum": "temporal",
+          "failed": true,
+          "failure": {
+            "exception_type": "GoogleAPIError",
+            "status": 504
+          },
+          "accuracy": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0.0,
+            "reason": null
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "reason": "not an abstention case"
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0,
+            "reason": null
+          },
+          "citation_resolution": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "reason": "zero-denominator"
+          },
+          "citation_membership": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "reason": "zero-denominator"
+          },
+          "citation_date": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "reason": "zero-denominator"
+          },
+          "support_precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "reason": "zero-denominator"
+          },
+          "citation_completeness": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0,
+            "reason": null
+          },
+          "retrieval_recall": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0,
+            "reason": null
+          },
+          "judge_disputed": false
+        }
+      },
+      "original/013": {
+        "report_directory": "results/runs/baseline-retry-20261011T175323Z-866d451a/flat_rag/original-013/20261011T175719Z-43a72179",
+        "logical_sha256": "ac97606a3fbee0592368dd15ff18d25b73982836aa2fe28e90de49716a75aac6",
+        "status": "ok",
+        "judgment_error": null,
+        "score": {
+          "id": "original/013",
+          "dataset": "original",
+          "stratum": "temporal",
+          "failed": false,
+          "failure": null,
+          "accuracy": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0.0,
+            "reason": null
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "reason": "not an abstention case"
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0,
+            "reason": null
+          },
+          "citation_resolution": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "reason": "zero-denominator"
+          },
+          "citation_membership": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "reason": "zero-denominator"
+          },
+          "citation_date": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "reason": "zero-denominator"
+          },
+          "support_precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "reason": "zero-denominator"
+          },
+          "citation_completeness": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0,
+            "reason": null
+          },
+          "retrieval_recall": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0,
+            "reason": null
+          },
+          "judge_disputed": false
+        }
+      },
+      "original/020": {
+        "report_directory": "results/runs/baseline-retry-20261011T175323Z-866d451a/flat_rag/original-020/20261011T175738Z-5b7a2e24",
+        "logical_sha256": "74d8103edd81d4c924c5fd599dd6812f68fb406e55f3c87e71c3ce49e3892cf2",
+        "status": "ok",
+        "judgment_error": null,
+        "score": {
+          "id": "original/020",
+          "dataset": "original",
+          "stratum": "temporal",
+          "failed": false,
+          "failure": null,
+          "accuracy": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1.0,
+            "reason": null
+          },
+          "required_abstention": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0,
+            "reason": null
+          },
+          "temporal": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0,
+            "reason": null
+          },
+          "citation_resolution": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "reason": "zero-denominator"
+          },
+          "citation_membership": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "reason": "zero-denominator"
+          },
+          "citation_date": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "reason": "zero-denominator"
+          },
+          "support_precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "reason": "zero-denominator"
+          },
+          "citation_completeness": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "reason": "zero-denominator"
+          },
+          "retrieval_recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "reason": "zero-denominator"
+          },
+          "all_gold_recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "reason": "no required evidence"
+          },
+          "judge_disputed": false
+        }
+      },
+      "original/022": {
+        "report_directory": "results/runs/baseline-retry-20261011T175323Z-866d451a/flat_rag/original-022/20261011T175814Z-55c5367f",
+        "logical_sha256": "b58315fd0c316952959be36aa39fef2f80520ad7c17c2424e5d27157ded90469",
+        "status": "ok",
+        "judgment_error": null,
+        "score": {
+          "id": "original/022",
+          "dataset": "original",
+          "stratum": "multi-hop",
+          "failed": false,
+          "failure": null,
+          "accuracy": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1.0,
+            "reason": null
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "reason": "not an abstention case"
+          },
+          "temporal": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0,
+            "reason": null
+          },
+          "citation_resolution": {
+            "numerator": 3,
+            "denominator": 3,
+            "value": 1.0,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 3,
+            "denominator": 3,
+            "value": 1.0,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 3,
+            "denominator": 3,
+            "value": 1.0,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 3,
+            "denominator": 3,
+            "value": 1.0,
+            "reason": null
+          },
+          "citation_completeness": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0,
+            "reason": null
+          },
+          "retrieval_recall": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1.0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0,
+            "reason": null
+          },
+          "judge_disputed": false
+        }
+      },
+      "original/023": {
+        "report_directory": "results/runs/baseline-retry-20261011T175323Z-866d451a/flat_rag/original-023/20261011T175853Z-a8b488b2",
+        "logical_sha256": "0137d5aa797f4f0a01426fc9f1edca6807b9aa566c06eba2be7f6e031803d7bf",
+        "status": "ok",
+        "judgment_error": null,
+        "score": {
+          "id": "original/023",
+          "dataset": "original",
+          "stratum": "multi-hop",
+          "failed": false,
+          "failure": null,
+          "accuracy": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1.0,
+            "reason": null
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "reason": "not an abstention case"
+          },
+          "temporal": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0,
+            "reason": null
+          },
+          "citation_resolution": {
+            "numerator": 3,
+            "denominator": 3,
+            "value": 1.0,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 3,
+            "denominator": 3,
+            "value": 1.0,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 3,
+            "denominator": 3,
+            "value": 1.0,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 3,
+            "denominator": 3,
+            "value": 1.0,
+            "reason": null
+          },
+          "citation_completeness": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0,
+            "reason": null
+          },
+          "retrieval_recall": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1.0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0,
+            "reason": null
+          },
+          "judge_disputed": false
+        }
+      },
+      "original/024": {
+        "report_directory": "results/runs/baseline-retry-20261011T175323Z-866d451a/flat_rag/original-024/20261011T175928Z-90b3fbd8",
+        "logical_sha256": "2ef6a22eca429a6879107bc08192b5bca6d8f1f3ff2474889978dc025b4d959d",
+        "status": "ok",
+        "judgment_error": null,
+        "score": {
+          "id": "original/024",
+          "dataset": "original",
+          "stratum": "multi-hop",
+          "failed": false,
+          "failure": null,
+          "accuracy": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1.0,
+            "reason": null
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "reason": "not an abstention case"
+          },
+          "temporal": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0,
+            "reason": null
+          },
+          "citation_resolution": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1.0,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1.0,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1.0,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1.0,
+            "reason": null
+          },
+          "citation_completeness": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0,
+            "reason": null
+          },
+          "retrieval_recall": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1.0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0,
+            "reason": null
+          },
+          "judge_disputed": false
+        }
+      }
+    },
+    "no_retrieval": {
+      "original/014": {
+        "report_directory": "results/runs/baseline-retry-20261011T175323Z-866d451a/no_retrieval/original-014/20261011T175952Z-8f755ece",
+        "logical_sha256": "e5fc5f9f554a8f8991c8480858cad99ee9dfa879159816ac6ddfb1f99e9911a2",
+        "status": "ok",
+        "judgment_error": null,
+        "score": {
+          "id": "original/014",
+          "dataset": "original",
+          "stratum": "temporal",
+          "failed": false,
+          "failure": null,
+          "accuracy": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0.0,
+            "reason": null
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "reason": "not an abstention case"
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0,
+            "reason": null
+          },
+          "citation_resolution": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "reason": "not applicable to no-retrieval research control"
+          },
+          "citation_membership": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "reason": "not applicable to no-retrieval research control"
+          },
+          "citation_date": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "reason": "not applicable to no-retrieval research control"
+          },
+          "support_precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "reason": "not applicable to no-retrieval research control"
+          },
+          "citation_completeness": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": null,
+            "reason": "not applicable to no-retrieval research control"
+          },
+          "retrieval_recall": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": null,
+            "reason": "not applicable to no-retrieval research control"
+          },
+          "all_gold_recall": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": null,
+            "reason": "not applicable to no-retrieval research control"
+          },
+          "judge_disputed": false
+        }
+      }
+    }
+  },
+  "systems": {
+    "flat_rag": {
+      "original_accuracy": {
+        "numerator": 58,
+        "denominator": 86,
+        "value": 0.6744186046511628,
+        "pending": 0,
+        "excluded": 0,
+        "reason": null
+      },
+      "retried": 8,
+      "retry_failures": 1,
+      "parent_run_sha256": "6b67d9a7cce4dd162cea7f2745ec4d1ef7d0339c65587b41d6f2c280273f1b29",
+      "owner_reviewed_aggregate_after_retries": {
+        "accuracy": {
+          "numerator": 70,
+          "denominator": 86,
+          "value": 0.813953488372093,
+          "pending": 0,
+          "excluded": 0,
+          "reason": null
+        },
+        "temporal": {
+          "numerator": 35,
+          "denominator": 43,
+          "value": 0.813953488372093,
+          "pending": 0,
+          "excluded": 0,
+          "reason": null
+        },
+        "required_abstention": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 42,
+          "reason": null
+        },
+        "citation_resolution": {
+          "numerator": 71,
+          "denominator": 71,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 9,
+          "reason": null
+        },
+        "citation_membership": {
+          "numerator": 71,
+          "denominator": 71,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 9,
+          "reason": null
+        },
+        "citation_date": {
+          "numerator": 71,
+          "denominator": 71,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 9,
+          "reason": null
+        },
+        "support_precision": {
+          "numerator": 58,
+          "denominator": 58,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 9,
+          "reason": null
+        },
+        "citation_completeness": {
+          "numerator": 21,
+          "denominator": 42,
+          "value": 0.5,
+          "pending": 0,
+          "excluded": 1,
+          "reason": null
+        },
+        "retrieval_recall": {
+          "numerator": 71,
+          "denominator": 71,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 1,
+          "reason": null
+        },
+        "all_gold_recall": {
+          "numerator": 42,
+          "denominator": 42,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 1,
+          "reason": null
+        },
+        "attempted": 43,
+        "failures": 1
+      }
+    },
+    "no_retrieval": {
+      "original_accuracy": {
+        "numerator": 10,
+        "denominator": 86,
+        "value": 0.11627906976744186,
+        "pending": 0,
+        "excluded": 0,
+        "reason": null
+      },
+      "retried": 1,
+      "retry_failures": 0,
+      "parent_run_sha256": "7f67ad0fd020c10e87534d2141aa86af5a00f95280f726896644ec1e15962f9d",
+      "owner_reviewed_aggregate_after_retries": {
+        "accuracy": {
+          "numerator": 10,
+          "denominator": 86,
+          "value": 0.11627906976744186,
+          "pending": 0,
+          "excluded": 0,
+          "reason": null
+        },
+        "temporal": {
+          "numerator": 5,
+          "denominator": 43,
+          "value": 0.11627906976744186,
+          "pending": 0,
+          "excluded": 0,
+          "reason": null
+        },
+        "required_abstention": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 42,
+          "reason": null
+        },
+        "citation_resolution": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "pending": 0,
+          "excluded": 43,
+          "reason": "not-applicable/zero-denominator"
+        },
+        "citation_membership": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "pending": 0,
+          "excluded": 43,
+          "reason": "not-applicable/zero-denominator"
+        },
+        "citation_date": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "pending": 0,
+          "excluded": 43,
+          "reason": "not-applicable/zero-denominator"
+        },
+        "support_precision": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "pending": 0,
+          "excluded": 43,
+          "reason": "not-applicable/zero-denominator"
+        },
+        "citation_completeness": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "pending": 0,
+          "excluded": 43,
+          "reason": "not-applicable/zero-denominator"
+        },
+        "retrieval_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "pending": 0,
+          "excluded": 43,
+          "reason": "not-applicable/zero-denominator"
+        },
+        "all_gold_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "pending": 0,
+          "excluded": 43,
+          "reason": "not-applicable/zero-denominator"
+        },
+        "attempted": 43,
+        "failures": 0
+      }
+    }
+  },
+  "source_sha256": {
+    "scripts/retry_baseline_failures.py": "67366951ed3c248ab2291fd1e6b612c9095e67ddcca8e3a523552abfd5fb92f8",
+    "src/baseline/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/baseline/adapters.py": "61f1f67baa63ef11b28f71a71481a05add6852fa61d0218adc6d909a33c83475",
+    "src/baseline/corpus.py": "ee58f9ddc7d8b0ac78c02092812d07bac676a7229b5866960ec735ab2e5de32b",
+    "src/baseline/index.py": "03654a4acd5f3b29e3289f233505745500d3e61a0a186211793fbafa4198609d",
+    "src/baseline/provider.py": "c433f275bd1f7e8c66741ed7ff36170238f18e9beb0ca15b965d5f8fa29d5eb3",
+    "scripts/retry_baseline_judges.py": "bb026705131782c3fc16a9e1e76490328911dfa25c577cc4ec952a55146097b0"
+  },
+  "limitations": [
+    "All nine retry cases and the follow-up judge decision were separately reviewed and approved by the owner",
+    "Conditional follow-up combines original successes with one new attempt per failed request",
+    "Original first-run results remain the primary frozen report",
+    "Local uncovered-date guard is active; not an exact original implementation rerun"
+  ],
+  "review_pack": "results/runs/baseline-retry-20261011T175323Z-866d451a/judge-followup-12af84e8/owner-review.md",
+  "review_pack_sha256": "7e5941e1403fffd9f5c449575cd60473abb29557a2c248a5b1bd9c84fae906dc",
+  "judge_followup_calls": 1,
+  "approval_ledger": "docs/reviews/baseline-sequential-retry-owner.json"
+}

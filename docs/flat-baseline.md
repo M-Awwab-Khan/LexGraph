@@ -153,3 +153,30 @@ changes, not a revised held-out score. First-run implementation remains pinned a
 d58dbdc; no held-out rerun or test-driven prompt/ranking adjustment was made.
 See docs/flat-baseline-acceptance.json and results/flat-baseline-heldout.json.
 Spec 004 has not started.
+
+## Sequential failure-retry follow-up (2026-10-11)
+
+At the owner's request, retry only the original eight flat-RAG failures and one
+control failure, with concurrency one and a 15-second pause between questions.
+All original flat failures occurred during query embedding; the control failure
+occurred during generation. No embedding HTTP 429 occurred in this follow-up.
+Seven of eight flat retries returned answers; original/010 reached generation
+but returned HTTP 504. The control original/014 returned an answer graded zero.
+Flat original/009's first judge call failed; a separate judge-only follow-up
+succeeded on its saved answer, with both audits preserved. The owner reviewed
+and approved all nine retry cases and the follow-up judgment.
+
+| Combined follow-up metric | Flat-RAG | Closed-book control |
+|---|---:|---:|
+| Accuracy | 70/86 = 81.4% | 10/86 = 11.6% |
+| Remaining generation/request failures | 1/43 | 0/43 |
+
+[Retry summary](../results/flat-baseline-sequential-retry.json) and
+[owner review ledger](reviews/baseline-sequential-retry-owner.json) pin the
+individual retry reports and review pack. These conditional follow-up results
+combine the original successful outputs with one new answer attempt per failed
+request. The local uncovered-date guard is active, so original/020 abstained
+without an embedding/generation call. Original accepted first-run results above
+remain unchanged; no prompts, gold answers, split or ranking were tuned. The
+absence of embedding 429 is consistent with a transient quota/capacity issue,
+but does not establish the exact provider cause or guarantee future availability.

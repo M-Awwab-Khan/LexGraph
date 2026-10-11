@@ -168,3 +168,14 @@ Acceptance and exact limitations are in flat-baseline-acceptance.json. Raw repor
 are immutable; later local-coverage/usage/truncation safeguards do not replace
 first-run scores. No graph comparison or LEGAL-UQA scoring occurred. Spec 004
 remains unstarted.
+
+## Sequential failed-request follow-up (2026-10-11)
+
+Nine failed requests retried with concurrency one and a 15-second pause. Eight
+returned answers, one flat generation returned HTTP 504; no embedding HTTP 429
+recurred. One failed judge call retried against its saved answer and succeeded.
+Both retry scripts pass syntax checks; frozen evaluation-input checks and index
+validation passed before execution. Review-pack and follow-up audit SHA-256,
+all nine owner records, zero pending score judgments and combined aggregate
+consistency checked. Original first-run report bytes and results remain intact.
+Owner-approved follow-up: flat 70/86, control 10/86; no next spec started.
