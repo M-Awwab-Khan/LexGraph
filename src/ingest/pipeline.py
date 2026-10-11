@@ -5,12 +5,12 @@ import json
 import re
 from pathlib import Path
 from .sources import SourceCatalog,SourceError
-from .parser import ARTICLE_PAGE,parse_article_page,parse_schedule,display_text,provenance
+from .parser import ARTICLE_PAGE,parse_article_page,parse_schedule,parse_document,display_text,provenance
 from .review import reviewed_versions,sources_of,digest,normalized_json
 
-PIPELINE_VERSION="001.1"
+PIPELINE_VERSION="001.2"
 
-def validate_bundle(bundle):
+def validate_bundle(bundle,approved=None):
     nodes={n["id"]:n for n in bundle["nodes"]}
     if len(nodes)!=len(bundle["nodes"]):raise ValueError("Duplicate node identity")
     versions={v["id"]:v for v in bundle["versions"]}
@@ -65,6 +65,31 @@ def validate_bundle(bundle):
         if op["instrument"] not in instruments or op["effective_on"]!=instruments[op["instrument"]]["effective_on"]:raise ValueError("Undated amendment operation")
         if any(target not in nodes for target in op["target_nodes"]):raise ValueError("Missing amendment target")
         if not op["amending_text"] or not op["sources"]:raise ValueError("Missing amending text/provenance")
+    events={e["version_id"]:e for e in bundle["change_events"]}
+    if len(events)!=len(bundle["change_events"]) or set(events)!={v["id"] for v in versions.values() if v["verified"]}:raise ValueError("Incomplete change event coverage")
+    for identity,event in events.items():
+        v=versions[identity]
+        if event["on"]!=v["covered_from"] or event["review_id"]!=v["review_id"]:raise ValueError("Change boundary/review mismatch")
+        if event["kind"]!="coverage-baseline":
+            instrument=instruments.get(event["instrument"])
+            field="sunset_exclusive" if event["kind"]=="expiry" else "effective_on"
+            if not instrument or instrument[field]!=event["on"]:raise ValueError("Unsourced change event date")
+        elif v["supersedes"]:raise ValueError("Non-earliest baseline")
+    acquisitions={(s["sha256"],s["requested_url"]) for s in bundle["sources"]}
+    for collection in (bundle["nodes"],bundle["versions"],bundle["relations"],bundle["operations"],bundle["instruments"],bundle["change_events"]):
+        for record in collection:
+            if not record.get("sources"):raise ValueError("Missing record provenance")
+            for source in record["sources"]:
+                if (source["snapshot_sha256"],source["url"]) not in acquisitions or not source.get("locator"):
+                    raise ValueError("Source URL/hash/locator mismatch")
+    if approved is None:
+        root=Path(__file__).resolve().parents[2]
+        candidates=json.loads((root/"data/processed/spike/candidates.json").read_text())
+        review=json.loads((root/"docs/reviews/owner-2026-10-10.json").read_text())
+        if bundle["review"]!=review:raise ValueError("Local signed review differs")
+        approved,_=reviewed_versions(candidates,review,SourceCatalog(root))
+    actual={v["id"]:v for v in bundle["versions"] if v["verified"]}
+    if actual!={v["id"]:v for v in approved}:raise ValueError("Verified scope differs from approved derivation")
     return True
 
 def build(root=Path(".")):
@@ -74,6 +99,8 @@ def build(root=Path(".")):
     candidates=json.loads((root/"data/processed/spike/candidates.json").read_text())
     catalog=SourceCatalog(root);frozen=catalog.frozen(inventory)
     reviewed,relations=reviewed_versions(candidates,review,catalog)
+    from .replay import replay
+    replay_report=replay(candidates,catalog,frozen)
     nodes={};displays=[];identifiers=[];discrepancies=[]
     def merge(node):
         existing=nodes.get(node["id"])
@@ -89,6 +116,14 @@ def build(root=Path(".")):
             parsed,texts,ids=parse_article_page(soup,row,encoding)
             for node in parsed:merge(node)
             displays+=texts;identifiers+=ids
+        elif re.search(r"/(preamble|annex(?:_objres)?)\.html$",url):
+            soup,encoding=catalog.soup(row)
+            parsed,texts=parse_document(soup,row,encoding)
+            for node in parsed:merge(node)
+            for d in texts:
+                existing=next((x for x in displays if x["node_id"]==d["node_id"] and x["text"]==d["text"]),None)
+                if existing:existing["sources"]+=d["sources"]
+                else:displays.append(d)
         elif re.search(r"/schedules/schedule[1-7](?:_18amendment_delete)?\.html$",url):
             soup,encoding=catalog.soup(row)
             parsed,texts=parse_schedule(soup,row,encoding)
@@ -100,7 +135,14 @@ def build(root=Path(".")):
             from bs4 import BeautifulSoup
             displays.append({"node_id":parsed[0]["id"],"text":display_text(BeautifulSoup(tail,"html.parser")),"representation":"publisher-display","state":parsed[0].get("status","displayed"),"sources":[provenance(row,"schedule main body before Notes",encoding)]})
     expected={i for page in inventory["article_inventory"] for i in page["display_identifiers"]}
-    if set(identifiers)!=expected or len(identifiers)!=len(expected):raise ValueError("Current article inventory mismatch")
+    if not expected.issubset(identifiers) or len(identifiers)!=len(set(identifiers)):raise ValueError("Current article inventory mismatch")
+    from .reconcile import reconcile,PRIMARY,classify_sources
+    primary=next(r for r in frozen if r["requested_url"]==PRIMARY)
+    additions,reconciliation=reconcile(nodes,primary,expected)
+    for node in additions:
+        merge(node)
+        displays.append({"node_id":node["id"],"text":node["label"],"representation":"primary-contents-status-display","state":node["status"],"sources":node["sources"]})
+    discrepancies.extend({"type":r["classification"],"node_id":"article/"+r["article"],"resolution":r["resolution"]} for r in reconciliation["articles"] if r["classification"]!="present-in-both")
     for v in reviewed:
         if v["node_id"] not in nodes:
             parent=v["node_id"].rsplit("/",2)[0] if "/entry/" in v["node_id"] else "article/175/clause/3"
@@ -119,6 +161,7 @@ def build(root=Path(".")):
         previous[node_id]=identity
     versions+=reviewed
     discrepancies += [{"type":"clause-extraction-stopped","node_id":n["id"],"error":n["clause_parse_error"]} for n in nodes.values() if n.get("clause_parse_error")]
+    discrepancies += [{"type":"schedule-entry-quarantined","node_id":n["id"],"ambiguous_paths":n["entry_parse_errors"],"resolution":"retain whole unverified Schedule display; no invented renumbering"} for n in nodes.values() if n.get("entry_parse_errors")]
     discrepancies+=inventory["failures"]
     discrepancies.extend([{"type":"currency-unverified","scope":"all publisher displays","resolution":"retain without dated validity or eval eligibility"},
                           {"type":"source-conflicts","scope":"spike discrepancies","resolution":"owner approved pinned wording/dates for scoped A/B; C remains context"},
@@ -158,6 +201,16 @@ def build(root=Path(".")):
     for operation in operations:
         operation["target_nodes"]=target_map.get(operation["id"],[operation["id"].removeprefix("operation/").split("/version/")[0]])
         operation["effective_on"]=next(i["effective_on"] for i in instruments if i["id"]==operation["instrument"])
+    changes=[]
+    for v in reviewed:
+        day=v["covered_from"];instrument=None;kind="coverage-baseline"
+        if v["tier"]=="A" and day!="2010-04-18":
+            instrument={"2010-04-19":"18","2011-01-01":"19","2025-11-13":"27"}[day];kind="amendment"
+        elif v["tier"]=="B" and day!="2015-01-06":
+            if day=="2015-01-07":instrument="21";kind="amendment"
+            elif day=="2017-01-07":instrument="21" if v["state"]=="absent" else "23";kind="expiry" if v["state"]=="absent" else "amendment"
+            elif day=="2019-01-07":instrument="23";kind="expiry"
+        changes.append({"id":"change/"+v["id"],"version_id":v["id"],"on":day,"kind":kind,"instrument":instrument,"sources":v["sources"],"review_id":v["review_id"],"meaning":"reviewed amended-text boundary; coverage-baseline is not a legal commencement"})
     source_rows=[]
     for row in frozen:
         source_rows.append({k:row.get(k) for k in ["requested_url","resolved_url","retrieved_at","sha256","size_bytes","content_type","status"]})
@@ -165,8 +218,8 @@ def build(root=Path(".")):
             "nodes":sorted(nodes.values(),key=lambda n:n["id"]),"versions":sorted(versions,key=lambda v:v["id"]),
             "relations":sorted(relations,key=lambda r:r["id"]),"operations":operations,"instruments":instruments,
             "coverage":{"timeline_kind":"amended text only","A_article_6_90":{"from":"2010-04-18","until":"2010-04-20","boundary_basis":"demonstration coverage limits, not legal commencement"},"A_article_175_1":{"from":"2010-04-19","until":"2025-11-22"},"B_temporary_chain":{"from":"2015-01-06","until":"2025-11-22"},"C":{"verified":False,"eval_eligible":False},"current_displays":{"verified":False,"eval_eligible":False}},
-            "discrepancies":discrepancies,"article_count":len(expected)}
-    validate_bundle(bundle)
+            "change_events":changes,"operation_replay":replay_report,"source_classification":classify_sources(frozen,catalog,{i["id"] for i in instruments}),"reconciliation":reconciliation,"discrepancies":discrepancies,"article_count":reconciliation["primary_article_count"]}
+    validate_bundle(bundle,reviewed)
     bundle["bundle_sha256"]=digest(normalized_json(bundle))
     return bundle
 

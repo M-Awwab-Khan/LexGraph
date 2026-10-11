@@ -4,7 +4,7 @@ import re
 from urllib.parse import urlsplit
 
 ARTICLE_PAGE=re.compile(r"/part(\d+)(?:\.ch(\d+[A-Z]?))?\.html$")
-ARTICLE_ID=re.compile(r"\d+[A-Z]?\.?")
+ARTICLE_ID=re.compile(r"\d+[A-Z]*\.?")
 CLAUSE_ID=re.compile(r"\(([0-9]+[A-Z]?|[a-z]+|[ivx]+)\)")
 
 def display_text(tag):
@@ -19,7 +19,7 @@ def provenance(row,locator,encoding):
 
 def label_of(row):
     cells=row.find_all("td",recursive=False)
-    return cells[0].get_text(" ",strip=True) if cells else ""
+    return display_text(cells[0]).strip("[] ") if cells else ""
 
 def parse_article_page(soup,row,encoding):
     match=ARTICLE_PAGE.search(urlsplit(row["requested_url"]).path)
@@ -63,12 +63,36 @@ def parse_article_page(soup,row,encoding):
             m=CLAUSE_ID.fullmatch(label)
             if not m:continue
             ancestors=[]
+            contexts=[]
             for ancestor in clause_row.parents:
                 if ancestor is article_row:break
+                if ancestor.name=="blockquote":
+                    # A proviso may be a sibling of the table ending in (l).
+                    preceding=ancestor.find_previous_sibling("table")
+                    last=preceding.find_all("tr")[-1] if preceding else None
+                    anchor=CLAUSE_ID.fullmatch(label_of(last)) if last else None
+                    if anchor:
+                        contexts.append(("proviso-"+anchor.group(1), ancestor))
+                        ancestors.append("proviso-"+anchor.group(1))
                 if ancestor.name=="tr":
                     am=CLAUSE_ID.fullmatch(label_of(ancestor))
                     if am:ancestors.append(am.group(1))
+                    elif not label_of(ancestor):
+                        cells=ancestor.find_all("td",recursive=False)
+                        term=re.match(r'["“]([^"”]+)["”]',display_text(cells[1])) if len(cells)>1 else None
+                        if term:
+                            import hashlib
+                            key="definition-"+hashlib.sha256(term.group(1).encode()).hexdigest()[:12]
+                            ancestors.append(key);contexts.append((key,ancestor))
             path=list(reversed(ancestors))+[m.group(1)]
+            for key,tag in contexts:
+                index=path.index(key);context_id=node_id+"/clause/"+"/".join(path[:index+1])
+                if context_id not in paths:
+                    paths.add(context_id)
+                    parent_context=node_id+"/clause/"+"/".join(path[:index])
+                    source=provenance(row,f"Article {number}, layout context {'/'.join(path[:index+1])}",encoding)
+                    nodes.append({"id":context_id,"kind":"Clause","label":key,"parent":parent_context,"sources":[source],"structural_context":True})
+                    displays.append({"node_id":context_id,"text":display_text(tag),"representation":"publisher-display","state":"displayed","sources":[source]})
             identity=node_id+"/clause/"+"/".join(path)
             if identity in paths:
                 # Retain the article display, but stop its clause extraction.
@@ -126,9 +150,32 @@ def parse_schedule(soup,row,encoding):
                 seen.add(section_id);nodes.append({"id":section_id,"kind":"ScheduleSection","label":section,"parent":parent,"sources":[provenance(row,section,encoding)]})
             parent=section_id
         entry_id=parent+"/entry/"+label
-        if entry_id in seen:raise ValueError(f"Ambiguous Schedule entry {entry_id}")
+        if entry_id in seen:
+            nodes=[n for n in nodes if n["id"]!=entry_id]
+            displays=[d for d in displays if d["node_id"]!=entry_id]
+            nodes[0].setdefault("entry_parse_errors",[]).append(entry_id)
+            continue
         seen.add(entry_id)
         source=provenance(row,f"Schedule {number}; part {part}; sub-part {subpart}; section {section}; entry {label}; display ordinal {ordinal}",encoding)
         nodes.append({"id":entry_id,"kind":"ScheduleEntry","label":label,"parent":parent,"sources":[source]})
         displays.append({"node_id":entry_id,"text":display_text(cells[1]),"representation":"publisher-display","state":"displayed","sources":[source]})
     return nodes,displays
+
+
+def parse_document(soup,row,encoding):
+    """Preamble/Annex main body, excluding navigation and historical notes."""
+    path=urlsplit(row["requested_url"]).path
+    kind="Preamble" if path.endswith("/preamble.html") else "Annex"
+    identity="preamble" if kind=="Preamble" else "annex/objectives-resolution"
+    headings=soup.find_all("h2")
+    heading=next((h for h in headings if kind.lower() in h.get_text().lower()),None)
+    if heading is None:raise ValueError(f"Missing {kind} heading")
+    pieces=[]
+    for sibling in heading.next_siblings:
+        if (getattr(sibling,"name",None)=="h3" and sibling.get_text(strip=True)=="Notes") or (pieces and getattr(sibling,"name",None)=="hr") or getattr(sibling,"attrs",{}).get("class")==["references"]:break
+        if getattr(sibling,"name",None) in ("h3","hr"):continue
+        if getattr(sibling,"name",None):pieces.append(display_text(sibling))
+    text=" ".join(p for p in pieces if p)
+    if not text:raise ValueError(f"Empty {kind}")
+    source=provenance(row,f"{kind} main body after h2, before notes/footer",encoding)
+    return [{"id":identity,"kind":kind,"label":display_text(heading),"parent":None,"sources":[source]}],[{"node_id":identity,"text":text,"representation":"publisher-display","state":"displayed","sources":[source]}]

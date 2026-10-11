@@ -2,7 +2,7 @@
 
 **Feature Branch:** `001-schema-ingestion`
 **Created:** 2026-10-10
-**Status:** Owner approved; scoped implementation tested; full acceptance pending
+**Status:** Owner approved; implemented for bounded scope; acceptance report completed
 **Input:** HANDOFF_LexGraphPK.md, constitution 1.0.0, Step 0 findings.
 
 ## User Scenarios & Testing
@@ -114,7 +114,7 @@ revival dates; suspension/invalidated-order periods not certified by the subset.
 - **FR-014:** Implement the core in deterministic Python and SQL; no model calls.
   Reserve CaseLaw type with zero populated records; do not ingest precedent.
 
-## Key Entities — proposed model, not finalized schema
+## Key Entities — implemented schema
 
 | Entity | Required meaning and evidence |
 | --- | --- |
@@ -133,16 +133,18 @@ CONTAINS, HAS_VERSION, AMENDS, SUPERSEDES, REFERS_TO and EXEMPTS retain the
 handoff semantics. SUPERSEDES refers to chronological versions, not just unique
 text hashes. Every amendment edge points to an operation record and dated
 instrument; expiry uses an explicit event linked to its authorizing instrument.
-Whether ClauseVersion is materialized independently or derived from a reviewed
-ArticleVersion remains a design choice for the plan; mixed overlaps are forbidden.
+Clause versions are materialized independently for the approved Article 175(1)
+scope; unreviewed whole-article display/context versions have no dated validity.
+Change events and source classifications remain separate from legal text.
 
 ## Success Criteria
 
 - **SC-001:** 100% of acquired in-scope snapshot hashes/lengths revalidate; every
   legal text/date assertion has a resolvable locator. Required missing sources
   produce zero reconstructed records for the affected chain beyond the gap.
-- **SC-002:** Frozen current-display inventory reconciles all 308 discovered
-  article identities and all linked current/removed schedules; every discrepancy
+- **SC-002:** Frozen current-display inventory reconciles all initially discovered
+  article identities, discovered multi-letter gaps and primary-only inactive entries,
+  and all linked current/removed schedules; every discrepancy
   is classified. This count is reviewed against the primary edition, not a
   permanent constitution-size constant. Zero navigation/footnote duplicates.
 - **SC-003:** 100% of the owner-approved historical fixtures match the approved
@@ -165,7 +167,8 @@ Tier A: Article 6/90 around the 2010 amendment and Article 175(1) in 2010,
 across 2015–2019. Tier C: 1973/1976/1985 predecessors and Article 8 remain
 unverified context and are excluded from evaluation, overriding the general
 wording approval. See `docs/ingestion.md` for exact bounded coverage.
-Postgres + pgvector is running locally. Full primary-edition reconciliation,
-ambiguous clause extraction and broader instrument classification remain
-pending; Spec 001 acceptance is not complete. Spec 002 implementation and
+Postgres + pgvector is running locally. Primary structural reconciliation covers
+329 identifiers: 312 HTML displays plus 17 inactive primary-only entries. Current
+wording remains unverified; source ambiguities are classified and quarantined.
+See `docs/ingestion-acceptance.json` for scoped acceptance evidence. Spec 002 implementation and
 Spec 003 remain unstarted. Provider/budget and publication remain open.

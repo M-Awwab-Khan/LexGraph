@@ -11,6 +11,7 @@ class SourceError(ValueError):
 class SourceCatalog:
     def __init__(self, root=Path(".")):
         self.root=Path(root)
+        self._soups={}
         self.by_hash={}
         self.by_url={}
         for path in sorted((self.root/"data/raw").glob("snapshot-*/manifest.json")):
@@ -34,6 +35,7 @@ class SourceCatalog:
     def frozen(self, inventory):
         return [self.require(r["sha256"],r["requested_url"]) for r in inventory["sources"]]
     def soup(self, row):
+        if row["sha256"] in self._soups:return self._soups[row["sha256"]]
         body=row["path"].read_bytes()
         match=re.search(br"charset=[\"\']?([a-zA-Z0-9_-]+)",body,re.I)
         encoding=match.group(1).decode() if match else "utf-8"
@@ -41,4 +43,5 @@ class SourceCatalog:
             text=body.decode(encoding)
         except (UnicodeError,LookupError) as error:
             raise SourceError(f"Cannot decode {row['requested_url']}: {error}") from error
-        return BeautifulSoup(text,"html.parser"),encoding
+        self._soups[row["sha256"]]=(BeautifulSoup(text,"html.parser"),encoding)
+        return self._soups[row["sha256"]]

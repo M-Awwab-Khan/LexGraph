@@ -244,7 +244,8 @@ covers the 2010, 2011 and 2025 changes; the proviso/Schedule chains form Tier B;
 hash-pins existing wording and dates. See [ingestion coverage](../docs/ingestion.md).
 Do not market complete current coverage or full 1973-to-present correctness.
 
-Specs 001 and 002 are approved. Spec 001 scoped implementation is underway,
-with full-current reconciliation and general parser/operation acceptance still
-pending. No Spec 002 implementation or Spec 003 has started. Missing-source
+Specs 001 and 002 are approved. Spec 001 implementation and scoped acceptance are complete;
+primary structural reconciliation and exact reconstruction replay are recorded
+in the acceptance report. Whole-current wording and operational history remain
+unverified, and source defects are explicitly quarantined. No Spec 002 implementation or Spec 003 has started. Missing-source
 reconstructions remain stopped. LLM provider/budget and publication remain open.

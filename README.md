@@ -13,7 +13,8 @@ Shell downloads work. Git is initialized and the initial scaffold is committed.
 152 original source snapshots are retained locally with SHA-256 and provenance,
 including linked constitutional chapters, schedules, amendments/orders and primary
 Gazette PDFs. [Acquisition inventory](docs/source-inventory.json) records one 404
-and 308 displayed article identifiers, including lettered/omitted provisions.
+and 308 displayed article identifiers, including lettered/omitted provisions. Primary reconciliation now covers
+329 identifiers: 312 HTML entries and 17 inactive primary-only entries.
 These counts do not establish complete current or historical legal coverage.
 
 The bounded spike generated 21 article text candidates and three events for
@@ -24,8 +25,8 @@ are ignored pending publication/licensing review. Conflicting dates, retained
 expired text, incomplete transcriptions and revival dates are documented.
 
 [Spec 001](specs/001-schema-ingestion/spec.md) and
-[Spec 002](specs/002-evaluation/spec.md), are owner-approved. Spec 001 implementation is underway; full acceptance has
-not passed. **Spec 003 has not been started**;
+[Spec 002](specs/002-evaluation/spec.md), are owner-approved. Spec 001 is implemented and accepted for the bounded approved scope and
+reconciled current structural inventory. **Spec 003 has not been started**;
 the handoff requires a report/review stop first. Work one implementation spec at
 a time. LEGAL-UQA, original gold questions, harness and model systems
 have not been built/acquired; no benchmark results exist.
@@ -63,7 +64,7 @@ research script, not the production ingester or legal verification procedure.
 ## Run the scoped ingestion
 
 See [ingestion and coverage](docs/ingestion.md) for database setup, normalization,
-review policy and remaining acceptance gaps.
+review policy, acceptance evidence and known source quarantines.
 
 ```sh
 python3 -m src.ingest.pipeline
@@ -72,5 +73,6 @@ python3 -m pytest tests/test_source_spike.py tests/test_ingestion.py -q
 ```
 
 The loader uses container-local `psql` in `lexgraph-pk-db`, database
-`lexgraph_pk`; no database port is published. Raw and generated text stay ignored.
-Spec 002 implementation waits for Spec 001 acceptance. Spec 003 is unstarted.
+`lexgraph_pk_v2`; no database port is published. Raw and generated text stay ignored.
+[Acceptance evidence](docs/ingestion-acceptance.json) and known source quarantines
+are documented. Spec 002 is approved and remains unimplemented; Spec 003 is unstarted.

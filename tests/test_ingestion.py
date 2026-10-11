@@ -17,8 +17,8 @@ from src.ingest.operations import substitute,insert_after,omit
 def bundle():return build(ROOT)
 
 def test_full_inventory_and_tier_policy(bundle):
-    assert bundle["article_count"]==308
-    assert sum(n["kind"]=="Article" for n in bundle["nodes"])==308
+    assert bundle["article_count"]==329
+    assert sum(n["kind"]=="Article" for n in bundle["nodes"])==329
     assert sum(n["kind"]=="Part" for n in bundle["nodes"])==12
     assert sum(n["kind"]=="Schedule" for n in bundle["nodes"])==7
     assert {n["id"] for n in bundle["nodes"] if n["id"].startswith("article/175") and n["kind"]=="Article"} >= {"article/175B","article/175L"}
@@ -100,3 +100,42 @@ def test_exact_amendment_operations():
     assert omit("old new","old ")=="new"
     for text,old in [("five five","five"),("three","five")]:
         with pytest.raises(ValueError):substitute(text,old,"fourteen")
+
+
+def test_primary_reconciliation_and_document_contexts(bundle):
+    r=bundle["reconciliation"]
+    assert r["original_discovery_count"]==308 and r["publisher_article_count"]==312 and r["primary_article_count"]==329
+    assert sum(x["classification"]=="primary-inactive-not-displayed-in-HTML" for x in r["articles"])==17
+    nodes={n["id"]:n for n in bundle["nodes"]}
+    assert nodes["article/203DD"]["parent"]=="part/7/chapter/3A"
+    assert nodes["article/184"]["status"]=="inactive-primary-display"
+    assert not nodes["article/63"].get("clause_parse_error")
+    assert not nodes["article/260"].get("clause_parse_error")
+    assert nodes["article/63/clause/1/proviso-l/i"]["parent"]=="article/63/clause/1/proviso-l"
+    assert sum('/definition-' in n for n in nodes)>=8
+    assert {nodes[x]["kind"] for x in ("preamble","annex/objectives-resolution")}=={"Preamble","Annex"}
+    assert any(d["type"]=="schedule-entry-quarantined" for d in bundle["discrepancies"])
+    assert len(bundle["operation_replay"]["recipes"])==8
+    assert len(bundle["change_events"])==25
+
+def test_approved_text_cannot_be_rewritten_with_new_hash(bundle):
+    from src.ingest.review import digest
+    b=copy.deepcopy(bundle);v=next(v for v in b["versions"] if v["verified"])
+    v["text"]+=" unsupported";v["text_sha256"]=digest(v["text"])
+    with pytest.raises(ValueError,match="approved derivation"):validate_bundle(b)
+
+def test_source_url_mismatch_and_incomplete_change_events(bundle):
+    b=copy.deepcopy(bundle);b["operations"][0]["sources"][0]["url"]="https://example.invalid/"
+    with pytest.raises(ValueError,match="URL/hash"):validate_bundle(b)
+    b=copy.deepcopy(bundle);b["change_events"].pop()
+    with pytest.raises(ValueError,match="Incomplete change event"):validate_bundle(b)
+
+def test_explicit_operation_recipe_atomic_failure():
+    from src.ingest.operations import apply_operations
+    common={"sources":[{"url":"fixture","locator":"test"}],"effective_on":"2010-04-19"}
+    assert apply_operations("a a",[{**common,"kind":"global_substitute","old":"a","new":"b","occurrences":2}])=="b b"
+    assert apply_operations("(1) old",[{**common,"kind":"renumber","old":"(1)","new":"(2)"},{**common,"kind":"replace_whole","old":"(2) old","new":"new article"}])=="new article"
+    original="a"
+    with pytest.raises(ValueError,match="precondition"):apply_operations(original,[{**common,"kind":"substitute","old":"a","new":"b"},{**common,"kind":"omit","old":"missing"}])
+    assert original=="a"
+    with pytest.raises(ValueError,match="Unsupported"):apply_operations("a",[{**common,"kind":"guess"}])

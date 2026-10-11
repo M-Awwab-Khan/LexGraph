@@ -2,7 +2,7 @@
 
 **Feature Branch:** `002-evaluation` (proposed; not created)
 **Created:** 2026-10-10
-**Status:** Owner approved; implementation pending Spec 001 acceptance
+**Status:** Owner approved; ready for implementation after completed Spec 001 scoped acceptance
 **Input:** Handoff, constitution 1.0.0, source/reconstruction spike and approved Spec 001.
 
 ## User Scenarios & Testing
