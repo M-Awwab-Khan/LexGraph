@@ -252,3 +252,26 @@ guard already implemented after the first run. The owner reviewed and approved
 all nine retry cases including the follow-up judgment. Combined follow-up
 accuracy is 70/86 (81.4%) flat-RAG and 10/86 (11.6%) control. This is an approved
 conditional retry experiment, not a replacement of the first-run benchmark.
+
+## ADR 026 — Deterministic library and CLI over the accepted graph (2026-10-12)
+
+The owner authorized Spec 004. Freeze 85 ID/date query expectations before code
+(commit 7926883); reuse the accepted database schema and existing container.
+Read actual physical columns in one repeatable-read/read-only snapshot, validate
+redundant provenance/link rows and compare the snapshot hash to the accepted
+bundle. Expose a pure query library and JSON CLI without adding HTTP/framework
+or model dependencies before later retrieval/web requirements. Preserve both
+existing graph and baseline tables. Refresh by constructing a new snapshot.
+
+## ADR 027 — Bounded graph queries do not broaden legal certification (2026-10-12)
+
+Independently reviewed clauses do not certify whole Article 175; Article 8 wording
+remains unknown despite reviewed incoming exemptions. Cross-reference/history
+queries include descendants by default but retain actual origin IDs and offer
+exact-node mode. Children expose unversioned structure, not historical existence.
+Empty edge results describe only the stored reviewed sources, not full legal
+absence. History is complete stored amended-text chronology with future/past/date
+annotations, not as-known-at-time reconstruction or operational legal force.
+Source operations expose IDs/targets/locators/hashes; their raw transcriptions,
+including scanned passages, are not promoted to reviewed wording. No new gold,
+source acquisition, verification scope or model-backed performance claim follows.

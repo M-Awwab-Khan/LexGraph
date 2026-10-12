@@ -179,3 +179,26 @@ validation passed before execution. Review-pack and follow-up audit SHA-256,
 all nine owner records, zero pending score judgments and combined aggregate
 consistency checked. Original first-run report bytes and results remain intact.
 Owner-approved follow-up: flat 70/86, control 10/86; no next spec started.
+
+## Spec 004 — deterministic graph queries (2026-10-12)
+
+Implemented in d8f967b after freezing the specification and 85 metadata-only
+ID/date expectations in 7926883. Accepted snapshot SHA-256:
+`39d8bafb98973ee757e54baabb2432096db78f9db67e624e0bc56492a0a54fb6`.
+Live Postgres/bundle parity: 85/85 query cases; 36/36 relation start/last/end
+checks, including exact qualifiers and controlling version IDs. Repeat eval
+logical hash: `eac78ab594d10e85f1adfd3df5b194a41bd7c082abb64e26548bbeb2254607f0`.
+All 14 graph/baseline table fingerprints unchanged. Separate reproduction DB
+snapshot matches. No migration or model call; existing gold/split hashes unchanged.
+
+Full offline regression: 109 passed in 76.95s; DB regression: 13 passed in
+221.61s. After three additional strict input checks, targeted graph/baseline/
+harness suite: 84 passed in 11.45s, final live eval hash unchanged. Final CI
+selection: 78 passed, 6 local-source cases deselected in 2.15s. Existing smoke:
+11 synthetic cases including the intentional timeout; logical hash unchanged
+(`96a2c9a333aff099fe87f3d8ebe6f9ba3e642f8eb227119fef85ae9c1c3dcc87`).
+Hosted CI not run. Constitution mirror and whitespace checks pass.
+
+See docs/graph-query.md and docs/graph-query-acceptance.json for API semantics
+and limits. These are deterministic fact/query checks, not generated-answer
+benchmark accuracy. Spec 005 has not started.

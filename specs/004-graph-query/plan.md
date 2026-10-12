@@ -1,7 +1,7 @@
 # Implementation Plan: Graph query API
 
 **Spec:** [spec.md](spec.md)
-**Status:** Ready for implementation.
+**Status:** Complete; live parity, immutable-table checks and all regression gates passed.
 
 ## Constitution check
 
@@ -44,3 +44,11 @@ independent dated states, not historical hierarchy validity. History is amended
 text chronology, not a knowledge-at-time or legal-force certificate. Generic
 synthetic fixtures use conspicuously nonlegal strings; legal facts remain pinned
 locally and hash/ID/date metadata may be committed.
+
+## Completion
+
+85/85 frozen queries and 36/36 relation boundary checks passed with identical
+bundle/Postgres/repeated output hashes. Full regressions: 109 offline, 13 DB;
+final graph/baseline/harness input checks: 84 passed. CI selection: 78 passed,
+6 source-dependent cases deselected. All 14 graph/baseline fingerprints unchanged.
+See `docs/graph-query-acceptance.json`. Spec 005 is unstarted.

@@ -1,0 +1,74 @@
+{
+  "spec": "004-graph-query",
+  "status": "accepted for bounded owner-approved graph",
+  "recorded_at": "2026-10-12T01:21:35.617462+00:00",
+  "specification_commit": "7926883",
+  "implementation_commit": "d8f967b",
+  "branch": "004-graph-query",
+  "graph_bundle_sha256": "307f55af06865dff11ea777080bba710230aff1cefa51df3a7ffb0b30c6aa0f6",
+  "graph_snapshot_sha256": "39d8bafb98973ee757e54baabb2432096db78f9db67e624e0bc56492a0a54fb6",
+  "frozen_cases_sha256": "0c4eb4b1048c33f1eef6f4c50d1f5f1b02c9f8835f019e5234ea5df2d03f8bd3",
+  "evaluation_report": "results/graph-query-eval.json",
+  "evaluation_logical_sha256": "eac78ab594d10e85f1adfd3df5b194a41bd7c082abb64e26548bbeb2254607f0",
+  "model_calls": 0,
+  "database": "lexgraph_pk_v2",
+  "reviewed_versions": 25,
+  "reviewed_relations": 12,
+  "criteria": {
+    "SC-001": "PASS: 85/85 frozen query cases; all reviewed provision boundary requests agree",
+    "SC-002": "PASS: 36/36 relation start/last/end checks; qualifiers and controlling versions unchanged",
+    "SC-003": "PASS: canonical ordering, independent clause coverage, bounded traversal and chronology tests",
+    "SC-004": "PASS: corruption, provenance/review/hash, cycle/overlap, invalid input and U/C leakage tests",
+    "SC-005": "PASS: live/bundle equality, identical reproduction database snapshot and 14 unchanged graph/baseline table fingerprints",
+    "SC-006": "PASS: repeated logical hash, offline regressions, source-independent CI selection and unchanged fixture smoke"
+  },
+  "validation": {
+    "full_offline_regression": {
+      "passed": 109,
+      "seconds": 76.95
+    },
+    "database_regression": {
+      "passed": 13,
+      "seconds": 221.61
+    },
+    "final_graph_baseline_harness_after_input_checks": {
+      "passed": 84,
+      "seconds": 11.45,
+      "new_input_cases_added_after_full_run": 3
+    },
+    "final_source_independent_ci_selection": {
+      "passed": 78,
+      "deselected_local_source_cases": 6,
+      "seconds": 2.15
+    },
+    "deterministic_query_cases": {
+      "passed": 85,
+      "attempted": 85
+    },
+    "relation_boundary_checks": {
+      "passed": 36,
+      "attempted": 36
+    },
+    "tables_fingerprinted": 14,
+    "fixture_smoke_sha256": "96a2c9a333aff099fe87f3d8ebe6f9ba3e642f8eb227119fef85ae9c1c3dcc87",
+    "hosted_ci_executed": false
+  },
+  "source_sha256": {
+    "src/graph/__init__.py": "a5c62e0da9c7348775604948aae84e1c706e9334ef8837331d5099ed569e0644",
+    "src/graph/__main__.py": "669919531443897d6654534f4be27b737f8eac8914eb1432d713e5fb69d15752",
+    "src/graph/query.py": "ce50de5203f7cc8e52b2490c69c822b2b0480a12ae2e729414431e18aa909eea",
+    "src/graph/store.py": "e683e6858595a7442eadf60d9c5504f42967f1575187f21b115f710a5c9f0d66",
+    "eval/graph/evaluate.py": "fce2c8a45c2dcd9d57d1df27dabf7725a6083ddc05206aaf84e59fb42c27c6f3",
+    "scripts/report_graph_queries.py": "66c633412c0c43d14d6ff242ff8b44fea010764384635ff3ea1e002e675ea5fd"
+  },
+  "limits": [
+    "Only existing reviewed A/B amended-text scope; broader/current/Tier C wording remains unverified",
+    "Structure is an unversioned inventory, not historical existence evidence",
+    "Empty relation results are bounded to known reviewed source-node scope",
+    "History includes retrospective amendments; not as-known-at-time or operational legal-force certification",
+    "Source amending transcriptions are locators/hashes only, not independently verified wording",
+    "Python library and JSON CLI; no HTTP, embeddings, generation or graph-versus-flat answer comparison",
+    "Postgres acceptance requires the pinned local bundle; publication remains open"
+  ],
+  "next": "Spec 005 retrieval; not started"
+}
