@@ -1,0 +1,1070 @@
+{
+  "kind": "deterministic query expectations from existing approved graph; no new legal gold",
+  "graph_bundle_sha256": "307f55af06865dff11ea777080bba710230aff1cefa51df3a7ffb0b30c6aa0f6",
+  "cases": [
+    {
+      "method": "get_article",
+      "node_id": "article/175/clause/1",
+      "as_of": "2010-04-19",
+      "kwargs": {},
+      "expected": {
+        "status": "present",
+        "version_id": "article/175/clause/1/version/2010-04-19/bc2d0f2d4f5c50b4/A"
+      },
+      "id": "graph/001"
+    },
+    {
+      "method": "get_article",
+      "node_id": "article/175/clause/1",
+      "as_of": "2010-12-31",
+      "kwargs": {},
+      "expected": {
+        "status": "present",
+        "version_id": "article/175/clause/1/version/2010-04-19/bc2d0f2d4f5c50b4/A"
+      },
+      "id": "graph/002"
+    },
+    {
+      "method": "get_article",
+      "node_id": "article/175/clause/1",
+      "as_of": "2011-01-01",
+      "kwargs": {},
+      "expected": {
+        "status": "present",
+        "version_id": "article/175/clause/1/version/2011-01-01/3742581cbfd7004c/A"
+      },
+      "id": "graph/003"
+    },
+    {
+      "method": "get_article",
+      "node_id": "article/175/clause/1",
+      "as_of": "2010-04-18",
+      "kwargs": {},
+      "expected": {
+        "status": "unknown",
+        "version_id": null
+      },
+      "id": "graph/004"
+    },
+    {
+      "method": "get_article",
+      "node_id": "article/175/clause/1",
+      "as_of": "2025-11-12",
+      "kwargs": {},
+      "expected": {
+        "status": "present",
+        "version_id": "article/175/clause/1/version/2011-01-01/3742581cbfd7004c/A"
+      },
+      "id": "graph/005"
+    },
+    {
+      "method": "get_article",
+      "node_id": "article/175/clause/1",
+      "as_of": "2025-11-13",
+      "kwargs": {},
+      "expected": {
+        "status": "present",
+        "version_id": "article/175/clause/1/version/2025-11-13/4fd93964794776dd/A"
+      },
+      "id": "graph/006"
+    },
+    {
+      "method": "get_article",
+      "node_id": "article/175/clause/1",
+      "as_of": "2025-11-21",
+      "kwargs": {},
+      "expected": {
+        "status": "present",
+        "version_id": "article/175/clause/1/version/2025-11-13/4fd93964794776dd/A"
+      },
+      "id": "graph/007"
+    },
+    {
+      "method": "get_article",
+      "node_id": "article/175/clause/1",
+      "as_of": "2025-11-22",
+      "kwargs": {},
+      "expected": {
+        "status": "unknown",
+        "version_id": null
+      },
+      "id": "graph/008"
+    },
+    {
+      "method": "get_article",
+      "node_id": "article/175/clause/3/proviso",
+      "as_of": "2015-01-06",
+      "kwargs": {},
+      "expected": {
+        "status": "absent",
+        "version_id": "article/175/clause/3/proviso/version/2015-01-06/5ad38304b535c298/B"
+      },
+      "id": "graph/009"
+    },
+    {
+      "method": "get_article",
+      "node_id": "article/175/clause/3/proviso",
+      "as_of": "2015-01-07",
+      "kwargs": {},
+      "expected": {
+        "status": "present",
+        "version_id": "article/175/clause/3/proviso/version/2015-01-07/386aa962db81184a/B"
+      },
+      "id": "graph/010"
+    },
+    {
+      "method": "get_article",
+      "node_id": "article/175/clause/3/proviso",
+      "as_of": "2015-01-05",
+      "kwargs": {},
+      "expected": {
+        "status": "unknown",
+        "version_id": null
+      },
+      "id": "graph/011"
+    },
+    {
+      "method": "get_article",
+      "node_id": "article/175/clause/3/proviso",
+      "as_of": "2017-01-06",
+      "kwargs": {},
+      "expected": {
+        "status": "present",
+        "version_id": "article/175/clause/3/proviso/version/2015-01-07/386aa962db81184a/B"
+      },
+      "id": "graph/012"
+    },
+    {
+      "method": "get_article",
+      "node_id": "article/175/clause/3/proviso",
+      "as_of": "2017-01-07",
+      "kwargs": {},
+      "expected": {
+        "status": "present",
+        "version_id": "article/175/clause/3/proviso/version/2017-01-07/e94c0d94b0591955/B"
+      },
+      "id": "graph/013"
+    },
+    {
+      "method": "get_article",
+      "node_id": "article/175/clause/3/proviso",
+      "as_of": "2019-01-06",
+      "kwargs": {},
+      "expected": {
+        "status": "present",
+        "version_id": "article/175/clause/3/proviso/version/2017-01-07/e94c0d94b0591955/B"
+      },
+      "id": "graph/014"
+    },
+    {
+      "method": "get_article",
+      "node_id": "article/175/clause/3/proviso",
+      "as_of": "2019-01-07",
+      "kwargs": {},
+      "expected": {
+        "status": "absent",
+        "version_id": "article/175/clause/3/proviso/version/2019-01-07/5ad38304b535c298/B"
+      },
+      "id": "graph/015"
+    },
+    {
+      "method": "get_article",
+      "node_id": "article/175/clause/3/proviso",
+      "as_of": "2025-11-21",
+      "kwargs": {},
+      "expected": {
+        "status": "absent",
+        "version_id": "article/175/clause/3/proviso/version/2019-01-07/5ad38304b535c298/B"
+      },
+      "id": "graph/016"
+    },
+    {
+      "method": "get_article",
+      "node_id": "article/175/clause/3/proviso",
+      "as_of": "2025-11-22",
+      "kwargs": {},
+      "expected": {
+        "status": "unknown",
+        "version_id": null
+      },
+      "id": "graph/017"
+    },
+    {
+      "method": "get_article",
+      "node_id": "article/6",
+      "as_of": "2010-04-18",
+      "kwargs": {},
+      "expected": {
+        "status": "present",
+        "version_id": "article/6/version/2010-04-18/1441d86d7edb8197/A"
+      },
+      "id": "graph/018"
+    },
+    {
+      "method": "get_article",
+      "node_id": "article/6",
+      "as_of": "2010-04-19",
+      "kwargs": {},
+      "expected": {
+        "status": "present",
+        "version_id": "article/6/version/2010-04-19/1f5a655c4cac09b3/A"
+      },
+      "id": "graph/019"
+    },
+    {
+      "method": "get_article",
+      "node_id": "article/6",
+      "as_of": "2010-04-17",
+      "kwargs": {},
+      "expected": {
+        "status": "unknown",
+        "version_id": null
+      },
+      "id": "graph/020"
+    },
+    {
+      "method": "get_article",
+      "node_id": "article/6",
+      "as_of": "2010-04-20",
+      "kwargs": {},
+      "expected": {
+        "status": "unknown",
+        "version_id": null
+      },
+      "id": "graph/021"
+    },
+    {
+      "method": "get_article",
+      "node_id": "article/90",
+      "as_of": "2010-04-18",
+      "kwargs": {},
+      "expected": {
+        "status": "present",
+        "version_id": "article/90/version/2010-04-18/b423e560b9e69195/A"
+      },
+      "id": "graph/022"
+    },
+    {
+      "method": "get_article",
+      "node_id": "article/90",
+      "as_of": "2010-04-19",
+      "kwargs": {},
+      "expected": {
+        "status": "present",
+        "version_id": "article/90/version/2010-04-19/bb4528bc9d4cc210/A"
+      },
+      "id": "graph/023"
+    },
+    {
+      "method": "get_article",
+      "node_id": "article/90",
+      "as_of": "2010-04-17",
+      "kwargs": {},
+      "expected": {
+        "status": "unknown",
+        "version_id": null
+      },
+      "id": "graph/024"
+    },
+    {
+      "method": "get_article",
+      "node_id": "article/90",
+      "as_of": "2010-04-20",
+      "kwargs": {},
+      "expected": {
+        "status": "unknown",
+        "version_id": null
+      },
+      "id": "graph/025"
+    },
+    {
+      "method": "get_article",
+      "node_id": "schedule/1/part/I/subpart/III/entry/6",
+      "as_of": "2015-01-06",
+      "kwargs": {},
+      "expected": {
+        "status": "absent",
+        "version_id": "schedule/1/part/I/subpart/III/entry/6/version/2015-01-06/5ad38304b535c298/B"
+      },
+      "id": "graph/026"
+    },
+    {
+      "method": "get_article",
+      "node_id": "schedule/1/part/I/subpart/III/entry/6",
+      "as_of": "2015-01-07",
+      "kwargs": {},
+      "expected": {
+        "status": "present",
+        "version_id": "schedule/1/part/I/subpart/III/entry/6/version/2015-01-07/d1bf7dea396e2ca1/B"
+      },
+      "id": "graph/027"
+    },
+    {
+      "method": "get_article",
+      "node_id": "schedule/1/part/I/subpart/III/entry/6",
+      "as_of": "2015-01-05",
+      "kwargs": {},
+      "expected": {
+        "status": "unknown",
+        "version_id": null
+      },
+      "id": "graph/028"
+    },
+    {
+      "method": "get_article",
+      "node_id": "schedule/1/part/I/subpart/III/entry/6",
+      "as_of": "2017-01-06",
+      "kwargs": {},
+      "expected": {
+        "status": "present",
+        "version_id": "schedule/1/part/I/subpart/III/entry/6/version/2015-01-07/d1bf7dea396e2ca1/B"
+      },
+      "id": "graph/029"
+    },
+    {
+      "method": "get_article",
+      "node_id": "schedule/1/part/I/subpart/III/entry/6",
+      "as_of": "2017-01-07",
+      "kwargs": {},
+      "expected": {
+        "status": "present",
+        "version_id": "schedule/1/part/I/subpart/III/entry/6/version/2017-01-07/d1bf7dea396e2ca1/B"
+      },
+      "id": "graph/030"
+    },
+    {
+      "method": "get_article",
+      "node_id": "schedule/1/part/I/subpart/III/entry/6",
+      "as_of": "2019-01-06",
+      "kwargs": {},
+      "expected": {
+        "status": "present",
+        "version_id": "schedule/1/part/I/subpart/III/entry/6/version/2017-01-07/d1bf7dea396e2ca1/B"
+      },
+      "id": "graph/031"
+    },
+    {
+      "method": "get_article",
+      "node_id": "schedule/1/part/I/subpart/III/entry/6",
+      "as_of": "2019-01-07",
+      "kwargs": {},
+      "expected": {
+        "status": "absent",
+        "version_id": "schedule/1/part/I/subpart/III/entry/6/version/2019-01-07/5ad38304b535c298/B"
+      },
+      "id": "graph/032"
+    },
+    {
+      "method": "get_article",
+      "node_id": "schedule/1/part/I/subpart/III/entry/6",
+      "as_of": "2025-11-21",
+      "kwargs": {},
+      "expected": {
+        "status": "absent",
+        "version_id": "schedule/1/part/I/subpart/III/entry/6/version/2019-01-07/5ad38304b535c298/B"
+      },
+      "id": "graph/033"
+    },
+    {
+      "method": "get_article",
+      "node_id": "schedule/1/part/I/subpart/III/entry/6",
+      "as_of": "2025-11-22",
+      "kwargs": {},
+      "expected": {
+        "status": "unknown",
+        "version_id": null
+      },
+      "id": "graph/034"
+    },
+    {
+      "method": "get_article",
+      "node_id": "schedule/1/part/I/subpart/III/entry/7",
+      "as_of": "2015-01-06",
+      "kwargs": {},
+      "expected": {
+        "status": "absent",
+        "version_id": "schedule/1/part/I/subpart/III/entry/7/version/2015-01-06/5ad38304b535c298/B"
+      },
+      "id": "graph/035"
+    },
+    {
+      "method": "get_article",
+      "node_id": "schedule/1/part/I/subpart/III/entry/7",
+      "as_of": "2015-01-07",
+      "kwargs": {},
+      "expected": {
+        "status": "present",
+        "version_id": "schedule/1/part/I/subpart/III/entry/7/version/2015-01-07/91d6c5742d1d1b80/B"
+      },
+      "id": "graph/036"
+    },
+    {
+      "method": "get_article",
+      "node_id": "schedule/1/part/I/subpart/III/entry/7",
+      "as_of": "2015-01-05",
+      "kwargs": {},
+      "expected": {
+        "status": "unknown",
+        "version_id": null
+      },
+      "id": "graph/037"
+    },
+    {
+      "method": "get_article",
+      "node_id": "schedule/1/part/I/subpart/III/entry/7",
+      "as_of": "2017-01-06",
+      "kwargs": {},
+      "expected": {
+        "status": "present",
+        "version_id": "schedule/1/part/I/subpart/III/entry/7/version/2015-01-07/91d6c5742d1d1b80/B"
+      },
+      "id": "graph/038"
+    },
+    {
+      "method": "get_article",
+      "node_id": "schedule/1/part/I/subpart/III/entry/7",
+      "as_of": "2017-01-07",
+      "kwargs": {},
+      "expected": {
+        "status": "present",
+        "version_id": "schedule/1/part/I/subpart/III/entry/7/version/2017-01-07/f15caaec590e2da4/B"
+      },
+      "id": "graph/039"
+    },
+    {
+      "method": "get_article",
+      "node_id": "schedule/1/part/I/subpart/III/entry/7",
+      "as_of": "2019-01-06",
+      "kwargs": {},
+      "expected": {
+        "status": "present",
+        "version_id": "schedule/1/part/I/subpart/III/entry/7/version/2017-01-07/f15caaec590e2da4/B"
+      },
+      "id": "graph/040"
+    },
+    {
+      "method": "get_article",
+      "node_id": "schedule/1/part/I/subpart/III/entry/7",
+      "as_of": "2019-01-07",
+      "kwargs": {},
+      "expected": {
+        "status": "absent",
+        "version_id": "schedule/1/part/I/subpart/III/entry/7/version/2019-01-07/5ad38304b535c298/B"
+      },
+      "id": "graph/041"
+    },
+    {
+      "method": "get_article",
+      "node_id": "schedule/1/part/I/subpart/III/entry/7",
+      "as_of": "2025-11-21",
+      "kwargs": {},
+      "expected": {
+        "status": "absent",
+        "version_id": "schedule/1/part/I/subpart/III/entry/7/version/2019-01-07/5ad38304b535c298/B"
+      },
+      "id": "graph/042"
+    },
+    {
+      "method": "get_article",
+      "node_id": "schedule/1/part/I/subpart/III/entry/7",
+      "as_of": "2025-11-22",
+      "kwargs": {},
+      "expected": {
+        "status": "unknown",
+        "version_id": null
+      },
+      "id": "graph/043"
+    },
+    {
+      "method": "get_article",
+      "node_id": "schedule/1/part/I/subpart/III/entry/8",
+      "as_of": "2015-01-06",
+      "kwargs": {},
+      "expected": {
+        "status": "absent",
+        "version_id": "schedule/1/part/I/subpart/III/entry/8/version/2015-01-06/5ad38304b535c298/B"
+      },
+      "id": "graph/044"
+    },
+    {
+      "method": "get_article",
+      "node_id": "schedule/1/part/I/subpart/III/entry/8",
+      "as_of": "2015-01-07",
+      "kwargs": {},
+      "expected": {
+        "status": "present",
+        "version_id": "schedule/1/part/I/subpart/III/entry/8/version/2015-01-07/45dc90d1208a0a7e/B"
+      },
+      "id": "graph/045"
+    },
+    {
+      "method": "get_article",
+      "node_id": "schedule/1/part/I/subpart/III/entry/8",
+      "as_of": "2015-01-05",
+      "kwargs": {},
+      "expected": {
+        "status": "unknown",
+        "version_id": null
+      },
+      "id": "graph/046"
+    },
+    {
+      "method": "get_article",
+      "node_id": "schedule/1/part/I/subpart/III/entry/8",
+      "as_of": "2017-01-06",
+      "kwargs": {},
+      "expected": {
+        "status": "present",
+        "version_id": "schedule/1/part/I/subpart/III/entry/8/version/2015-01-07/45dc90d1208a0a7e/B"
+      },
+      "id": "graph/047"
+    },
+    {
+      "method": "get_article",
+      "node_id": "schedule/1/part/I/subpart/III/entry/8",
+      "as_of": "2017-01-07",
+      "kwargs": {},
+      "expected": {
+        "status": "absent",
+        "version_id": "schedule/1/part/I/subpart/III/entry/8/version/2017-01-07/5ad38304b535c298/B"
+      },
+      "id": "graph/048"
+    },
+    {
+      "method": "get_article",
+      "node_id": "schedule/1/part/I/subpart/III/entry/8",
+      "as_of": "2025-11-21",
+      "kwargs": {},
+      "expected": {
+        "status": "absent",
+        "version_id": "schedule/1/part/I/subpart/III/entry/8/version/2017-01-07/5ad38304b535c298/B"
+      },
+      "id": "graph/049"
+    },
+    {
+      "method": "get_article",
+      "node_id": "schedule/1/part/I/subpart/III/entry/8",
+      "as_of": "2025-11-22",
+      "kwargs": {},
+      "expected": {
+        "status": "unknown",
+        "version_id": null
+      },
+      "id": "graph/050"
+    },
+    {
+      "method": "get_article",
+      "node_id": "schedule/1/part/I/subpart/III/entry/9",
+      "as_of": "2015-01-06",
+      "kwargs": {},
+      "expected": {
+        "status": "absent",
+        "version_id": "schedule/1/part/I/subpart/III/entry/9/version/2015-01-06/5ad38304b535c298/B"
+      },
+      "id": "graph/051"
+    },
+    {
+      "method": "get_article",
+      "node_id": "schedule/1/part/I/subpart/III/entry/9",
+      "as_of": "2015-01-07",
+      "kwargs": {},
+      "expected": {
+        "status": "present",
+        "version_id": "schedule/1/part/I/subpart/III/entry/9/version/2015-01-07/ba536b6bb894d817/B"
+      },
+      "id": "graph/052"
+    },
+    {
+      "method": "get_article",
+      "node_id": "schedule/1/part/I/subpart/III/entry/9",
+      "as_of": "2015-01-05",
+      "kwargs": {},
+      "expected": {
+        "status": "unknown",
+        "version_id": null
+      },
+      "id": "graph/053"
+    },
+    {
+      "method": "get_article",
+      "node_id": "schedule/1/part/I/subpart/III/entry/9",
+      "as_of": "2017-01-06",
+      "kwargs": {},
+      "expected": {
+        "status": "present",
+        "version_id": "schedule/1/part/I/subpart/III/entry/9/version/2015-01-07/ba536b6bb894d817/B"
+      },
+      "id": "graph/054"
+    },
+    {
+      "method": "get_article",
+      "node_id": "schedule/1/part/I/subpart/III/entry/9",
+      "as_of": "2017-01-07",
+      "kwargs": {},
+      "expected": {
+        "status": "absent",
+        "version_id": "schedule/1/part/I/subpart/III/entry/9/version/2017-01-07/5ad38304b535c298/B"
+      },
+      "id": "graph/055"
+    },
+    {
+      "method": "get_article",
+      "node_id": "schedule/1/part/I/subpart/III/entry/9",
+      "as_of": "2025-11-21",
+      "kwargs": {},
+      "expected": {
+        "status": "absent",
+        "version_id": "schedule/1/part/I/subpart/III/entry/9/version/2017-01-07/5ad38304b535c298/B"
+      },
+      "id": "graph/056"
+    },
+    {
+      "method": "get_article",
+      "node_id": "schedule/1/part/I/subpart/III/entry/9",
+      "as_of": "2025-11-22",
+      "kwargs": {},
+      "expected": {
+        "status": "unknown",
+        "version_id": null
+      },
+      "id": "graph/057"
+    },
+    {
+      "method": "exemptions",
+      "node_id": "article/8",
+      "as_of": "2015-01-07",
+      "kwargs": {},
+      "expected": {
+        "relation_ids": [
+          "exempts/schedule/1/part/I/subpart/III/entry/6/version/2015-01-07/d1bf7dea396e2ca1/B",
+          "exempts/schedule/1/part/I/subpart/III/entry/7/version/2015-01-07/91d6c5742d1d1b80/B",
+          "exempts/schedule/1/part/I/subpart/III/entry/8/version/2015-01-07/45dc90d1208a0a7e/B",
+          "exempts/schedule/1/part/I/subpart/III/entry/9/version/2015-01-07/ba536b6bb894d817/B"
+        ]
+      },
+      "id": "graph/058"
+    },
+    {
+      "method": "exemptions",
+      "node_id": "article/8",
+      "as_of": "2017-01-06",
+      "kwargs": {},
+      "expected": {
+        "relation_ids": [
+          "exempts/schedule/1/part/I/subpart/III/entry/6/version/2015-01-07/d1bf7dea396e2ca1/B",
+          "exempts/schedule/1/part/I/subpart/III/entry/7/version/2015-01-07/91d6c5742d1d1b80/B",
+          "exempts/schedule/1/part/I/subpart/III/entry/8/version/2015-01-07/45dc90d1208a0a7e/B",
+          "exempts/schedule/1/part/I/subpart/III/entry/9/version/2015-01-07/ba536b6bb894d817/B"
+        ]
+      },
+      "id": "graph/059"
+    },
+    {
+      "method": "exemptions",
+      "node_id": "article/8",
+      "as_of": "2017-01-07",
+      "kwargs": {},
+      "expected": {
+        "relation_ids": [
+          "exempts/schedule/1/part/I/subpart/III/entry/6/version/2017-01-07/d1bf7dea396e2ca1/B",
+          "exempts/schedule/1/part/I/subpart/III/entry/7/version/2017-01-07/f15caaec590e2da4/B"
+        ]
+      },
+      "id": "graph/060"
+    },
+    {
+      "method": "exemptions",
+      "node_id": "article/8",
+      "as_of": "2019-01-06",
+      "kwargs": {},
+      "expected": {
+        "relation_ids": [
+          "exempts/schedule/1/part/I/subpart/III/entry/6/version/2017-01-07/d1bf7dea396e2ca1/B",
+          "exempts/schedule/1/part/I/subpart/III/entry/7/version/2017-01-07/f15caaec590e2da4/B"
+        ]
+      },
+      "id": "graph/061"
+    },
+    {
+      "method": "exemptions",
+      "node_id": "article/8",
+      "as_of": "2019-01-07",
+      "kwargs": {},
+      "expected": {
+        "relation_ids": []
+      },
+      "id": "graph/062"
+    },
+    {
+      "method": "cross_refs",
+      "node_id": "article/175/clause/3/proviso",
+      "as_of": "2015-01-07",
+      "kwargs": {
+        "include_descendants": false
+      },
+      "expected": {
+        "relation_ids": [
+          "refers-to/schedule/1/part/I/subpart/III/entry/6/version/2015-01-07/d1bf7dea396e2ca1/B",
+          "refers-to/schedule/1/part/I/subpart/III/entry/7/version/2015-01-07/91d6c5742d1d1b80/B",
+          "refers-to/schedule/1/part/I/subpart/III/entry/8/version/2015-01-07/45dc90d1208a0a7e/B",
+          "refers-to/schedule/1/part/I/subpart/III/entry/9/version/2015-01-07/ba536b6bb894d817/B"
+        ]
+      },
+      "id": "graph/063"
+    },
+    {
+      "method": "cross_refs",
+      "node_id": "article/175/clause/3/proviso",
+      "as_of": "2017-01-06",
+      "kwargs": {
+        "include_descendants": false
+      },
+      "expected": {
+        "relation_ids": [
+          "refers-to/schedule/1/part/I/subpart/III/entry/6/version/2015-01-07/d1bf7dea396e2ca1/B",
+          "refers-to/schedule/1/part/I/subpart/III/entry/7/version/2015-01-07/91d6c5742d1d1b80/B",
+          "refers-to/schedule/1/part/I/subpart/III/entry/8/version/2015-01-07/45dc90d1208a0a7e/B",
+          "refers-to/schedule/1/part/I/subpart/III/entry/9/version/2015-01-07/ba536b6bb894d817/B"
+        ]
+      },
+      "id": "graph/064"
+    },
+    {
+      "method": "cross_refs",
+      "node_id": "article/175/clause/3/proviso",
+      "as_of": "2017-01-07",
+      "kwargs": {
+        "include_descendants": false
+      },
+      "expected": {
+        "relation_ids": [
+          "refers-to/schedule/1/part/I/subpart/III/entry/6/version/2017-01-07/d1bf7dea396e2ca1/B",
+          "refers-to/schedule/1/part/I/subpart/III/entry/7/version/2017-01-07/f15caaec590e2da4/B"
+        ]
+      },
+      "id": "graph/065"
+    },
+    {
+      "method": "cross_refs",
+      "node_id": "article/175/clause/3/proviso",
+      "as_of": "2019-01-06",
+      "kwargs": {
+        "include_descendants": false
+      },
+      "expected": {
+        "relation_ids": [
+          "refers-to/schedule/1/part/I/subpart/III/entry/6/version/2017-01-07/d1bf7dea396e2ca1/B",
+          "refers-to/schedule/1/part/I/subpart/III/entry/7/version/2017-01-07/f15caaec590e2da4/B"
+        ]
+      },
+      "id": "graph/066"
+    },
+    {
+      "method": "cross_refs",
+      "node_id": "article/175/clause/3/proviso",
+      "as_of": "2019-01-07",
+      "kwargs": {
+        "include_descendants": false
+      },
+      "expected": {
+        "relation_ids": []
+      },
+      "id": "graph/067"
+    },
+    {
+      "method": "amendment_history",
+      "node_id": "article/175/clause/1",
+      "as_of": "2017-01-07",
+      "kwargs": {
+        "include_descendants": false
+      },
+      "expected": {
+        "version_ids": [
+          "article/175/clause/1/version/2010-04-19/bc2d0f2d4f5c50b4/A",
+          "article/175/clause/1/version/2011-01-01/3742581cbfd7004c/A",
+          "article/175/clause/1/version/2025-11-13/4fd93964794776dd/A"
+        ],
+        "event_ids": [
+          "change/article/175/clause/1/version/2010-04-19/bc2d0f2d4f5c50b4/A",
+          "change/article/175/clause/1/version/2011-01-01/3742581cbfd7004c/A",
+          "change/article/175/clause/1/version/2025-11-13/4fd93964794776dd/A"
+        ]
+      },
+      "id": "graph/068"
+    },
+    {
+      "method": "amendment_history",
+      "node_id": "article/175/clause/3/proviso",
+      "as_of": "2017-01-07",
+      "kwargs": {
+        "include_descendants": false
+      },
+      "expected": {
+        "version_ids": [
+          "article/175/clause/3/proviso/version/2015-01-06/5ad38304b535c298/B",
+          "article/175/clause/3/proviso/version/2015-01-07/386aa962db81184a/B",
+          "article/175/clause/3/proviso/version/2017-01-07/e94c0d94b0591955/B",
+          "article/175/clause/3/proviso/version/2019-01-07/5ad38304b535c298/B"
+        ],
+        "event_ids": [
+          "change/article/175/clause/3/proviso/version/2015-01-06/5ad38304b535c298/B",
+          "change/article/175/clause/3/proviso/version/2015-01-07/386aa962db81184a/B",
+          "change/article/175/clause/3/proviso/version/2017-01-07/e94c0d94b0591955/B",
+          "change/article/175/clause/3/proviso/version/2019-01-07/5ad38304b535c298/B"
+        ]
+      },
+      "id": "graph/069"
+    },
+    {
+      "method": "amendment_history",
+      "node_id": "article/6",
+      "as_of": "2017-01-07",
+      "kwargs": {
+        "include_descendants": false
+      },
+      "expected": {
+        "version_ids": [
+          "article/6/version/2010-04-18/1441d86d7edb8197/A",
+          "article/6/version/2010-04-19/1f5a655c4cac09b3/A"
+        ],
+        "event_ids": [
+          "change/article/6/version/2010-04-18/1441d86d7edb8197/A",
+          "change/article/6/version/2010-04-19/1f5a655c4cac09b3/A"
+        ]
+      },
+      "id": "graph/070"
+    },
+    {
+      "method": "amendment_history",
+      "node_id": "article/90",
+      "as_of": "2017-01-07",
+      "kwargs": {
+        "include_descendants": false
+      },
+      "expected": {
+        "version_ids": [
+          "article/90/version/2010-04-18/b423e560b9e69195/A",
+          "article/90/version/2010-04-19/bb4528bc9d4cc210/A"
+        ],
+        "event_ids": [
+          "change/article/90/version/2010-04-18/b423e560b9e69195/A",
+          "change/article/90/version/2010-04-19/bb4528bc9d4cc210/A"
+        ]
+      },
+      "id": "graph/071"
+    },
+    {
+      "method": "amendment_history",
+      "node_id": "schedule/1/part/I/subpart/III/entry/6",
+      "as_of": "2017-01-07",
+      "kwargs": {
+        "include_descendants": false
+      },
+      "expected": {
+        "version_ids": [
+          "schedule/1/part/I/subpart/III/entry/6/version/2015-01-06/5ad38304b535c298/B",
+          "schedule/1/part/I/subpart/III/entry/6/version/2015-01-07/d1bf7dea396e2ca1/B",
+          "schedule/1/part/I/subpart/III/entry/6/version/2017-01-07/d1bf7dea396e2ca1/B",
+          "schedule/1/part/I/subpart/III/entry/6/version/2019-01-07/5ad38304b535c298/B"
+        ],
+        "event_ids": [
+          "change/schedule/1/part/I/subpart/III/entry/6/version/2015-01-06/5ad38304b535c298/B",
+          "change/schedule/1/part/I/subpart/III/entry/6/version/2015-01-07/d1bf7dea396e2ca1/B",
+          "change/schedule/1/part/I/subpart/III/entry/6/version/2017-01-07/d1bf7dea396e2ca1/B",
+          "change/schedule/1/part/I/subpart/III/entry/6/version/2019-01-07/5ad38304b535c298/B"
+        ]
+      },
+      "id": "graph/072"
+    },
+    {
+      "method": "amendment_history",
+      "node_id": "schedule/1/part/I/subpart/III/entry/7",
+      "as_of": "2017-01-07",
+      "kwargs": {
+        "include_descendants": false
+      },
+      "expected": {
+        "version_ids": [
+          "schedule/1/part/I/subpart/III/entry/7/version/2015-01-06/5ad38304b535c298/B",
+          "schedule/1/part/I/subpart/III/entry/7/version/2015-01-07/91d6c5742d1d1b80/B",
+          "schedule/1/part/I/subpart/III/entry/7/version/2017-01-07/f15caaec590e2da4/B",
+          "schedule/1/part/I/subpart/III/entry/7/version/2019-01-07/5ad38304b535c298/B"
+        ],
+        "event_ids": [
+          "change/schedule/1/part/I/subpart/III/entry/7/version/2015-01-06/5ad38304b535c298/B",
+          "change/schedule/1/part/I/subpart/III/entry/7/version/2015-01-07/91d6c5742d1d1b80/B",
+          "change/schedule/1/part/I/subpart/III/entry/7/version/2017-01-07/f15caaec590e2da4/B",
+          "change/schedule/1/part/I/subpart/III/entry/7/version/2019-01-07/5ad38304b535c298/B"
+        ]
+      },
+      "id": "graph/073"
+    },
+    {
+      "method": "amendment_history",
+      "node_id": "schedule/1/part/I/subpart/III/entry/8",
+      "as_of": "2017-01-07",
+      "kwargs": {
+        "include_descendants": false
+      },
+      "expected": {
+        "version_ids": [
+          "schedule/1/part/I/subpart/III/entry/8/version/2015-01-06/5ad38304b535c298/B",
+          "schedule/1/part/I/subpart/III/entry/8/version/2015-01-07/45dc90d1208a0a7e/B",
+          "schedule/1/part/I/subpart/III/entry/8/version/2017-01-07/5ad38304b535c298/B"
+        ],
+        "event_ids": [
+          "change/schedule/1/part/I/subpart/III/entry/8/version/2015-01-06/5ad38304b535c298/B",
+          "change/schedule/1/part/I/subpart/III/entry/8/version/2015-01-07/45dc90d1208a0a7e/B",
+          "change/schedule/1/part/I/subpart/III/entry/8/version/2017-01-07/5ad38304b535c298/B"
+        ]
+      },
+      "id": "graph/074"
+    },
+    {
+      "method": "amendment_history",
+      "node_id": "schedule/1/part/I/subpart/III/entry/9",
+      "as_of": "2017-01-07",
+      "kwargs": {
+        "include_descendants": false
+      },
+      "expected": {
+        "version_ids": [
+          "schedule/1/part/I/subpart/III/entry/9/version/2015-01-06/5ad38304b535c298/B",
+          "schedule/1/part/I/subpart/III/entry/9/version/2015-01-07/ba536b6bb894d817/B",
+          "schedule/1/part/I/subpart/III/entry/9/version/2017-01-07/5ad38304b535c298/B"
+        ],
+        "event_ids": [
+          "change/schedule/1/part/I/subpart/III/entry/9/version/2015-01-06/5ad38304b535c298/B",
+          "change/schedule/1/part/I/subpart/III/entry/9/version/2015-01-07/ba536b6bb894d817/B",
+          "change/schedule/1/part/I/subpart/III/entry/9/version/2017-01-07/5ad38304b535c298/B"
+        ]
+      },
+      "id": "graph/075"
+    },
+    {
+      "method": "get_article",
+      "node_id": "article/175",
+      "as_of": "2017-01-07",
+      "kwargs": {},
+      "expected": {
+        "status": "unknown",
+        "version_id": null
+      },
+      "id": "graph/076"
+    },
+    {
+      "method": "get_article",
+      "node_id": "article/175/clause/3",
+      "as_of": "2017-01-07",
+      "kwargs": {},
+      "expected": {
+        "status": "unknown",
+        "version_id": null
+      },
+      "id": "graph/077"
+    },
+    {
+      "method": "get_article",
+      "node_id": "article/8",
+      "as_of": "2015-01-07",
+      "kwargs": {},
+      "expected": {
+        "status": "unknown",
+        "version_id": null
+      },
+      "id": "graph/078"
+    },
+    {
+      "method": "get_article",
+      "node_id": "article/175B",
+      "as_of": "2025-11-13",
+      "kwargs": {},
+      "expected": {
+        "status": "unknown",
+        "version_id": null
+      },
+      "id": "graph/079"
+    },
+    {
+      "method": "get_article",
+      "node_id": "article/6",
+      "as_of": "1973-08-14",
+      "kwargs": {},
+      "expected": {
+        "status": "unknown",
+        "version_id": null
+      },
+      "id": "graph/080"
+    },
+    {
+      "method": "get_article",
+      "node_id": "article/90",
+      "as_of": "2026-10-12",
+      "kwargs": {},
+      "expected": {
+        "status": "unknown",
+        "version_id": null
+      },
+      "id": "graph/081"
+    },
+    {
+      "method": "get_article",
+      "node_id": "article/999",
+      "as_of": "2017-01-07",
+      "kwargs": {},
+      "expected": {
+        "status": "not_found",
+        "version_id": null
+      },
+      "id": "graph/082"
+    },
+    {
+      "method": "children",
+      "node_id": "article/175",
+      "as_of": "2017-01-07",
+      "kwargs": {},
+      "expected": {
+        "child_ids": [
+          "article/175/clause/1",
+          "article/175/clause/2",
+          "article/175/clause/3"
+        ]
+      },
+      "id": "graph/083"
+    },
+    {
+      "method": "children",
+      "node_id": "part/7/chapter/1",
+      "as_of": "2017-01-07",
+      "kwargs": {},
+      "expected": {
+        "child_ids": [
+          "article/175",
+          "article/175A"
+        ]
+      },
+      "id": "graph/084"
+    },
+    {
+      "method": "children",
+      "node_id": "schedule/1/part/I/subpart/III",
+      "as_of": "2017-01-07",
+      "kwargs": {},
+      "expected": {
+        "child_ids": [
+          "schedule/1/part/I/subpart/III/entry/1",
+          "schedule/1/part/I/subpart/III/entry/2",
+          "schedule/1/part/I/subpart/III/entry/3",
+          "schedule/1/part/I/subpart/III/entry/4",
+          "schedule/1/part/I/subpart/III/entry/5",
+          "schedule/1/part/I/subpart/III/entry/6",
+          "schedule/1/part/I/subpart/III/entry/7",
+          "schedule/1/part/I/subpart/III/entry/8",
+          "schedule/1/part/I/subpart/III/entry/9"
+        ]
+      },
+      "id": "graph/085"
+    }
+  ],
+  "sha256": "0c4eb4b1048c33f1eef6f4c50d1f5f1b02c9f8835f019e5234ea5df2d03f8bd3"
+}
