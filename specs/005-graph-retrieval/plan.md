@@ -1,6 +1,6 @@
 # Implementation Plan: Graph retrieval
 
-**Status:** Ready for implementation. **Spec:** [spec.md](spec.md).
+**Status:** Complete; measured fixed-configuration results and all validation gates recorded. **Spec:** [spec.md](spec.md).
 
 ## Constitution check
 
@@ -44,3 +44,14 @@ Existing container-local Postgres/pgvector, verified bundle, frozen vector cache
 50 approved originals, generic Vertex embedding module. No new framework/model
 installation or database migration. Ignored query cache/run artifacts contain
 query text and vectors; tracked metadata reports contain hashes/IDs/aggregates only.
+
+## Completion
+
+Frozen dates 25/25, approved closures 4/4. Tests: 152 offline, 14 DB; CI
+selection 116 passed/8 deselected. Sequential embedding attempts: 47 successes,
+three local coverage skips, zero generation/judge calls. Held-out graph recall
+69/71, flat16 71/71, seeds 57/71. Two graph misses and unrelated evidence for
+dev original/019 remain documented; no post-test tuning. Live/reference parity
+and unchanged 14 table fingerprints passed. Zero-call cached replay matches
+logical hash 2324bcfcc6134622c0bd33e9b77a59901d5c0ca809627e4f6409483c0dbecfd4.
+Spec 006 is unstarted.

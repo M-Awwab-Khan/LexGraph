@@ -7,7 +7,7 @@ The offline evaluation harness is implemented; a QA application remains to build
 Read [handoff](HANDOFF_LexGraphPK.md), [constitution](constitution.md),
 [decisions](docs/decisions.md) and [actual spike findings](spikes/history-reconstruction.md).
 
-## Current state — 2026-10-12
+## Current state — 2026-10-13
 
 Shell downloads work. Git is initialized and the initial scaffold is committed.
 152 original source snapshots are retained locally with SHA-256 and provenance,
@@ -119,4 +119,24 @@ Article 8 remain unverified. See the query documentation for exact scope and
 structural/date limitations. [Sequential retry results](results/flat-baseline-sequential-retry.json)
 record the separately owner-approved flat baseline follow-up (81.4% accuracy;
 control 11.6%), without replacing the first-run results above. No graph-generated
-answer comparison has run. Spec 005 has not started.
+answer comparison has run. Spec 005 retrieval is now implemented and measured;
+Spec 006 has not started.
+
+
+## Retrieve graph evidence
+
+[Spec 005 graph retrieval](docs/graph-retrieval.md) resolves sourced dates, ranks
+three provision seeds using the unchanged vectors, then expands qualified graph
+links within a fixed evidence budget. It returns reviewed evidence and metadata.
+
+```sh
+.venv/bin/python -m src.retrieval 'What did Article 90 say before the 18th Amendment?'
+.venv/bin/python -m src.retrieval 'Which exemptions apply?' --as-of 2017-01-07
+```
+
+Held-out required-unit recall: graph **97.2%**, flat16 **100%**. Graph expansion
+improves the three-seed diagnostic (**80.3%**) but does not beat full flat retrieval
+on this small corpus. All live attempts succeeded, all selected units were dated
+correctly, and cached replay used zero model calls. These are retrieval scores;
+answer generation/semantic verification remain Spec 006 work. See the workflow
+for the two incomplete cases and the nonempty-but-unanswerable dev case.

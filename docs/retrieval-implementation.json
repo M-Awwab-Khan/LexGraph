@@ -1,0 +1,22 @@
+{
+  "implementation_commit": "60eda8e6d10f73e46121d4bc40fd32d1a7b86006",
+  "purpose": "freeze before live retrieval-only outputs; no held-out tuning",
+  "source_sha256": {
+    "src/retrieval/__init__.py": "7f5838fc8797911e07eb57c1c1d4702ee264a46b509dc9e731ecb1258aa24d83",
+    "src/retrieval/__main__.py": "178ecb225fe44b20cc40f9b9bdf16039f8d0c3c8caf9fa786efec72acb2a1b79",
+    "src/retrieval/cache.py": "80c0cf488c0f8a487cde530b954f8af5357edaf57fc6fa8a53aee5a8d71e0d1f",
+    "src/retrieval/dates.py": "18873305d0226bcbe27de228c0fe3b28f9bf81c03d8344510b693fc9f1063acb",
+    "src/retrieval/expand.py": "3a31ad6999090be2c4f3302e3cedb0d9e7bc169f8c807bf83b19533ba138a7d0",
+    "src/retrieval/index.py": "d4a0334a3fc1bae0a1e951cca3f86e46ddd3843bcb86b0c77ce0669d22a51bd2",
+    "src/retrieval/provider.py": "03183abf9b5fa0f7ee994669d4d5b93bb60e4c99e6f9a8c20e1a66c22747484f",
+    "src/retrieval/service.py": "a84e03885c3c9cec84671e8e542b69a5235c461ddb5d2f4ab06d72ed0477d9cd",
+    "eval/retrieval/metrics.py": "15a18ee8ceb0b2a1a1a0332395c8c22a8c760100327f45186761a3091ca9e852",
+    "eval/retrieval/cases.json": "937f8a60259a855bbc25f17572f0cd54e9cfd2525a6c13a442c3bd38ff4f98d6",
+    "scripts/run_retrieval_evaluation.py": "6f607a7cf0c0ff4f4b8f28677969948edef6e9609a70e5434799baed4ae15afc",
+    "src/baseline/provider.py": "c433f275bd1f7e8c66741ed7ff36170238f18e9beb0ca15b965d5f8fa29d5eb3",
+    "src/baseline/index.py": "03654a4acd5f3b29e3289f233505745500d3e61a0a186211793fbafa4198609d",
+    "src/baseline/corpus.py": "ee58f9ddc7d8b0ac78c02092812d07bac676a7229b5866960ec735ab2e5de32b",
+    "src/graph/query.py": "ce50de5203f7cc8e52b2490c69c822b2b0480a12ae2e729414431e18aa909eea",
+    "src/graph/store.py": "e683e6858595a7442eadf60d9c5504f42967f1575187f21b115f710a5c9f0d66"
+  }
+}

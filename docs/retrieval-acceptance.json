@@ -1,0 +1,175 @@
+{
+  "spec": "005-graph-retrieval",
+  "status": "accepted for bounded retrieval; measured deficits explicitly retained",
+  "recorded_at": "2026-10-13T16:45:45.666686+00:00",
+  "branch": "005-graph-retrieval",
+  "specification_commit": "cadd30c",
+  "implementation_commit": "60eda8e6d10f73e46121d4bc40fd32d1a7b86006",
+  "implementation_manifest": "docs/retrieval-implementation.json",
+  "contract_sha256": "45183e0f6962322f23e617df9ff5f2881077a3163017459ebeb4366306538ea0",
+  "graph_bundle_sha256": "307f55af06865dff11ea777080bba710230aff1cefa51df3a7ffb0b30c6aa0f6",
+  "graph_snapshot_sha256": "39d8bafb98973ee757e54baabb2432096db78f9db67e624e0bc56492a0a54fb6",
+  "index_id": "29a937868a34e22cb38008859f250090596281244bd1ea406b711e3686f9080f",
+  "configuration": {
+    "entry_k": 3,
+    "max_hops": 2,
+    "evidence_budget": 16,
+    "node_limit": 64
+  },
+  "reports": {
+    "live": "results/graph-retrieval.json",
+    "replay": "results/retrieval-replay.json"
+  },
+  "logical_sha256": "2324bcfcc6134622c0bd33e9b77a59901d5c0ca809627e4f6409483c0dbecfd4",
+  "criteria": {
+    "SC-001": "PASS: all 25 frozen date-resolution expectations; sourced retrospective effect, explicit override and ambiguity tests",
+    "SC-002": "PASS: all four approved seed-closure fixtures; budget, relation-support, date, corruption, direction and leakage checks",
+    "SC-003": "PASS: live/reference parity for all 47 successful embedding requests plus five stored-vector date checks; 14 table fingerprints unchanged",
+    "SC-004": "PASS: 152 offline, 14 DB, 116 CI-selected tests; unchanged smoke; zero-call cached replay matches logical hash",
+    "SC-005": "PASS: 50 original cases attempted (7 dev/43 test), 47 paced sequential query embeddings, no provider failures; all scores/deficits retained"
+  },
+  "validation": {
+    "offline_regression": {
+      "passed": 152,
+      "seconds": 16.57
+    },
+    "database_regression": {
+      "passed": 14,
+      "seconds": 49.11
+    },
+    "source_independent_ci_selection": {
+      "passed": 116,
+      "deselected": 8,
+      "seconds": 0.57
+    },
+    "frozen_dates": {
+      "passed": 25,
+      "attempted": 25
+    },
+    "approved_closures": {
+      "passed": 4,
+      "attempted": 4
+    },
+    "fixture_smoke_sha256": "96a2c9a333aff099fe87f3d8ebe6f9ba3e642f8eb227119fef85ae9c1c3dcc87",
+    "hosted_ci_executed": false,
+    "tables_fingerprinted": 14
+  },
+  "model_usage": {
+    "live_query_embedding_attempts": 47,
+    "local_global_coverage_skips": 3,
+    "embedding_failures": 0,
+    "http_attempts_per_query": 1,
+    "concurrency": 1,
+    "pause_seconds": 3,
+    "cached_replay_model_calls": 0,
+    "generation_calls": 0,
+    "judge_calls": 0,
+    "embedding_input_tokens": null,
+    "billed_cost": null
+  },
+  "heldout": {
+    "graph16": {
+      "attempted": 43,
+      "failures": 0,
+      "max_evidence_units": 14,
+      "unique_ids": true,
+      "closed_relations": true,
+      "gold_unit_recall": {
+        "numerator": 69,
+        "denominator": 71,
+        "value": 0.971830985915493,
+        "reason": null
+      },
+      "all_required_recall": {
+        "numerator": 40,
+        "denominator": 42,
+        "value": 0.9523809523809523,
+        "reason": null
+      },
+      "date_validity": {
+        "numerator": 395,
+        "denominator": 395,
+        "value": 1.0,
+        "reason": null
+      },
+      "required_unknown": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      }
+    },
+    "flat16": {
+      "attempted": 43,
+      "failures": 0,
+      "max_evidence_units": 14,
+      "unique_ids": true,
+      "closed_relations": true,
+      "gold_unit_recall": {
+        "numerator": 71,
+        "denominator": 71,
+        "value": 1.0,
+        "reason": null
+      },
+      "all_required_recall": {
+        "numerator": 42,
+        "denominator": 42,
+        "value": 1.0,
+        "reason": null
+      },
+      "date_validity": {
+        "numerator": 426,
+        "denominator": 426,
+        "value": 1.0,
+        "reason": null
+      },
+      "required_unknown": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      }
+    },
+    "seed_only": {
+      "attempted": 43,
+      "failures": 0,
+      "max_evidence_units": 3,
+      "unique_ids": true,
+      "closed_relations": true,
+      "gold_unit_recall": {
+        "numerator": 57,
+        "denominator": 71,
+        "value": 0.8028169014084507,
+        "reason": null
+      },
+      "all_required_recall": {
+        "numerator": 31,
+        "denominator": 42,
+        "value": 0.7380952380952381,
+        "reason": null
+      },
+      "date_validity": {
+        "numerator": 122,
+        "denominator": 122,
+        "value": 1.0,
+        "reason": null
+      },
+      "required_unknown": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      }
+    }
+  },
+  "limitations": [
+    "Graph held-out recall 69/71 is lower than equal-budget flat16 71/71",
+    "At most 14 active corpus units fit the flat16 budget; seed-only metric is diagnostic",
+    "Two held-out multi-hop misses retained: original/025 absent proviso and original/031 2025 clause 1",
+    "Nonempty dev original/019 retrieval does not support requested unverified wording; no-evidence gate catches 3/4 abstention cases globally",
+    "No answer generation, semantic claim support evaluation, broader current-law coverage or LEGAL-UQA scoring",
+    "Year-only/ambiguous dates default with warning; unsupported sourced boundary requires clarification",
+    "No held-out tuning, original gold/split changes, graph/database writes or baseline score replacements"
+  ],
+  "next": "Spec 006 citation-constrained generation and verifier; not started"
+}

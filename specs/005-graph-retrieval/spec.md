@@ -1,7 +1,7 @@
 # Feature Specification: Date-aware graph retrieval
 
 **Branch:** `005-graph-retrieval` | **Created:** 2026-10-13
-**Status:** Specified; owner authorized implementation.
+**Status:** Implemented and accepted for bounded retrieval; see docs/retrieval-acceptance.json.
 **Input:** Handoff Spec 005, constitution 1.0.0, accepted graph/query/vector stores.
 
 ## User Scenarios & Testing
