@@ -140,3 +140,7 @@ on this small corpus. All live attempts succeeded, all selected units were dated
 correctly, and cached replay used zero model calls. These are retrieval scores;
 answer generation/semantic verification remain Spec 006 work. See the workflow
 for the two incomplete cases and the nonempty-but-unanswerable dev case.
+
+An [expanded evaluation draft](docs/expanded-evaluation.md) adds 120 proposed
+source excerpts across 80 articles and 168 new held-out/41 development questions.
+New corpus and gold review are pending; the original benchmark remains unchanged.

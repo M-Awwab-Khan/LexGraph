@@ -309,3 +309,17 @@ four gold abstention cases; original/019 can retrieve unrelated evidence despite
 requested unverified wording. Future generation must test semantic support and
 abstain, not equate nonempty retrieval with answerability. Preserve every original
 baseline/gold/split and label these scores as retrieval-only, not answer accuracy.
+
+## ADR 031 — Expand source coverage before generation (2026-10-13)
+
+The owner selected expansion of reviewed corpus and new test families before
+Spec 006. Prepare a separate versioned edition-point panel: 120 unverified
+excerpts across 80 articles, 14 proposed references and 168 held-out/41 dev
+questions, grouped into disjoint article families. Source date comes from the
+pinned primary PDF preface (21 November 2025), not acquisition time; point coverage
+does not establish commencement or operational force. Stop extraction for
+ambiguous Articles 59/89. Five local-reference gold cases need explicit review.
+Require new hash-bound corpus and gold approval before loading/embedding/scoring.
+Compare equal unique-evidence budgets 4/8/16 (primary16), preserve legacy results
+and graph defaults, and report template/family dependence and any losses. Larger
+question counts and larger corpus do not constitute a graph superiority claim.
