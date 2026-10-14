@@ -1,0 +1,392 @@
+{
+  "kind": "post-run descriptive diagnostics; no tuning",
+  "unit_misses_by_cause": {
+    "not visited within frozen hops/node bound": 29
+  },
+  "unit_misses_by_type": {
+    "lookup": 1,
+    "multi-provision": 28
+  },
+  "cases": [
+    {
+      "id": "expanded/111",
+      "type": "lookup",
+      "missing": [
+        "article/82/clause/2/expanded-version/2025-11-21/357dddb192680c61"
+      ],
+      "seed_nodes": [
+        "article/62/clause/2",
+        "article/8/clause/2",
+        "article/27/clause/2"
+      ],
+      "node_limit_reached": false,
+      "evidence_count": 6
+    },
+    {
+      "id": "expanded/151",
+      "type": "multi-provision",
+      "missing": [
+        "article/10/clause/1/expanded-version/2025-11-21/0f0c6e7125109ec5"
+      ],
+      "seed_nodes": [
+        "article/9A",
+        "article/10A",
+        "article/9"
+      ],
+      "node_limit_reached": false,
+      "evidence_count": 11
+    },
+    {
+      "id": "expanded/154",
+      "type": "multi-provision",
+      "missing": [
+        "article/14/clause/1/expanded-version/2025-11-21/5f544bfd1e80b242"
+      ],
+      "seed_nodes": [
+        "article/10A",
+        "article/13/clause/a",
+        "article/18/clause/a"
+      ],
+      "node_limit_reached": false,
+      "evidence_count": 15
+    },
+    {
+      "id": "expanded/155",
+      "type": "multi-provision",
+      "missing": [
+        "article/14/clause/1/expanded-version/2025-11-21/5f544bfd1e80b242"
+      ],
+      "seed_nodes": [
+        "article/13/clause/a",
+        "article/144/clause/1",
+        "article/15"
+      ],
+      "node_limit_reached": false,
+      "evidence_count": 14
+    },
+    {
+      "id": "expanded/156",
+      "type": "multi-provision",
+      "missing": [
+        "article/14/clause/1/expanded-version/2025-11-21/5f544bfd1e80b242"
+      ],
+      "seed_nodes": [
+        "article/16",
+        "article/144/clause/1",
+        "article/15"
+      ],
+      "node_limit_reached": false,
+      "evidence_count": 12
+    },
+    {
+      "id": "expanded/158",
+      "type": "multi-provision",
+      "missing": [
+        "article/17/clause/1/expanded-version/2025-11-21/1cc067c45269c05c"
+      ],
+      "seed_nodes": [
+        "article/18/clause/a",
+        "article/16",
+        "article/18/clause/b"
+      ],
+      "node_limit_reached": false,
+      "evidence_count": 13
+    },
+    {
+      "id": "expanded/159",
+      "type": "multi-provision",
+      "missing": [
+        "article/17/clause/1/expanded-version/2025-11-21/1cc067c45269c05c"
+      ],
+      "seed_nodes": [
+        "article/18/clause/a",
+        "article/20/clause/a",
+        "article/18/clause/b"
+      ],
+      "node_limit_reached": false,
+      "evidence_count": 4
+    },
+    {
+      "id": "expanded/160",
+      "type": "multi-provision",
+      "missing": [
+        "article/21/expanded-version/2025-11-21/f14b8dbf5912d27d"
+      ],
+      "seed_nodes": [
+        "article/18/clause/a",
+        "article/20/clause/a",
+        "article/18/clause/b"
+      ],
+      "node_limit_reached": false,
+      "evidence_count": 4
+    },
+    {
+      "id": "expanded/163",
+      "type": "multi-provision",
+      "missing": [
+        "article/23/expanded-version/2025-11-21/ae0f43772d9dafb9"
+      ],
+      "seed_nodes": [
+        "article/22/clause/1",
+        "article/24/clause/1",
+        "article/25/clause/1"
+      ],
+      "node_limit_reached": false,
+      "evidence_count": 6
+    },
+    {
+      "id": "expanded/164",
+      "type": "multi-provision",
+      "missing": [
+        "article/23/expanded-version/2025-11-21/ae0f43772d9dafb9"
+      ],
+      "seed_nodes": [
+        "article/25/clause/1",
+        "article/24/clause/1",
+        "article/24/clause/2"
+      ],
+      "node_limit_reached": false,
+      "evidence_count": 4
+    },
+    {
+      "id": "expanded/166",
+      "type": "multi-provision",
+      "missing": [
+        "article/25A/expanded-version/2025-11-21/eae4d622f018700d"
+      ],
+      "seed_nodes": [
+        "article/25/clause/1",
+        "article/27/clause/1",
+        "article/25/clause/2"
+      ],
+      "node_limit_reached": false,
+      "evidence_count": 5
+    },
+    {
+      "id": "expanded/168",
+      "type": "multi-provision",
+      "missing": [
+        "article/50/expanded-version/2025-11-21/2b51c9fbcfe250de"
+      ],
+      "seed_nodes": [
+        "article/27/clause/1",
+        "article/28",
+        "article/27/clause/2"
+      ],
+      "node_limit_reached": false,
+      "evidence_count": 15
+    },
+    {
+      "id": "expanded/169",
+      "type": "multi-provision",
+      "missing": [
+        "article/50/expanded-version/2025-11-21/2b51c9fbcfe250de"
+      ],
+      "seed_nodes": [
+        "article/28",
+        "article/25/clause/1",
+        "article/51/clause/2"
+      ],
+      "node_limit_reached": false,
+      "evidence_count": 16
+    },
+    {
+      "id": "expanded/170",
+      "type": "multi-provision",
+      "missing": [
+        "article/50/expanded-version/2025-11-21/2b51c9fbcfe250de"
+      ],
+      "seed_nodes": [
+        "article/51/clause/1",
+        "article/25/clause/1",
+        "article/55/clause/1"
+      ],
+      "node_limit_reached": false,
+      "evidence_count": 6
+    },
+    {
+      "id": "expanded/171",
+      "type": "multi-provision",
+      "missing": [
+        "article/62/clause/2/expanded-version/2025-11-21/b8eb32556ed2c231"
+      ],
+      "seed_nodes": [
+        "article/51/clause/2",
+        "article/25/clause/1",
+        "article/55/clause/1"
+      ],
+      "node_limit_reached": false,
+      "evidence_count": 6
+    },
+    {
+      "id": "expanded/172",
+      "type": "multi-provision",
+      "missing": [
+        "article/62/clause/2/expanded-version/2025-11-21/b8eb32556ed2c231",
+        "article/65/expanded-version/2025-11-21/f7814a45c08fd22d"
+      ],
+      "seed_nodes": [
+        "article/55/clause/1",
+        "article/25/clause/1",
+        "article/66/clause/2"
+      ],
+      "node_limit_reached": false,
+      "evidence_count": 6
+    },
+    {
+      "id": "expanded/173",
+      "type": "multi-provision",
+      "missing": [
+        "article/62/clause/2/expanded-version/2025-11-21/b8eb32556ed2c231"
+      ],
+      "seed_nodes": [
+        "article/66/clause/2",
+        "article/66/clause/1",
+        "article/65"
+      ],
+      "node_limit_reached": false,
+      "evidence_count": 10
+    },
+    {
+      "id": "expanded/177",
+      "type": "multi-provision",
+      "missing": [
+        "article/73/clause/1/expanded-version/2025-11-21/2c623b23f6f93a7c"
+      ],
+      "seed_nodes": [
+        "article/68",
+        "article/69/clause/1",
+        "article/69/clause/2"
+      ],
+      "node_limit_reached": false,
+      "evidence_count": 10
+    },
+    {
+      "id": "expanded/178",
+      "type": "multi-provision",
+      "missing": [
+        "article/69/clause/1/expanded-version/2025-11-21/753ae625e81424e4"
+      ],
+      "seed_nodes": [
+        "article/73/clause/1",
+        "article/74",
+        "article/73/clause/1A"
+      ],
+      "node_limit_reached": false,
+      "evidence_count": 13
+    },
+    {
+      "id": "expanded/179",
+      "type": "multi-provision",
+      "missing": [
+        "article/76/clause/1/expanded-version/2025-11-21/8a4f6d5bd023ea7a"
+      ],
+      "seed_nodes": [
+        "article/74",
+        "article/73/clause/1",
+        "article/73/clause/1A"
+      ],
+      "node_limit_reached": false,
+      "evidence_count": 13
+    },
+    {
+      "id": "expanded/184",
+      "type": "multi-provision",
+      "missing": [
+        "article/80/clause/1/expanded-version/2025-11-21/36d1607289c1739b"
+      ],
+      "seed_nodes": [
+        "article/79",
+        "article/81/clause/a",
+        "article/81/clause/b"
+      ],
+      "node_limit_reached": false,
+      "evidence_count": 10
+    },
+    {
+      "id": "expanded/185",
+      "type": "multi-provision",
+      "missing": [
+        "article/80/clause/1/expanded-version/2025-11-21/36d1607289c1739b"
+      ],
+      "seed_nodes": [
+        "article/81/clause/a",
+        "article/82/clause/1",
+        "article/81/clause/b"
+      ],
+      "node_limit_reached": false,
+      "evidence_count": 10
+    },
+    {
+      "id": "expanded/192",
+      "type": "multi-provision",
+      "missing": [
+        "article/88/clause/1/expanded-version/2025-11-21/057b2994d77f4a41"
+      ],
+      "seed_nodes": [
+        "article/97",
+        "article/87/clause/1",
+        "article/98"
+      ],
+      "node_limit_reached": false,
+      "evidence_count": 4
+    },
+    {
+      "id": "expanded/195",
+      "type": "multi-provision",
+      "missing": [
+        "article/99/clause/1/expanded-version/2025-11-21/8fd228a1232da8f9"
+      ],
+      "seed_nodes": [
+        "article/98",
+        "article/141",
+        "article/143"
+      ],
+      "node_limit_reached": false,
+      "evidence_count": 4
+    },
+    {
+      "id": "expanded/196",
+      "type": "multi-provision",
+      "missing": [
+        "article/142/clause/a/expanded-version/2025-11-21/7073a763c6f01431",
+        "article/99/clause/1/expanded-version/2025-11-21/8fd228a1232da8f9"
+      ],
+      "seed_nodes": [
+        "article/141",
+        "article/143",
+        "article/100/clause/1"
+      ],
+      "node_limit_reached": false,
+      "evidence_count": 4
+    },
+    {
+      "id": "expanded/198",
+      "type": "multi-provision",
+      "missing": [
+        "article/144/clause/1/expanded-version/2025-11-21/3c3bac8ab7a7cbfc"
+      ],
+      "seed_nodes": [
+        "article/143",
+        "article/142/clause/a",
+        "article/141"
+      ],
+      "node_limit_reached": false,
+      "evidence_count": 4
+    },
+    {
+      "id": "expanded/199",
+      "type": "multi-provision",
+      "missing": [
+        "article/148/clause/1/expanded-version/2025-11-21/90be60087540b020"
+      ],
+      "seed_nodes": [
+        "article/144/clause/1",
+        "article/143",
+        "article/141"
+      ],
+      "node_limit_reached": false,
+      "evidence_count": 3
+    }
+  ]
+}

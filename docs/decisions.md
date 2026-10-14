@@ -339,3 +339,20 @@ expanded model calls. Sequential document/query calls have one HTTP attempt and
 checksum caches; all query failures remain in every system's denominator.
 Docker Desktop was inactive on resume and was restarted with only the project
 container before acquisition of any expanded vectors.
+
+## ADR 033 — Preserve budget trade-offs and traversal misses (2026-10-14)
+
+Expanded retrieval attempted 209 cases (168 test/41 dev) with zero query failures.
+Primary held-out graph16 recall is 257/286 (89.9%), flat16 278/286 (97.2%);
+all-required coverage is 131/158 versus 150/158. Graph leads at smaller predefined
+budgets: graph4 86.7% versus flat4 47.6%; graph8 88.1% versus flat8 72.7%.
+At16 reference recall is 42/42 versus 41/42, lookup 93/94 for both, and broad
+multi-provision recall 122/150 versus 144/150. All 29 graph gold-unit misses were
+outside the visited two-hop neighborhood; neither budget nor node cap caused
+them. Do not describe this as overall superiority or generated-answer accuracy.
+Preserve 1 win/22 losses/135 ties at primary budget, family macro scores and the
+unchanged original historical panel. Cached replay matches the live logical hash
+with zero model calls and unchanged database fingerprints. A document read
+timeout was explicitly resumed; a strict unused-tail numeric check was corrected
+after 31 dev cases and before any held-out scoring, with no retrieval change.
+No held-out-driven traversal/ranking tuning or Spec 006 work is included.

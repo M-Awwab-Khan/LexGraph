@@ -1,8 +1,9 @@
 # Expanded evaluation before Spec 006
 
 Status: owner approved both packs, including dates and flagged reference mappings,
-on 14 October 2026. The isolated expanded retrieval experiment is in progress;
-generation and judging remain outside this panel.
+on 14 October 2026. The isolated expanded retrieval experiment and zero-call
+replay are complete; generation and judging remain outside this panel. See
+[measured results](expanded-retrieval-results.md).
 
 The previous corpus has at most 14 active evidence units, so flat retrieval can
 return all of them within its budget of 16. The owner chose new source content and
@@ -56,12 +57,19 @@ The broader evaluation/baseline/graph/retrieval regression passed 128 tests.
 Re-extraction reproduced identical corpus, gold, split and review-pack hashes;
 the original smoke logical hash and frozen Spec 005 implementation hashes match.
 Legacy graph, gold, split, retrieval implementation and results are preserved.
-The expanded experiment adds three tests for larger-index ranking, the reviewed
-projection, equal budgets and failure-aware family metrics; 131 regression tests
-pass. Approval is hash-bound in `docs/reviews/expanded-owner-2026-10-14.json` and
+The expanded experiment adds tests for larger-index ranking, the reviewed
+projection, numeric parity, equal budgets and failure-aware family metrics;
+132 regression tests pass. Approval is hash-bound in
+`docs/reviews/expanded-owner-2026-10-14.json` and
 the pre-run code freeze is `docs/expanded-implementation.json`. The separate
 database is `lexgraph_pk_expanded_v1`; graph expansion uses a validated snapshot
 of the approved projection and index rows are stored in its Postgres database.
 Live run: `.venv/bin/python scripts/run_expanded_retrieval.py`; zero-call replay:
 `.venv/bin/python scripts/run_expanded_retrieval.py --cache-only`.
+Both runs attempted all 209 questions, including 168 held-out, with zero query
+failures. The logical hashes match and replay made zero model calls; database
+fingerprints are unchanged. Budget16 graph misses 29 gold units across 27 held-out
+cases, all outside the visited two-hop neighborhood; no misses came from evidence
+budget or node limit. A preparation timeout and a pre-held-out development
+validation correction are separately preserved in their audit files.
 Spec 006 remains unstarted.

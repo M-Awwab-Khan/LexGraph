@@ -1,7 +1,8 @@
 # Spec 002 addendum: Expanded corpus and held-out evaluation
 
 **Created:** 2026-10-13
-**Status:** Owner authorized corpus/test expansion; new wording/dates/gold remain pending review.
+**Status:** Complete. Owner approved new wording/dates/mappings/gold on 2026-10-14;
+isolated live/replay comparisons completed with no query failures. Spec 006 unstarted.
 
 ## Objective and integrity
 

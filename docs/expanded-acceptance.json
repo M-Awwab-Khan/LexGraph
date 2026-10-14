@@ -1,0 +1,105 @@
+{
+  "status": "complete, bounded expanded retrieval experiment; Spec 006 unstarted",
+  "approval": "docs/reviews/expanded-owner-2026-10-14.json",
+  "implementation_freeze": "docs/expanded-implementation.json",
+  "live_run": "results/runs/expanded-retrieval-20261014T010733Z-dd249333",
+  "replay_run": "results/runs/expanded-retrieval-20261014T012039Z-550dac53",
+  "logical_sha256": "3717875ccf427706f253811abe22193da3b322c8f2579185909116587c3f802b",
+  "corpus_units": 134,
+  "text_units": 120,
+  "article_families": 80,
+  "questions": {
+    "dev": 41,
+    "test": 168
+  },
+  "query_failures": 0,
+  "regression_tests_passed": 132,
+  "cached_replay_equal": true,
+  "replay_model_calls": 0,
+  "legacy_tables_unchanged": true,
+  "expanded_tables_unchanged_during_queries": true,
+  "all_graph_date_validity": {
+    "numerator": 1662,
+    "denominator": 1662,
+    "value": 1.0,
+    "reason": null
+  },
+  "all_graph_relation_closure": true,
+  "document_acquisition_audit": "docs/expanded-acquisition.json",
+  "preheldout_development_audit": "docs/expanded-development-audit.json",
+  "miss_analysis": "docs/expanded-miss-analysis.json",
+  "primary_heldout": {
+    "graph16": {
+      "attempted": 168,
+      "failures": 0,
+      "max_evidence_units": 16,
+      "unique_ids": true,
+      "closed_relations": true,
+      "gold_unit_recall": {
+        "numerator": 257,
+        "denominator": 286,
+        "value": 0.8986013986013986,
+        "reason": null
+      },
+      "all_required_recall": {
+        "numerator": 131,
+        "denominator": 158,
+        "value": 0.8291139240506329,
+        "reason": null
+      },
+      "date_validity": {
+        "numerator": 1375,
+        "denominator": 1375,
+        "value": 1.0,
+        "reason": null
+      },
+      "required_unknown": {
+        "numerator": 10,
+        "denominator": 10,
+        "value": 1.0,
+        "reason": null
+      },
+      "article_family_count": 64,
+      "family_macro_gold_recall": 0.872806342364532,
+      "family_macro_all_required": 0.7258049242424243
+    },
+    "flat16": {
+      "attempted": 168,
+      "failures": 0,
+      "max_evidence_units": 16,
+      "unique_ids": true,
+      "closed_relations": true,
+      "gold_unit_recall": {
+        "numerator": 278,
+        "denominator": 286,
+        "value": 0.972027972027972,
+        "reason": null
+      },
+      "all_required_recall": {
+        "numerator": 150,
+        "denominator": 158,
+        "value": 0.9493670886075949,
+        "reason": null
+      },
+      "date_validity": {
+        "numerator": 2528,
+        "denominator": 2528,
+        "value": 1.0,
+        "reason": null
+      },
+      "required_unknown": {
+        "numerator": 10,
+        "denominator": 10,
+        "value": 1.0,
+        "reason": null
+      },
+      "article_family_count": 64,
+      "family_macro_gold_recall": 0.9715370297805642,
+      "family_macro_all_required": 0.9324573863636364
+    }
+  },
+  "reports_sha256": {
+    "results/expanded-retrieval.json": "0f7a2d38879ad4025c6d88010b3db94cb5f66f329bec2baa3e58fc102aadc13f",
+    "results/expanded-retrieval-replay.json": "07639a90ff6dfcc787e4f5e432093606348671803ac00407aad1baacd4df4581"
+  }
+}
