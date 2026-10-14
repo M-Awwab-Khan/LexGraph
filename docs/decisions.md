@@ -432,3 +432,15 @@ faithfulness improvement. No prompts/gold/retrieval were changed after dev calls
 Independent cached pipeline replay matches all 35 records/five reports with zero
 calls. Synthetic probe passes separately. Record implementation validation and
 pending human/held-out gates; do not claim final Spec 006 acceptance or start 007.
+
+## ADR 039 — Keep provider faults and response-usage limits explicit (2026-10-14)
+
+The first completed historical answer panels contain provider timeouts and rate
+limits, including missing gold-judge decisions. Preserve them in the first-run
+reports; pending judgments remain null, not invented zero/correct grades. Any
+follow-up provider attempts must be a separate conditional view. Review preparation
+corrects the reused development-only pack heading for held-out records without
+changing questions, outputs, prompts or scores, and indexes verifier/gold-judge
+disagreements. Audit token usage as known response metadata: failed RPC usage is
+unknown, and cached responses can repeat across logical outputs. Raw zero-token
+initialization placeholders do not measure failed-call usage or monetary cost.

@@ -172,7 +172,7 @@ These are 35 development outputs over 14 approved dev questions across five syst
 
 Deterministic Graph API: 85/85 query checks; 36/36 relation-boundary checks. These are functional correctness tests, not answer/retrieval benchmark accuracy.
 
-LEGAL-UQA: 619 acquired pairs remain quarantined and unscored. Spec 006 generation/verifier implementation exists and development calibration is in progress; held-out graph-generated answer accuracy, semantic citation faithfulness and temporal correctness are not yet measured or accepted. Billed monetary cost is not available in the saved reports.
+LEGAL-UQA: 619 acquired pairs remain quarantined and unscored. Spec 006 generation/verifier implementation and owner-approved dev calibration exist. Any completed new held-out generation scores appear separately above with review status; final acceptance requires the owner judgment review. No generation score may be inferred from retrieval recall. Billed monetary cost is not available in the saved reports.
 
 Sources (SHA-256 hashes are in the accompanying JSON):
 

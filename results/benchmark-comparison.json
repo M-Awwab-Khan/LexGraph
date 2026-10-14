@@ -19484,7 +19484,7 @@
       }
     }
   },
-  "generation_development_pending_review": {
+  "generation_development": {
     "historical/graph_v1": {
       "kind": "Spec 006 generation evaluation; pending human review",
       "system_type": "lexgraph",
@@ -22389,10 +22389,13 @@
       "report_directory": "results/runs/generation-dev-20261014T162834Z-9b44982b/expanded/plain_flat"
     }
   },
+  "generation_development_owner_approved": true,
+  "generation_heldout": null,
+  "generation_heldout_owner_reviewed": false,
   "limitations": [
     "Different panels/corpora/metrics must not be pooled or compared as a single trend",
     "Answer accuracy is normalized judge points; retrieval recall is evidence coverage",
     "First-run failures remain primary; retries and numeric audit are explicitly conditional",
-    "No held-out improved-graph generated-answer or LEGAL-UQA results exist; generation dev calibration is separate"
+    "LEGAL-UQA remains unscored; any new graph-generated answer runs and their review status are separate from retrieval panels"
   ]
 }
