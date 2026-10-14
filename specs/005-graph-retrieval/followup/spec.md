@@ -1,7 +1,9 @@
 # Spec 005 follow-up: directed retrieval and vector fallback
 
 Created 2026-10-14. Owner authorized this follow-up before Spec 006.
-Status: specified before implementation. Preserve frozen v1 and expanded results.
+Status: complete, with the preserved numeric-validation limitation documented in
+docs/directed-fresh-results.md. Spec 006 remains unstarted. Preserve frozen v1 and
+expanded results.
 
 ## Scenarios
 

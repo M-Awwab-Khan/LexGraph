@@ -5,5 +5,5 @@
 - [x] Dev-only calibration; freeze selected configuration and implementation.
 - [x] Prepare unused-family source/gold packs and present concrete review.
 - [x] Record new owner approval before promotion/indexing/scoring.
-- [ ] Run fresh equal-budget confirmation, replay and regression; preserve v1.
-- [ ] Report actual results and limitations before Spec 006.
+- [x] Run fresh equal-budget confirmation, replay and regression; preserve v1.
+- [x] Report frozen scores and separate numeric-validation audit before Spec 006.

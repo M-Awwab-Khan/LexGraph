@@ -2,7 +2,8 @@
 
 The owner authorized a Spec 005 follow-up before generation. Preserve v1 and the
 inspected expanded held-out panel; select settings on its 41 approved dev cases
-only. Fresh source/gold approval and confirmation remain required.
+only. The owner approved the fresh packs; final confirmation and zero-call replay
+are complete. See [fresh measured results](directed-fresh-results.md).
 
 The new pure retriever routes explicit Article/Clause targets to reviewed dated
 versions, prioritizes reviewed links when references/exemptions are requested,
@@ -49,3 +50,33 @@ the implementation before authoring these questions, separately review new
 text/date/mappings/gold, then compare all controls on the same enlarged corpus.
 Exact-quote and phrase tasks remain limited retrieval tests; no answer accuracy,
 new historical certification or Spec 006 work follows.
+
+The owner approved 100 fresh excerpts across 90 unused families, 25 reference
+assertions (including one flagged local mapping), the proposed edition point and
+149 fresh gold questions. Signed candidates are immutable; the joint projection
+retains actual approval origin per unit. Combined corpus: 220 excerpts and 39
+assertions. Database: `lexgraph_pk_directed_v2`; both older databases are read-only
+for this experiment. The 134 saved older document vectors are reused unchanged.
+
+After the combined index is built, its separate local adapter is available:
+
+```sh
+.venv/bin/python -m src.retrieval_v2.combined_cli 'Quote Article 999' --as-of 2025-11-21 --cache-only
+```
+
+The adapter injects the approved joint snapshot/index into the frozen retriever;
+it does not alter retrieval rules or confirmation code. Runtime defaults to UTC
+today, outside this edition point; provide a supported date when querying that
+scope. Source-derived bodies remain locally ignored pending publication review.
+
+Validation: 152 regression tests passed before fresh calls. Production CLI checks
+returned no unrelated evidence for an unknown target and returned the required
+evidence for the numeric-order case using only the saved vector. Both older
+databases and the fresh index were unchanged during queries. Every frozen source
+hash still matches. Primary frozen recall is 225/235 (95.7%) directed, 223/235
+(94.9%) routed flat, 213/235 (90.6%) plain flat and 190/235 (80.9%) graph v1.
+The source-only reference stratum is 15/15 versus 11/15 routed and 9/15 plain,
+over four cases; unnamed strata still have misses. No universal superiority or
+answer accuracy claim follows. One strict order-check failure is preserved in
+all first scores; a separate post-run numeric audit proves selected sets/metrics
+agree without altering retrieval code or the first report. Spec 006 unstarted.

@@ -146,3 +146,11 @@ source excerpts across 80 articles and 168 new held-out/41 development questions
 The owner approved both review packs, and the [expanded comparison](docs/expanded-retrieval-results.md)
 is complete. Graph leads at budgets 4/8; flat leads at the primary budget 16
 (97.2% recall versus graph's 89.9%). The original benchmark remains unchanged.
+
+The [Spec 005 directed-retrieval follow-up](docs/directed-retrieval.md) now handles
+named targets and fills disconnected context from vector search. On a separately
+approved fresh panel, primary-budget recall is **95.7% directed**, **94.9% routed
+flat**, **90.6% plain flat**, and **80.9% graph v1**. Those frozen scores retain
+one evaluation-only numeric-order failure; its independent zero-call diagnosis
+is reported separately. See [fresh results](docs/directed-fresh-results.md).
+Generation and citation-support verification remain Spec 006 work.
