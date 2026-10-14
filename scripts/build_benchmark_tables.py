@@ -26,6 +26,7 @@ def main():
     original=read('results/graph-retrieval.json');expanded=read('results/expanded-retrieval.json')
     fresh=read('results/directed-fresh.json');audit=read('results/directed-numeric-audit.json')
     calibration=read('results/directed-retrieval-dev.json')
+    generation_approved=(ROOT/'docs/reviews/generation-calibration-owner.json').exists()
     generation=read('results/generation-dev.json') if (ROOT/'results/generation-dev.json').exists() else None
     labels={'flat_rag':'Flat RAG','no_retrieval':'Closed-book control','graph16':'Graph v1','flat16':'Plain flat','seed_only':'Three vector seeds only'}
     text=['# LexGraph-PK complete benchmark comparison','',
@@ -93,8 +94,8 @@ def main():
     text+=['Both directed candidates (reference-first/vector-first) are included above. Dev selection chose reference-first using family-macro all-required recall at 16, then macro recall, then its predefined tie break. Dev 100% is not held-out 100%.', '',
            ]
     if generation:
-        text+=['## 7. Spec 006 development generation calibration — human review pending', '',
-               'These are 35 development outputs over 14 approved dev questions across five system/panel combinations. They are not held-out answer scores or final Spec 006 acceptance. Historical and edition-point contexts are separate. The same generation/verifier flow applies to all approaches within a panel.', '']
+        text+=['## 7. Spec 006 development generation calibration — '+('owner approved' if generation_approved else 'human review pending'), '',
+               'These are 35 development outputs over 14 approved dev questions across five system/panel combinations. They are not held-out answer scores or final Spec 006 acceptance; calibration approval is recorded separately from immutable original reports. Historical and edition-point contexts are separate. The same generation/verifier flow applies to all approaches within a panel.', '']
         text+=table(['Panel/approach','Dev cases','Released accuracy','Candidate accuracy','Released citation support','Citation completeness','Rejected claims','Failures'],
                     [[name,v['aggregate']['attempted'],value(v['aggregate']['accuracy']),value(v['candidate_aggregate']['accuracy']),value(v['aggregate']['support_precision']),value(v['aggregate']['citation_completeness']),v['verifier']['rejected_claims'],v['aggregate']['failures']] for name,v in generation['systems'].items()])
     text+=[f"## {8 if generation else 7}. Reproducibility, unmeasured approaches and sources",'']

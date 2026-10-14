@@ -119,3 +119,9 @@ use separately versioned metadata rather than replace it. Acceptance remains
 conditional: see citation-generation-acceptance.json, results/generation-dev.json
 and the concrete local owner-review.md linked in that summary. No new held-out
 answer run or Spec 007 work has begun.
+
+The owner approved calibration on 2026-10-14 with the disagreement documented;
+docs/reviews/generation-calibration-owner.json binds the actual pack/configuration.
+The new historical43/fresh149 held-out generation run is in progress sequentially.
+Final acceptance still requires complete measured runs and required owner judgment
+review; original development records remain immutable pre-approval artifacts.

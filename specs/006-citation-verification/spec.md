@@ -1,7 +1,7 @@
 # Feature Specification: Citation-constrained generation and verifier
 
 **Branch:** 006-citation-verification | **Created:** 2026-10-14
-**Status:** Implementation validated; 35 live dev outputs and independent zero-call replay complete. Owner calibration and held-out judgment review remain pending.
+**Status:** Implementation validated; 35 live dev outputs and independent zero-call replay complete. Owner calibration approved with disagreement documented; held-out execution and judgment review remain pending.
 **Input:** Owner: “yes go ahead with spec 6”; accepted Specs 001–005 and approved gold.
 
 ## User scenarios and testing

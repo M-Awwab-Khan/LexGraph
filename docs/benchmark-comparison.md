@@ -150,9 +150,9 @@ The original failure stays in section 4. A zero-call audit of unchanged native/r
 
 Both directed candidates (reference-first/vector-first) are included above. Dev selection chose reference-first using family-macro all-required recall at 16, then macro recall, then its predefined tie break. Dev 100% is not held-out 100%.
 
-## 7. Spec 006 development generation calibration — human review pending
+## 7. Spec 006 development generation calibration — owner approved
 
-These are 35 development outputs over 14 approved dev questions across five system/panel combinations. They are not held-out answer scores or final Spec 006 acceptance. Historical and edition-point contexts are separate. The same generation/verifier flow applies to all approaches within a panel.
+These are 35 development outputs over 14 approved dev questions across five system/panel combinations. They are not held-out answer scores or final Spec 006 acceptance; calibration approval is recorded separately from immutable original reports. Historical and edition-point contexts are separate. The same generation/verifier flow applies to all approaches within a panel.
 
 | Panel/approach | Dev cases | Released accuracy | Candidate accuracy | Released citation support | Citation completeness | Rejected claims | Failures |
 |---|---|---|---|---|---|---|---|
