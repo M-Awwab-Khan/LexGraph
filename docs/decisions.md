@@ -407,3 +407,28 @@ calls: all seven original dev plus deterministic type-stratified seven expanded
 cases (3 lookup, 2 multi-provision, 2 reference). New held-out answer calls wait
 for owner review of these actual calibration outputs. No new legal/gold approval
 or Spec 007 work is needed for implementation.
+
+## ADR 037 — Distinguish support validation from legal benchmark scores (2026-10-14)
+
+The first development calibration outputs did not require semantic rejections.
+Add a separate live synthetic verifier probe: an exact supplied synthetic quotation
+and an unrelated literal phrase, both using explicitly synthetic fixture evidence.
+This is additional development validation selected after those outputs, never
+new legal gold or a blind performance score. Preserve its actual decisions and
+attach them to the concrete owner calibration pack. Do not change frozen prompts,
+retrieval or real gold. An independent zero-call replay also re-executes successful
+pipelines from caches; unreproducible network failures must be explicitly preserved,
+not described as re-executed successes.
+
+## ADR 038 — Preserve verifier/judge disagreement and conditional acceptance (2026-10-14)
+
+The frozen 35-output dev run has zero pipeline failures. Historical graph/flat
+and expanded directed/routed flat score 14/14 accuracy points; expanded plain flat
+12/14. In routed-flat expanded/137, the support verifier rejects one claim the
+independent gold judge regards as supported. Citation completeness decreases
+15/15 to 14/15 while accuracy stays 14/14. Preserve both judgments and highlight
+possible false-positive withholding for actual owner calibration, not an automatic
+faithfulness improvement. No prompts/gold/retrieval were changed after dev calls.
+Independent cached pipeline replay matches all 35 records/five reports with zero
+calls. Synthetic probe passes separately. Record implementation validation and
+pending human/held-out gates; do not claim final Spec 006 acceptance or start 007.

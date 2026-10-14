@@ -6,7 +6,7 @@
 - [x] Integrate dated graph/flat retrieval and JSON CLI without changing frozen code.
 - [x] Add adversarial offline tests and reproducible sequential evaluator/replay.
 - [x] Run regressions and freeze configuration before dev calls.
-- [ ] Run live development calibration; create hash-bound concrete review pack.
+- [x] Run live development calibration; create hash-bound concrete review pack.
 - [ ] Obtain owner calibration review before held-out generation.
 - [ ] Run fresh/historical held-out comparisons and required human review.
 - [ ] Record acceptance, limitations, benchmark update and zero-call replay.

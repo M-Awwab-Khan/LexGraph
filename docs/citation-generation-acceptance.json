@@ -1,0 +1,59 @@
+{
+  "spec": "006-citation-verification",
+  "status": "implementation validated; owner development calibration and held-out review pending",
+  "recorded_at": "2026-10-14T16:47:45.655697+00:00",
+  "implementation_commit": "7101816",
+  "configuration_sha256": "923c3f99ceddd647c8b971aebfad4a4ed1cef60f9dc005e21320d5ddc5301420",
+  "offline_tests": {
+    "new_adversarial_tests": 32,
+    "relevant_regression_passed": 184,
+    "smoke_fixtures": 11,
+    "smoke_logical_sha256": "96a2c9a333aff099fe87f3d8ebe6f9ba3e642f8eb227119fef85ae9c1c3dcc87"
+  },
+  "development": {
+    "question_count": 14,
+    "output_count": 35,
+    "system_panel_combinations": 5,
+    "provider_failures": 0,
+    "live_chat_attempts": 87,
+    "live_embedding_attempts": 0,
+    "tables_unchanged": true,
+    "owner_review_pack": "results/runs/generation-dev-20261014T162834Z-9b44982b/owner-review.md",
+    "owner_review_pack_sha256": "6fb3e19a44c369c96a5a65112ace6305d5e0f2c42913e691393872bd3b96e933",
+    "human_review_completed": false,
+    "disagreements": [
+      {
+        "panel": "expanded",
+        "system": "routed_flat",
+        "case_id": "expanded/137",
+        "kind": "support verifier rejects; gold judge supports"
+      }
+    ]
+  },
+  "synthetic_live_support_probe": {
+    "passed": true,
+    "model_attempts": 1,
+    "kind": "separate development validation, not legal benchmark",
+    "sha256": "2ece555e4f3dc8b961279cf6d00b3677d7aba823c14c281b9c906599b9728566"
+  },
+  "independent_pipeline_replay": {
+    "reexecuted_attempts": 35,
+    "all_report_hashes_match": true,
+    "model_attempts": 0,
+    "embedding_attempts": 0,
+    "logical_sha256": "68cdc5cd5f7608b9012c27de69ab763dae16b371dbdc6ead25978fcf07b3e710"
+  },
+  "heldout_generation_attempted": 0,
+  "remaining": [
+    "Owner review of development calibration, disagreement and synthetic probe",
+    "Historical43 two-system and fresh149 three-system answer runs",
+    "Required owner held-out judgment review and final acceptance"
+  ],
+  "limitations": [
+    "Same model generates/verifies/judges; correlated mistakes possible",
+    "Verifier/judge disagreement retained, no automatic correction",
+    "Development metrics do not establish held-out performance",
+    "Reviewed edition-point text does not establish current legal force",
+    "LEGAL-UQA remains quarantined; billed cost unknown"
+  ]
+}

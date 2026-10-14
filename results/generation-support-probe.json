@@ -1,0 +1,16 @@
+{
+  "kind": "Synthetic semantic support probe; NOT constitutional text, gold or benchmark scores",
+  "selected_after_initial_dev_outputs": true,
+  "expected_accepted_indices": [
+    0
+  ],
+  "passed": true,
+  "model_provider_attempts": 1,
+  "sha256": "2ece555e4f3dc8b961279cf6d00b3677d7aba823c14c281b9c906599b9728566",
+  "measured_accepted_indices": [
+    0
+  ],
+  "report_path": "results/runs/generation-dev-20261014T162834Z-9b44982b/synthetic-support-probe.json",
+  "error": null,
+  "human_review_completed": false
+}

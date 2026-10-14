@@ -225,3 +225,30 @@ evidence rather than no-evidence status. These are retrieval metrics, not
 correct-answer/abstention judgments. Original gold/split and baseline files
 unchanged; no held-out tuning. Source/code/contract hashes and whitespace/
 constitution-mirror checks pass. Hosted CI not executed. Spec 006 not started.
+
+## Spec 006 — generation/verifier implementation (2026-10-14)
+
+32 new offline tests cover canonical context integrity, membership/review/date
+checks, relation source closure, malformed generation/support decisions, semantic
+rejection/uncertainty, provider failure sanitization, partial rendering, absence,
+assumed dates, cache checksums, candidate/released metrics and calibration gates.
+The relevant combined regression passes 184 tests; the 11-fixture smoke hash
+remains 96a2c9a333aff099fe87f3d8ebe6f9ba3e642f8eb227119fef85ae9c1c3dcc87.
+All 14 source files of the consolidated existing benchmarks and constitution
+mirror were checked unchanged. CLI unknown Article 999 at the approved point
+returns abstention, coverage gap and zero generation/support calls.
+
+Source/model/prompt/SDK/index/gold configuration frozen before dev model calls:
+923c3f99ceddd647c8b971aebfad4a4ed1cef60f9dc005e21320d5ddc5301420.
+The test-run gate was exercised without owner calibration and rejected before
+held-out calls. No new held-out answer metrics or final Spec 006 acceptance
+can be claimed until calibration and required judgment reviews finish.
+
+Live dev: 35 outputs, five system/panel combinations, 14 unique questions; 87
+actual chat attempts, zero embedding calls, zero pipeline failures. All table
+fingerprints unchanged. One verifier/judge disagreement remains in expanded/137
+routed-flat (withheld claim, completeness decreases). Additional synthetic live
+support probe accepts a provided quotation and rejects an unrelated phrase in
+one call; separate from legal benchmark metrics. Independent cache-only pipeline
+replay re-executes all 35 outputs and matches every report hash with zero provider
+calls. Concrete owner calibration review is pending; no held-out generation.

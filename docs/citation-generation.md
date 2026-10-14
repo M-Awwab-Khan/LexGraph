@@ -88,3 +88,34 @@ support verification and gold judging use the same configured model: correlated
 errors require human calibration and this is not an independent expert certificate.
 LEGAL-UQA remains quarantined; no claim of graph-generated held-out accuracy until
 those runs and reviews finish.
+
+## Measured development state — 2026-10-14
+
+Build frozen in 7101816; 35 outputs over 14 dev questions completed with zero
+failures and pending owner calibration. Main run made 87 actual chat attempts and
+zero embedding calls; all three graph/vector stores were unchanged. Historical
+graph/flat both scored 14/14 judge points. Expanded graph v2/routed flat both scored
+14/14; plain flat 12/14. Citation completeness: historical 4/4 for both; expanded
+15/15 graph, 14/15 routed flat, 12/15 plain flat. Emitted cited-claim support is
+100% in these automated dev judgments, not proof of general faithfulness.
+
+One routed-flat claim in expanded/137 was rejected by the support verifier while
+the independent gold judge considered its candidate supported. Filtering reduced
+completeness; no faithfulness improvement is established. Review this disagreement
+before held-out calls. A separate post-initial-dev synthetic probe accepted an
+exact synthetic quotation and rejected an unrelated phrase in one live support
+call; this is not constitutional gold or a blind score.
+
+Independent pipeline replay re-executed all 35 attempts (generation, verification,
+judging and scoring from exact saved prompt/vector caches), matched every original
+record/report, and made zero provider calls. For completed calibration replay use:
+
+```sh
+.venv/bin/python scripts/replay_generation_evaluation.py --batch results/runs/generation-dev-20261014T162834Z-9b44982b --output results/generation-replay-new.json
+```
+
+The immutable replay metadata already exists; repeated diagnostic executions must
+use separately versioned metadata rather than replace it. Acceptance remains
+conditional: see citation-generation-acceptance.json, results/generation-dev.json
+and the concrete local owner-review.md linked in that summary. No new held-out
+answer run or Spec 007 work has begun.

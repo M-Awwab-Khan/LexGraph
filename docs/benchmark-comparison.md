@@ -150,7 +150,19 @@ The original failure stays in section 4. A zero-call audit of unchanged native/r
 
 Both directed candidates (reference-first/vector-first) are included above. Dev selection chose reference-first using family-macro all-required recall at 16, then macro recall, then its predefined tie break. Dev 100% is not held-out 100%.
 
-## 7. Reproducibility, unmeasured approaches and sources
+## 7. Spec 006 development generation calibration — human review pending
+
+These are 35 development outputs over 14 approved dev questions across five system/panel combinations. They are not held-out answer scores or final Spec 006 acceptance. Historical and edition-point contexts are separate. The same generation/verifier flow applies to all approaches within a panel.
+
+| Panel/approach | Dev cases | Released accuracy | Candidate accuracy | Released citation support | Citation completeness | Rejected claims | Failures |
+|---|---|---|---|---|---|---|---|
+| historical/graph_v1 | 7 | 100.0% (14/14) | 100.0% (14/14) | 100.0% (7/7) | 100.0% (4/4) | 0 | 0 |
+| historical/plain_flat | 7 | 100.0% (14/14) | 100.0% (14/14) | 100.0% (6/6) | 100.0% (4/4) | 0 | 0 |
+| expanded/directed | 7 | 100.0% (14/14) | 100.0% (14/14) | 100.0% (15/15) | 100.0% (15/15) | 0 | 0 |
+| expanded/routed_flat | 7 | 100.0% (14/14) | 100.0% (14/14) | 100.0% (14/14) | 93.3% (14/15) | 1 | 0 |
+| expanded/plain_flat | 7 | 85.7% (12/14) | 85.7% (12/14) | 100.0% (12/12) | 80.0% (12/15) | 0 | 0 |
+
+## 8. Reproducibility, unmeasured approaches and sources
 
 | Cached replay | Result | Query provider calls |
 |---|---|---|
@@ -160,7 +172,7 @@ Both directed candidates (reference-first/vector-first) are included above. Dev 
 
 Deterministic Graph API: 85/85 query checks; 36/36 relation-boundary checks. These are functional correctness tests, not answer/retrieval benchmark accuracy.
 
-LEGAL-UQA: 619 acquired pairs remain quarantined and unscored. Spec 006 citation-constrained graph generation/verifier has not been implemented, so improved-graph answer accuracy, semantic citation faithfulness and generated-answer temporal correctness are not yet measured. Billed monetary cost is not available in the saved reports.
+LEGAL-UQA: 619 acquired pairs remain quarantined and unscored. Spec 006 generation/verifier implementation exists and development calibration is in progress; held-out graph-generated answer accuracy, semantic citation faithfulness and temporal correctness are not yet measured or accepted. Billed monetary cost is not available in the saved reports.
 
 Sources (SHA-256 hashes are in the accompanying JSON):
 
@@ -171,6 +183,7 @@ Sources (SHA-256 hashes are in the accompanying JSON):
 - [results/directed-fresh.json](../results/directed-fresh.json)
 - [results/directed-numeric-audit.json](../results/directed-numeric-audit.json)
 - [results/directed-retrieval-dev.json](../results/directed-retrieval-dev.json)
+- [results/generation-dev.json](../results/generation-dev.json)
 - [docs/reviews/baseline-calibration-owner.json](../docs/reviews/baseline-calibration-owner.json)
 - [results/runs/baseline-dev-20261011T164305Z-32a7416f/flat_rag/20261011T164421Z-9611b461/report.json](../results/runs/baseline-dev-20261011T164305Z-32a7416f/flat_rag/20261011T164421Z-9611b461/report.json)
 - [results/runs/baseline-dev-20261011T164305Z-32a7416f/no_retrieval/20261011T164538Z-9a959776/report.json](../results/runs/baseline-dev-20261011T164305Z-32a7416f/no_retrieval/20261011T164538Z-9a959776/report.json)
