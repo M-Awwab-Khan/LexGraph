@@ -1,0 +1,90 @@
+# Citation-constrained generation — Spec 006
+
+Implementation adds dated answering to the accepted retrieval, with canonical
+version/relation citations and a separate claim support check. Final acceptance
+requires actual development calibration and held-out judgment review; existing
+corpus/gold approval is unchanged. No web UI or hosted API exists yet.
+
+## Answering contract
+
+The model receives only question/date, reviewed selected passages with canonical
+IDs/provenance, and coverage warnings. It emits atomic claims, not free answer
+prose. Code validates JSON and renders the final answer from passed claims.
+Every citation must resolve, have been supplied, be independently reviewed and
+valid at the half-open as_of window. Context is reconstructed from the approved
+snapshot to reject altered passages. A relation claim must cite its source versions
+alongside the relation; direction, qualifications and partial Article scope stay
+visible. Structural nodes and unverified amendment operation text cannot be cited.
+
+A separate injected model checks each eligible claim against only its cited
+passages. Unsupported or uncertain claims are withheld from answer prose and
+returned as rejected_claims with verifier_flags. Malformed/incomplete decisions
+and support provider errors fail closed. The latter count as failed attempts;
+semantic rejection is a flagged abstention/partial answer. Raw candidates remain
+in ignored audit records. The answer reports its date, date assumptions and partial
+coverage; structured date warnings, coverage gaps and rejection rationales are
+available to Spec 007. These checks do not certify legal truth or current force.
+
+## CLI
+
+Use the approved combined point corpus (fresh), expanded point corpus, or original
+historical corpus. Default date is UTC today; absent date coverage causes abstention.
+The point corpus is covered only on 2025-11-21.
+
+```sh
+.venv/bin/python -m src.generation 'What does Article 10A provide?' --as-of 2025-11-21
+.venv/bin/python -m src.generation 'What did Article 90 say before the 18th Amendment?' --panel historical --mode graph_v1
+.venv/bin/python -m src.generation 'Quote Article 999' --as-of 2025-11-21 --cache-only
+```
+
+Mode choices: directed, routed_flat, plain_flat, graph_v1. All use the same generation
+and verifier. --cache-only disables live embedding/chat calls; missing caches are
+errors, not invented outputs. CLI audit responses contain local source-derived text;
+do not publish them while the licensing decision remains open.
+
+## Evaluation and review
+
+Predeclared calibration: all seven original dev cases for historical graph_v1/plain
+flat, plus seven deterministic type-stratified expanded dev cases for directed,
+routed flat and plain flat (35 outputs across five system/panel combinations).
+Selection uses only approved dev type/ID hashes, never held-out performance. Model,
+prompts, SDK versions, code, corpus/index/gold and selected question IDs are frozen
+in docs/generation-implementation.json before live calls. Prior source hash gates
+and all three graph/vector table fingerprints are checked unchanged.
+
+```sh
+.venv/bin/python scripts/run_generation_evaluation.py --freeze
+.venv/bin/python scripts/run_generation_evaluation.py --split dev
+.venv/bin/python scripts/run_generation_evaluation.py --split dev --batch results/runs/ACTUAL_BATCH --cache-only
+```
+
+Calls are sequential, single-attempt and cached by exact prompt/model hashes.
+Each attempted question writes an immutable atomic record, including failures.
+--batch resumes those records without retrying failed questions. Original report
+hashes must match on replay. Prompt caches preserve usage from the original call;
+execution counters report new live calls separately. Monetary cost stays null.
+
+The generated owner-review.md contains every development output, rejected claim,
+support check, independent blinded gold-judge decision and supplied dated passage.
+review-template.json binds exact pack/report/configuration hashes. Owner calibration
+is recorded separately under docs/reviews/generation-calibration-owner.json; the
+runner checks all five reports and the actual pack. Never self-approve that record.
+
+Only after that review, --split test runs historical43 (graph_v1/plain flat) and
+fresh149 (directed/routed/plain flat), using identical prompts/models/budgets within
+each panel. Reuses already approved gold without authoring new legal answers.
+New required human samples include boundaries, disputes, uncertainty, provider/judge
+failures and all verifier rejections. The 168 expanded test cases remain unchanged
+retrieval results; they are not used for tuning this generation build.
+
+Metrics report released and pre-verifier candidate answers separately: normalized
+0/1/2 judge accuracy, citation resolution/membership/date, semantic support among
+assessed cited claims, gold-claim citation completeness, gold evidence recall,
+required abstention and temporal correctness for tagged temporal cases. All-case
+judged date correctness is an additional metric, not an expansion of the frozen
+rubric. Pending judge decisions produce null/pending aggregates. Emitted-citation
+precision cannot be interpreted as complete answer faithfulness. Generation,
+support verification and gold judging use the same configured model: correlated
+errors require human calibration and this is not an independent expert certificate.
+LEGAL-UQA remains quarantined; no claim of graph-generated held-out accuracy until
+those runs and reviews finish.

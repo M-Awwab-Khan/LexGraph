@@ -390,3 +390,20 @@ v1 190/235. Four source-only reference cases show 15/15 versus 11/15 routed and 
 plain. Report this small graph-specific sample and residual unnamed-query losses;
 do not claim answer accuracy. Both older stores, source freezes and gold/results
 are preserved. All 152 regression checks pass; no Spec 006 work is included.
+
+## ADR 036 — Claim-only generation, fail-closed verification and fair controls (2026-10-14)
+
+Owner authorized Spec 006. Keep frozen retrieval, gold and prior benchmark outputs
+unchanged. Generate atomic claims with canonical evidence IDs and render prose
+in code so an uncited free summary cannot bypass verification. Check ID membership,
+review/date/content integrity and relation source closure deterministically, then
+assess support with a separate gold-free model call. Withhold unsupported/uncertain
+claims while retaining their text and flags for UI/review. A separate blinded gold
+judge measures released and candidate answers; report precision and completeness
+separately. Same-model generation/support/judging has correlated-error limitations.
+Compare directed/routed/plain flat with identical generation/verifier/budget and
+corpus; historical graph/flat is a separate panel. Calibration selection before
+calls: all seven original dev plus deterministic type-stratified seven expanded
+cases (3 lookup, 2 multi-provision, 2 reference). New held-out answer calls wait
+for owner review of these actual calibration outputs. No new legal/gold approval
+or Spec 007 work is needed for implementation.
