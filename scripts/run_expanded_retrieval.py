@@ -10,7 +10,7 @@ import sys
 import time
 import uuid
 ROOT = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(ROOT))
-from eval.expanded.experiment import approved_inputs, DATABASE, BUDGETS, ExpandedPgIndex, check_corpus, retrieve, summarize
+from eval.expanded.experiment import approved_inputs, DATABASE, BUDGETS, ExpandedPgIndex, check_corpus, retrieve, summarize, ranking_parity
 from eval.graph.evaluate import database_fingerprint
 from eval.harness.core import evidence_registry, validate_gold
 from eval.retrieval.metrics import score
@@ -80,7 +80,7 @@ def main():
     (batch / 'manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')
     records = []; scores = {f'{system}{budget}': [] for system in ('graph', 'flat') for budget in BUDGETS}
     for q in sorted(gold, key=lambda q: (q['split'] != 'dev', q['id'])):
-        outputs = {}; parity = True; failure = None
+        outputs = {}; parity = True; failure = None; rank_audit = None
         try:
             if not any(v['covered_from'] <= q['as_of'] < v['covered_until'] for v in bundle['versions']):
                 outputs = {s: {'status': 'unknown', 'evidence_ids': []} for s in scores}
@@ -89,8 +89,9 @@ def main():
                 vector = cache.query(q['question'])
                 ranked = store.search(vector, q['as_of'], len(index['chunks']))
                 reference = reference_search(index, vector, q['as_of'], len(index['chunks']))
-                parity = [c['id'] for c in ranked] == [c['id'] for c in reference]
-                if not parity: raise ValueError('Exact pgvector/reference ranking differs')
+                rank_audit = ranking_parity(ranked, reference)
+                parity = rank_audit['passed']
+                if not parity: raise ValueError('Selected evidence or cosine reference parity differs')
                 for budget in BUDGETS:
                     graph, flat = retrieve(snapshot, ranked, q['as_of'], budget)
                     reference_graph, _ = retrieve(snapshot, reference, q['as_of'], budget)
@@ -105,7 +106,7 @@ def main():
         record = {'id': q['id'], 'split': q['split'], 'type': q['primary_type'],
                   'outputs': {s: {'status': o['status'], 'evidence_ids': o['evidence_ids'],
                                  'logical_sha256': o.get('logical_sha256')} for s, o in outputs.items()},
-                  'scores': case_scores, 'parity': parity, 'error': failure}
+                  'scores': case_scores, 'parity': parity, 'rank_audit': rank_audit, 'error': failure}
         records.append(record)
         (batch / (q['id'].replace('/', '-') + '.json')).write_text(json.dumps({'question': q['question'], 'record': record, 'graph_outputs': {s: o for s, o in outputs.items() if s.startswith('graph')}}, indent=2) + '\n')
         (batch / 'checkpoint.json').write_text(json.dumps(records, indent=2) + '\n')

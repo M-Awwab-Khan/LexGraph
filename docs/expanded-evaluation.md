@@ -1,7 +1,8 @@
 # Expanded evaluation before Spec 006
 
-Status: candidate preparation complete; separate owner corpus and gold approval
-pending. No expanded embeddings, generation, judgments or scores have been run.
+Status: owner approved both packs, including dates and flagged reference mappings,
+on 14 October 2026. The isolated expanded retrieval experiment is in progress;
+generation and judging remain outside this panel.
 
 The previous corpus has at most 14 active evidence units, so flat retrieval can
 return all of them within its budget of 16. The owner chose new source content and
@@ -11,7 +12,8 @@ The proposed corpus contains 120 complete excerpts across 80 articles and 14
 literal-reference mappings. It uses the pinned National Assembly consolidation;
 its preface on PDF page 5 is dated 21 November 2025. Proposed coverage is that
 edition point only: [2025-11-21, 2025-11-22). It does not establish commencement,
-earlier versions or operational legal force. All candidates remain unverified.
+earlier versions or operational legal force. Signed candidate files are preserved
+unmodified; the isolated projection promotes only their approved text and links.
 Articles 59 and 89 were excluded because repeated clause labels were ambiguous.
 
 There are 209 proposed questions: 168 held-out across 64 article families and
@@ -54,4 +56,12 @@ The broader evaluation/baseline/graph/retrieval regression passed 128 tests.
 Re-extraction reproduced identical corpus, gold, split and review-pack hashes;
 the original smoke logical hash and frozen Spec 005 implementation hashes match.
 Legacy graph, gold, split, retrieval implementation and results are preserved.
+The expanded experiment adds three tests for larger-index ranking, the reviewed
+projection, equal budgets and failure-aware family metrics; 131 regression tests
+pass. Approval is hash-bound in `docs/reviews/expanded-owner-2026-10-14.json` and
+the pre-run code freeze is `docs/expanded-implementation.json`. The separate
+database is `lexgraph_pk_expanded_v1`; graph expansion uses a validated snapshot
+of the approved projection and index rows are stored in its Postgres database.
+Live run: `.venv/bin/python scripts/run_expanded_retrieval.py`; zero-call replay:
+`.venv/bin/python scripts/run_expanded_retrieval.py --cache-only`.
 Spec 006 remains unstarted.

@@ -1,13 +1,13 @@
 {
-  "version": "expanded-retrieval-experiment-v1",
-  "status": "frozen before any expanded model calls or measured outcomes",
+  "version": "expanded-retrieval-experiment-v2",
+  "status": "Validation-only precision correction after 31 dev cases and before any held-out scoring; retrieval rules unchanged",
   "source_sha256": {
-    "eval/expanded/experiment.py": "2e2c1ffa02e60c3aac465005059d4a38b6fd1cec819911e8b5450357fe3fd31e",
+    "eval/expanded/experiment.py": "a2016feee091d9f9c5cb35e1a05d810fe95067064d93995a16bd650a9a391d39",
     "eval/expanded/prepare.py": "fce1b36d906c9a64d0bb579d1d3b4a5b5351643e844af2dfc15441a67e41afd9",
     "eval/expanded/provider.py": "723d4d2756a6041e8c6bede04abe93b0233f9c5c85b65f1fdd9e0d4aa9b4ac44",
     "eval/retrieval/cases.json": "937f8a60259a855bbc25f17572f0cd54e9cfd2525a6c13a442c3bd38ff4f98d6",
     "eval/retrieval/metrics.py": "15a18ee8ceb0b2a1a1a0332395c8c22a8c760100327f45186761a3091ca9e852",
-    "scripts/run_expanded_retrieval.py": "af01f2c78c32c9e375bdc8baa0be9f69a7da64fa343dad22b56a018c2436a993",
+    "scripts/run_expanded_retrieval.py": "5947dbc39b9978edd1578f73a2332eb088d83c2ddb976d9784f190b4a7d420fd",
     "scripts/run_retrieval_evaluation.py": "6f607a7cf0c0ff4f4b8f28677969948edef6e9609a70e5434799baed4ae15afc",
     "src/baseline/corpus.py": "ee58f9ddc7d8b0ac78c02092812d07bac676a7229b5866960ec735ab2e5de32b",
     "src/baseline/index.py": "03654a4acd5f3b29e3289f233505745500d3e61a0a186211793fbafa4198609d",
@@ -33,5 +33,11 @@
   "max_hops": 2,
   "node_limit": 64,
   "corpus_approval": "docs/reviews/expanded-owner-2026-10-14.json",
-  "legacy_implementation_gate": "docs/retrieval-implementation.json"
+  "legacy_implementation_gate": "docs/retrieval-implementation.json",
+  "reference_validation": {
+    "selected_prefix_exact": 16,
+    "graph_expansion_hash_exact": true,
+    "cosine_distance_tolerance": 1e-06,
+    "tail_swaps_max_distance": 2e-06
+  }
 }

@@ -143,4 +143,5 @@ for the two incomplete cases and the nonempty-but-unanswerable dev case.
 
 An [expanded evaluation draft](docs/expanded-evaluation.md) adds 120 proposed
 source excerpts across 80 articles and 168 new held-out/41 development questions.
-New corpus and gold review are pending; the original benchmark remains unchanged.
+The owner approved both review packs; the separate retrieval comparison is in
+progress. The original benchmark remains unchanged.

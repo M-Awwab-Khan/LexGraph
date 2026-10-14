@@ -2,7 +2,7 @@
 import json
 from pathlib import Path
 import pytest
-from eval.expanded.experiment import ExpandedPgIndex, check_corpus, approved_inputs, retrieve, summarize
+from eval.expanded.experiment import ExpandedPgIndex, check_corpus, approved_inputs, retrieve, summarize, ranking_parity
 from src.baseline.index import make_index, reference_search
 from src.ingest.review import digest, normalized_json
 from eval.harness.core import evidence_registry, validate_gold
@@ -23,6 +23,20 @@ def synthetic_corpus(count=134):
 class SyntheticEmbedding:
     config = {'provider': 'fixture'}
     def documents(self, texts): return [[1., (i + 1) / 1000.] for i in range(len(texts))]
+
+
+def test_cosine_rounding_cannot_change_selected_evidence():
+    rows = [{'id': str(i), 'distance': i / 100.} for i in range(20)]
+    near = [dict(r) for r in rows]; near[17]['distance'] = near[16]['distance'] + 1e-7
+    swapped = near[:16] + [near[17], near[16]] + near[18:]
+    assert ranking_parity(swapped, near)['passed']
+    assert not ranking_parity(swapped, near)['full_rank_equal']
+    changed_head = [near[1], near[0]] + near[2:]
+    assert not ranking_parity(changed_head, near)['passed']
+    far_tail = near[:18] + [near[19], near[18]]
+    assert not ranking_parity(far_tail, near)['passed']
+    wrong_distance = [dict(r) for r in near]; wrong_distance[19]['distance'] += 1e-4
+    assert not ranking_parity(wrong_distance, near)['passed']
 
 
 def test_large_pgvector_ranking_matches_reference_without_legacy_cap():

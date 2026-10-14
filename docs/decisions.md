@@ -323,3 +323,19 @@ Require new hash-bound corpus and gold approval before loading/embedding/scoring
 Compare equal unique-evidence budgets 4/8/16 (primary16), preserve legacy results
 and graph defaults, and report template/family dependence and any losses. Larger
 question counts and larger corpus do not constitute a graph superiority claim.
+
+## ADR 032 — Approve and isolate the expanded retrieval panel (2026-10-14)
+
+The owner replied "yes aproved" to the concrete corpus/gold review request,
+including the proposed edition-point dates, 14 reference mappings and five flagged
+local-reference cases. Record exact pack/corpus/gold hashes in the new owner
+ledger; preserve the signed candidate artifacts unchanged and create a separate
+reviewed projection. The frozen legacy index caps ranking at 100 chunks, so add
+a versioned exact-ranking adapter supporting this 134-unit corpus. Keep the
+three-seed/two-hop/64-node expansion code unchanged. Store the new index in
+lexgraph_pk_expanded_v1 and use a validated projected graph snapshot; never replace
+the accepted legacy graph/database/index. Freeze implementation in bcd0ac0 before
+expanded model calls. Sequential document/query calls have one HTTP attempt and
+checksum caches; all query failures remain in every system's denominator.
+Docker Desktop was inactive on resume and was restarted with only the project
+container before acquisition of any expanded vectors.

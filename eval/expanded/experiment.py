@@ -107,6 +107,22 @@ def retrieve(snapshot, ranked, day, budget):
     return result, flat
 
 
+def ranking_parity(actual, reference, prefix=16, tolerance=1e-6):
+    """Float32 pgvector can reorder numerically tied tail rows; evidence must match."""
+    a = {r['id']: r['distance'] for r in actual}; b = {r['id']: r['distance'] for r in reference}
+    same_ids = set(a) == set(b)
+    error = max((abs(a[i] - b[i]) for i in a), default=0.) if same_ids else None
+    head = [r['id'] for r in actual[:prefix]] == [r['id'] for r in reference[:prefix]]
+    full = [r['id'] for r in actual] == [r['id'] for r in reference]
+    # Tail inversions are accepted only inside the same numeric error bound;
+    # a materially different rank is still an implementation failure.
+    tail = same_ids and all(x['id'] == y['id'] or abs(a[x['id']] - a[y['id']]) <= 2 * tolerance
+                            for x, y in zip(actual, reference))
+    return {'passed': bool(same_ids and head and error <= tolerance and tail),
+            'full_rank_equal': full, 'selected_prefix_equal': head,
+            'maximum_distance_error': error, 'distance_tolerance': tolerance}
+
+
 def summarize(rows, gold):
     cases = {q['id']: q for q in gold}
     result = {'all': aggregate(rows), 'splits': {}, 'types': {}}
