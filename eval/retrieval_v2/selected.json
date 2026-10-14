@@ -1,0 +1,11 @@
+{
+  "status": "selected on approved dev only; fresh confirmation requires owner corpus/gold review",
+  "config": {
+    "reference_first": true,
+    "entry_k": 3,
+    "max_hops": 2,
+    "node_limit": 64,
+    "primary_budget": 16
+  },
+  "dev_logical_sha256": "7e9711c9ccb157f67344688653965343cd4cc71a401448c167aa651d12747d22"
+}
