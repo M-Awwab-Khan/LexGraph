@@ -1,0 +1,23 @@
+{
+  "review_id": "owner-2026-10-14-expanded-v1",
+  "reviewer": "Awwab (project owner)",
+  "reviewed_at": "2026-10-14T00:40:51.018532+00:00",
+  "recorded_at": "2026-10-14T00:40:51.018553+00:00",
+  "approval_text": "yes aproved",
+  "approval_context": "Reply approving both presented corpus and gold packs, proposed edition-point coverage, 14 mappings and five flagged local reference cases.",
+  "corpus_sha256": "1d64a25a9bb4c6b7d6a864292f24ce1a7a27e8689f6ce0c599cb3b7e73e76dd7",
+  "gold_sha256": "b92cf7f3ea65e791b11b04a7bb7ccdd39056238fcdbf3d45117ce35d4e14b759",
+  "corpus_approved": true,
+  "gold_approved": true,
+  "reference_resolution_cases": [
+    "expanded/133",
+    "expanded/134",
+    "expanded/135",
+    "expanded/136",
+    "expanded/137"
+  ],
+  "review_pack_sha256": {
+    "corpus-owner-review.md": "772610d6b533ea6d3b16a348837afa97395d2cb67c5d33438dc1d9d8094a0485",
+    "gold-owner-review.md": "f1e307765fc32e9da96f9d1c527513657e5ae5f2236be3e780e5c3449c484aaf"
+  }
+}

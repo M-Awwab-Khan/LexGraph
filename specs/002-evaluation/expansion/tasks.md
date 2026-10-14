@@ -4,6 +4,6 @@
 - [x] Extract and validate source-backed unverified corpus/relationship candidates.
 - [x] Build >=120 held-out and grouped dev candidates; freeze fair budgets/protocol.
 - [x] Test source extraction, split leakage, pending-review guards and reproducibility.
-- [x] Present concrete corpus and gold packs for required owner review (approval pending).
+- [x] Present concrete corpus and gold packs; owner approved both, including flagged mappings.
 - [ ] After approval only, create isolated expanded corpus/index and benchmark runs.
 - [ ] Record actual measured results and limitations; stop before Spec 006.
