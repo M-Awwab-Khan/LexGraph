@@ -1,0 +1,19 @@
+{
+  "review_id": "owner-2026-10-14-directed-fresh-v1",
+  "reviewer": "Awwab (project owner)",
+  "reviewed_at": "2026-10-14T11:10:51.058435+00:00",
+  "recorded_at": "2026-10-14T11:10:51.058453+00:00",
+  "approval_text": "I reviewed both fresh packs and approve the corpus, dates, mappings and gold",
+  "corpus_approved": true,
+  "gold_approved": true,
+  "reference_resolution_cases": [],
+  "corpus_sha256": "4a251905524b376fd762b7e84d9720bba68d59ab91ff893bf9cdd92c8063fe8d",
+  "gold_sha256": "b99cc033d79c78bdfe95bb9ec61b3451a288dad371afa8c357b73ceec016433d",
+  "reference_resolution_mapping_ids": [
+    "expanded-reference/f5a8c98082a1648c9363"
+  ],
+  "review_pack_sha256": {
+    "corpus-owner-review.md": "203d533bf540ec8f7f24a85b452e831078daf94227f515833e9a21b85175e2d4",
+    "gold-owner-review.md": "26d31d7fee07923d96abf5284c16eb4ab3b2948f9976989b360895f2e87318a8"
+  }
+}

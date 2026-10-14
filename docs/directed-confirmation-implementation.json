@@ -1,0 +1,26 @@
+{
+  "version": "directed-fresh-confirmation-v1",
+  "status": "frozen before any fresh provider call/index/scored outcome",
+  "retrieval_gate": "docs/directed-retrieval-implementation.json",
+  "source_sha256": {
+    "eval/retrieval_v2/approval.py": "5816e92fa3d1e61b9d7ab13b49d026ad710ae3d10d34cc353dafd63ac78c5b06",
+    "eval/retrieval_v2/confirmation.py": "57f1800c0d524df8b3097b60b7fe763ac9f836d8242e1f2d740af81e30ed10af",
+    "eval/retrieval_v2/fresh-review-index.json": "e3f8348095f7dd92637fd7df58c0cd1db42b4fe1a502161b20f43dd602105771",
+    "scripts/run_directed_confirmation.py": "d6d3a2674972f0006aacf0376754b2cd799ebca19c62969b02b4cec555e47e93",
+    "docs/reviews/directed-fresh-owner.json": "64b161e7a696bc8b37c4ffb9081dbaaded5d3b04f490dcafaf63c6cfa3b2040e"
+  },
+  "fresh_questions": 149,
+  "primary_budget": 16,
+  "budgets": [
+    4,
+    8,
+    16
+  ],
+  "controls": [
+    "directed",
+    "routed_flat",
+    "plain_flat",
+    "v1_graph"
+  ],
+  "reference_validation": "Exact selected-prefix and evidence-ID parity; <=1e-6 cosine error; unused near-tied tail order may differ"
+}
