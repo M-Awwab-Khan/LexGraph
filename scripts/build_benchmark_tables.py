@@ -24,7 +24,7 @@ def main():
     original=read('results/graph-retrieval.json');expanded=read('results/expanded-retrieval.json')
     fresh=read('results/directed-fresh.json');audit=read('results/directed-numeric-audit.json')
     calibration=read('results/directed-retrieval-dev.json')
-    labels={'flat_rag':'Flat RAG','no_retrieval':'Closed-book control','graph16':'Graph v1','flat 16':'Plain flat','seed_only':'Three vector seeds only'}
+    labels={'flat_rag':'Flat RAG','no_retrieval':'Closed-book control','graph16':'Graph v1','flat16':'Plain flat','seed_only':'Three vector seeds only'}
     text=['# LexGraph-PK complete benchmark comparison','',
           'Generated from saved result files; no new model calls or benchmark reruns. Percentages include exact numerators/denominators. Compare approaches within the same panel: corpus, question set and metric change between panels.', '',
           'Answer accuracy is the baseline judge rubric (0/1/2 points per answer), normalized by maximum points; it is not the fraction of fully correct answers. Later retrieval experiments do not generate or judge answers. Their recall must not be described as answer accuracy.', '',
@@ -45,7 +45,7 @@ def main():
            '## 2. Original retrieval-only panel — 43 held-out questions', '',
            'Same historical gold panel, later sequential retrieval run with no generation/judging. All 71 required units fit flat budget 16; failures from the earlier answer run must not be copied into this later retrieval run.', '']
     text+=table(['Approach','Budget cap','Evidence recall','All-required coverage','Retrieved-date validity','Required unknown coverage','Failures'],
-                [[labels[s],3 if s=='seed_only' else 16]+[value(original['systems'][s]['splits']['test'][k]) for k in ('gold_unit_recall','all_required_recall','date_validity','required_unknown')]+[original['systems'][s]['splits']['test']['failures']] for s in ('graph16','flat 16','seed_only')])
+                [[labels[s],3 if s=='seed_only' else 16]+[value(original['systems'][s]['splits']['test'][k]) for k in ('gold_unit_recall','all_required_recall','date_validity','required_unknown')]+[original['systems'][s]['splits']['test']['failures']] for s in ('graph16','flat16','seed_only')])
     text+=['Seed-only is a three-unit diagnostic; it is not an equal-final-budget comparison against 16-unit systems.', '',
            '## 3. Expanded edition-point panel — 168 held-out questions', '',
            '120 reviewed excerpts across 80 articles plus 14 reviewed references = 134 units. The held-out split covers 64 article families: 158 answerable cases and 10 unsupported-date cases. This is separate from the older historical panel.', '']
@@ -55,7 +55,7 @@ def main():
             m=expanded['systems'][s+str(b)]['splits']['test']
             expanded_rows.append(['Graph v1' if s=='graph' else 'Plain flat',b]+[value(m[k]) for k in ('gold_unit_recall','all_required_recall')]+[f"{m['family_macro_gold_recall']:.1%}",value(m['date_validity']),value(m['required_unknown']),m['failures']])
     text+=table(['Approach','Budget','Evidence recall','All-required coverage','Family macro recall','Retrieved-date validity','Required unknown','Failures'],expanded_rows)
-    text+=['Primary budget is 16;4/8 are predefined sensitivity checks. No model-generated answer accuracy exists for these graph/flat retrieval rows.', '',
+    text+=['Primary budget is 16; 4/8 are predefined sensitivity checks. No model-generated answer accuracy exists for these graph/flat retrieval rows.', '',
            '## 4. Fresh confirmation panel — 149 held-out questions', '',
            '100 newly reviewed excerpts from 90 unused article families. Combined corpus: 220 text units + 39 references = 259 units. There are 144 answerable cases and 5 unsupported-date cases. Retrieval/configuration was frozen after dev-only selection and before fresh question authoring.', '',
            'Routed flat has identical explicit article/clause parsing and dated lookup, without graph-link expansion. It isolates direct-routing gains from graph-specific benefit.', '']
@@ -73,7 +73,7 @@ def main():
     text+=['Four source-only reference cases are a small graph-specific sample. Unnamed queries use exact unique source phrases, not broad semantic legal reasoning. All panels have shared-provision/family dependence; macro averages are descriptive rather than independent-sample confidence intervals.', '',
            '## 5. Supplemental precision audit — not a new blind benchmark', '',
            'The original failure stays in section 4. A zero-call audit of unchanged native/reference retrieval found identical selected evidence sets and deterministic metrics for fresh/048 across all 12 system/budget outputs. The production CLI also retrieved its required evidence. These conditional aggregates replace only that diagnosed guard failure; no ranking/code/gold changed.', '']
-    text+=table(['Approach','Conditional recall at4','At8','At16','Conditional all-required at 16'],
+    text+=table(['Approach','Conditional recall at 4','At 8','At 16','Conditional all-required at 16'],
                 [[label]+[value(audit['conditional_aggregates'][s+str(b)]['splits']['test']['gold_unit_recall']) for b in (4,8,16)]+[value(audit['conditional_aggregates'][s+'16']['splits']['test']['all_required_recall'])] for s,label in fresh_labels.items()])
     text+=['## 6. Development/calibration runs — not held-out benchmarks', '']
     dev_data={};ledger=read('docs/reviews/baseline-calibration-owner.json')
@@ -81,9 +81,9 @@ def main():
         paths=list((ROOT/ledger['dev_batch']/system).glob('*/report.json'))
         if len(paths)!=1:raise ValueError('Ambiguous baseline calibration report')
         dev_data[system]=read(str(paths[0].relative_to(ROOT)))['aggregate']
-    text+=table(['Original7-question dev approach','Answer accuracy','Temporal correctness','Evidence recall','Failures'],
+    text+=table(['Original 7-question dev approach','Answer accuracy','Temporal correctness','Evidence recall','Failures'],
                 [[labels[s]]+[value(dev_data[s][k]) for k in ('accuracy','temporal','retrieval_recall')]+[dev_data[s]['failures']] for s in dev_data])
-    for label,report,split in [('Original retrieval /7 dev',original,'dev'),('Expanded retrieval /41 dev',expanded,'dev'),('Directed follow-up /41 dev',calibration,'dev')]:
+    for label,report,split in [('Original retrieval / 7 dev',original,'dev'),('Expanded retrieval / 41 dev',expanded,'dev'),('Directed follow-up / 41 dev',calibration,'dev')]:
         text+=['**'+label+'**','']
         text+=table(['Approach/configuration','Evidence recall','All-required coverage','Failures'],
                     [[s]+[value(v['splits'][split][k]) for k in ('gold_unit_recall','all_required_recall')]+[v['splits'][split]['failures']] for s,v in report['systems'].items()])

@@ -8,7 +8,7 @@ Evidence recall = required reviewed units retrieved / required units. All-requir
 
 ## 1. Original answer benchmark — 43 held-out questions
 
-Bounded historical corpus; 37 indexed units, at most14 active at a date. The first-run flat failures were eight embedding HTTP429 responses; control had one generation HTTP504. Sequential follow-up retries preserved original outputs and left one flat generation HTTP504. Owner reviewed the required judgment samples and retry judgments.
+Bounded historical corpus; 37 indexed units, at most 14 active at a date. The first-run flat failures were eight embedding HTTP 429 responses; control had one generation HTTP 504. Sequential follow-up retries preserved original outputs and left one flat generation HTTP 504. Owner reviewed the required judgment samples and retry judgments.
 
 | Approach | Run | Answer accuracy | Temporal correctness | Evidence recall | All-required coverage | Failures |
 |---|---|---|---|---|---|---|
@@ -26,11 +26,11 @@ Citation/abstention metrics for the same answer runs:
 | Flat RAG / After sequential retries | 100.0% (71/71) | 100.0% (71/71) | 100.0% (71/71) | 100.0% (58/58) | 50.0% (21/42) | 100.0% (1/1) |
 | Closed-book control / After sequential retries | N/A | N/A | N/A | N/A | N/A | 100.0% (1/1) |
 
-Retry rows are conditional follow-ups, not a second independent benchmark. Closed-book control has no retrieved citations, so its citation/retrieval metrics are N/A. Citation precision100% only concerns the assessed emitted citations/claims; completeness was45.2% first-run and50.0% after retries.
+Retry rows are conditional follow-ups, not a second independent benchmark. Closed-book control has no retrieved citations, so its citation/retrieval metrics are N/A. Citation precision 100% only concerns the assessed emitted citations/claims; completeness was 45.2% first-run and 50.0% after retries.
 
 ## 2. Original retrieval-only panel — 43 held-out questions
 
-Same historical gold panel, later sequential retrieval run with no generation/judging. All71 required units fit flat budget16; failures from the earlier answer run must not be copied into this later retrieval run.
+Same historical gold panel, later sequential retrieval run with no generation/judging. All 71 required units fit flat budget 16; failures from the earlier answer run must not be copied into this later retrieval run.
 
 | Approach | Budget cap | Evidence recall | All-required coverage | Retrieved-date validity | Required unknown coverage | Failures |
 |---|---|---|---|---|---|---|
@@ -38,11 +38,11 @@ Same historical gold panel, later sequential retrieval run with no generation/ju
 | Plain flat | 16 | 100.0% (71/71) | 100.0% (42/42) | 100.0% (426/426) | 100.0% (1/1) | 0 |
 | Three vector seeds only | 3 | 80.3% (57/71) | 73.8% (31/42) | 100.0% (122/122) | 100.0% (1/1) | 0 |
 
-Seed-only is a three-unit diagnostic; it is not an equal-final-budget comparison against16-unit systems.
+Seed-only is a three-unit diagnostic; it is not an equal-final-budget comparison against 16-unit systems.
 
 ## 3. Expanded edition-point panel — 168 held-out questions
 
-120 reviewed excerpts across80 articles plus14 reviewed references =134 units. The held-out split covers64 article families:158 answerable cases and10 unsupported-date cases. This is separate from the older historical panel.
+120 reviewed excerpts across 80 articles plus 14 reviewed references = 134 units. The held-out split covers 64 article families: 158 answerable cases and 10 unsupported-date cases. This is separate from the older historical panel.
 
 | Approach | Budget | Evidence recall | All-required coverage | Family macro recall | Retrieved-date validity | Required unknown | Failures |
 |---|---|---|---|---|---|---|---|
@@ -53,11 +53,11 @@ Seed-only is a three-unit diagnostic; it is not an equal-final-budget comparison
 | Graph v1 | 16 | 89.9% (257/286) | 82.9% (131/158) | 87.3% | 100.0% (1375/1375) | 100.0% (10/10) | 0 |
 | Plain flat | 16 | 97.2% (278/286) | 94.9% (150/158) | 97.2% | 100.0% (2528/2528) | 100.0% (10/10) | 0 |
 
-Primary budget is16;4/8 are predefined sensitivity checks. No model-generated answer accuracy exists for these graph/flat retrieval rows.
+Primary budget is 16; 4/8 are predefined sensitivity checks. No model-generated answer accuracy exists for these graph/flat retrieval rows.
 
 ## 4. Fresh confirmation panel — 149 held-out questions
 
-100 newly reviewed excerpts from90 unused article families. Combined corpus:220 text units +39 references =259 units. There are144 answerable cases and5 unsupported-date cases. Retrieval/configuration was frozen after dev-only selection and before fresh question authoring.
+100 newly reviewed excerpts from 90 unused article families. Combined corpus: 220 text units + 39 references = 259 units. There are 144 answerable cases and 5 unsupported-date cases. Retrieval/configuration was frozen after dev-only selection and before fresh question authoring.
 
 Routed flat has identical explicit article/clause parsing and dated lookup, without graph-link expansion. It isolates direct-routing gains from graph-specific benefit.
 
@@ -93,9 +93,9 @@ Four source-only reference cases are a small graph-specific sample. Unnamed quer
 
 ## 5. Supplemental precision audit — not a new blind benchmark
 
-The original failure stays in section4. A zero-call audit of unchanged native/reference retrieval found identical selected evidence sets and deterministic metrics for fresh/048 across all12 system/budget outputs. The production CLI also retrieved its required evidence. These conditional aggregates replace only that diagnosed guard failure; no ranking/code/gold changed.
+The original failure stays in section 4. A zero-call audit of unchanged native/reference retrieval found identical selected evidence sets and deterministic metrics for fresh/048 across all 12 system/budget outputs. The production CLI also retrieved its required evidence. These conditional aggregates replace only that diagnosed guard failure; no ranking/code/gold changed.
 
-| Approach | Conditional recall at4 | At8 | At16 | Conditional all-required at16 |
+| Approach | Conditional recall at 4 | At 8 | At 16 | Conditional all-required at 16 |
 |---|---|---|---|---|
 | Directed graph v2 | 87.7% (206/235) | 92.8% (218/235) | 96.2% (226/235) | 93.8% (135/144) |
 | Routed flat | 86.0% (202/235) | 90.2% (212/235) | 95.3% (224/235) | 93.8% (135/144) |
@@ -104,12 +104,12 @@ The original failure stays in section4. A zero-call audit of unchanged native/re
 
 ## 6. Development/calibration runs — not held-out benchmarks
 
-| Original7-question dev approach | Answer accuracy | Temporal correctness | Evidence recall | Failures |
+| Original 7-question dev approach | Answer accuracy | Temporal correctness | Evidence recall | Failures |
 |---|---|---|---|---|
 | Flat RAG | 100.0% (14/14) | 100.0% (7/7) | 100.0% (4/4) | 0 |
 | Closed-book control | 57.1% (8/14) | 71.4% (5/7) | N/A | 0 |
 
-**Original retrieval /7 dev**
+**Original retrieval / 7 dev**
 
 | Approach/configuration | Evidence recall | All-required coverage | Failures |
 |---|---|---|---|
@@ -117,7 +117,7 @@ The original failure stays in section4. A zero-call audit of unchanged native/re
 | flat16 | 100.0% (4/4) | 100.0% (4/4) | 0 |
 | seed_only | 100.0% (4/4) | 100.0% (4/4) | 0 |
 
-**Expanded retrieval /41 dev**
+**Expanded retrieval / 41 dev**
 
 | Approach/configuration | Evidence recall | All-required coverage | Failures |
 |---|---|---|---|
@@ -128,7 +128,7 @@ The original failure stays in section4. A zero-call audit of unchanged native/re
 | flat8 | 83.1% (59/71) | 80.5% (33/41) | 0 |
 | flat16 | 97.2% (69/71) | 95.1% (39/41) | 0 |
 
-**Directed follow-up /41 dev**
+**Directed follow-up / 41 dev**
 
 | Approach/configuration | Evidence recall | All-required coverage | Failures |
 |---|---|---|---|
@@ -148,7 +148,7 @@ The original failure stays in section4. A zero-call audit of unchanged native/re
 | vector_first_16 | 100.0% (71/71) | 100.0% (41/41) | 0 |
 | routed_flat_16 | 100.0% (71/71) | 100.0% (41/41) | 0 |
 
-Both directed candidates (reference-first/vector-first) are included above. Dev selection chose reference-first using family-macro all-required recall at16, then macro recall, then its predefined tie break. Dev100% is not held-out100%.
+Both directed candidates (reference-first/vector-first) are included above. Dev selection chose reference-first using family-macro all-required recall at 16, then macro recall, then its predefined tie break. Dev 100% is not held-out 100%.
 
 ## 7. Reproducibility, unmeasured approaches and sources
 
@@ -160,7 +160,7 @@ Both directed candidates (reference-first/vector-first) are included above. Dev 
 
 Deterministic Graph API: 85/85 query checks; 36/36 relation-boundary checks. These are functional correctness tests, not answer/retrieval benchmark accuracy.
 
-LEGAL-UQA:619 acquired pairs remain quarantined and unscored. Spec006 citation-constrained graph generation/verifier has not been implemented, so improved-graph answer accuracy, semantic citation faithfulness and generated-answer temporal correctness are not yet measured. Billed monetary cost is not available in the saved reports.
+LEGAL-UQA: 619 acquired pairs remain quarantined and unscored. Spec 006 citation-constrained graph generation/verifier has not been implemented, so improved-graph answer accuracy, semantic citation faithfulness and generated-answer temporal correctness are not yet measured. Billed monetary cost is not available in the saved reports.
 
 Sources (SHA-256 hashes are in the accompanying JSON):
 
