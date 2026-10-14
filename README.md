@@ -154,3 +154,7 @@ flat**, **90.6% plain flat**, and **80.9% graph v1**. Those frozen scores retain
 one evaluation-only numeric-order failure; its independent zero-call diagnosis
 is reported separately. See [fresh results](docs/directed-fresh-results.md).
 Generation and citation-support verification remain Spec 006 work.
+
+The [complete benchmark comparison](docs/benchmark-comparison.md) collects all
+answer/retrieval panels, budgets, development candidates and conditional audits,
+with exact fractions and source-file hashes. Different panels remain separate.
