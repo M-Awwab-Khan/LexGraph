@@ -7,6 +7,6 @@
 - [x] Add adversarial offline tests and reproducible sequential evaluator/replay.
 - [x] Run regressions and freeze configuration before dev calls.
 - [x] Run live development calibration; create hash-bound concrete review pack.
-- [ ] Obtain owner calibration review before held-out generation.
+- [x] Obtain owner calibration review before held-out generation.
 - [ ] Run fresh/historical held-out comparisons and required human review.
 - [ ] Record acceptance, limitations, benchmark update and zero-call replay.

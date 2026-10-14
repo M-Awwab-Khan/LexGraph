@@ -1,6 +1,6 @@
 {
   "spec": "006-citation-verification",
-  "status": "implementation validated; owner development calibration and held-out review pending",
+  "status": "implementation and dev calibration approved; held-out execution and human judgment review pending",
   "recorded_at": "2026-10-14T16:47:45.655697+00:00",
   "implementation_commit": "7101816",
   "configuration_sha256": "923c3f99ceddd647c8b971aebfad4a4ed1cef60f9dc005e21320d5ddc5301420",
@@ -20,7 +20,7 @@
     "tables_unchanged": true,
     "owner_review_pack": "results/runs/generation-dev-20261014T162834Z-9b44982b/owner-review.md",
     "owner_review_pack_sha256": "6fb3e19a44c369c96a5a65112ace6305d5e0f2c42913e691393872bd3b96e933",
-    "human_review_completed": false,
+    "human_review_completed": true,
     "disagreements": [
       {
         "panel": "expanded",
@@ -28,7 +28,8 @@
         "case_id": "expanded/137",
         "kind": "support verifier rejects; gold judge supports"
       }
-    ]
+    ],
+    "approval_record": "docs/reviews/generation-calibration-owner.json"
   },
   "synthetic_live_support_probe": {
     "passed": true,
@@ -45,7 +46,6 @@
   },
   "heldout_generation_attempted": 0,
   "remaining": [
-    "Owner review of development calibration, disagreement and synthetic probe",
     "Historical43 two-system and fresh149 three-system answer runs",
     "Required owner held-out judgment review and final acceptance"
   ],

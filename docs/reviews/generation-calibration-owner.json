@@ -1,0 +1,27 @@
+{
+  "configuration_sha256": "923c3f99ceddd647c8b971aebfad4a4ed1cef60f9dc005e21320d5ddc5301420",
+  "split": "dev",
+  "calibration_batch": "results/runs/generation-dev-20261014T162834Z-9b44982b",
+  "status": "approved",
+  "reviewer": "Awwab (project owner)",
+  "reviewed_at": "2026-10-14T16:49:48.675935+00:00",
+  "approval_text": "Approve calibration with the disagreement documented",
+  "review_pack_sha256": "6fb3e19a44c369c96a5a65112ace6305d5e0f2c42913e691393872bd3b96e933",
+  "report_sha256": {
+    "results/runs/generation-dev-20261014T162834Z-9b44982b/historical/graph_v1/report.json": "d9564cec94bbed79e42dfe4bac71c545fa325bad777dede17e32fa32f415f50e",
+    "results/runs/generation-dev-20261014T162834Z-9b44982b/historical/plain_flat/report.json": "a8344bcaae2333aabdbf936bd6476b4ca4b9c320d8dae8847f99ac1dd0c5acae",
+    "results/runs/generation-dev-20261014T162834Z-9b44982b/expanded/directed/report.json": "c3a7a1614034289ae6015bdfd4ca2472f378a8978cae8e2d6b8772a311efa2fb",
+    "results/runs/generation-dev-20261014T162834Z-9b44982b/expanded/routed_flat/report.json": "68a90fd40b14b058d3df950546f6172b25f16e2d58af1a537d757ed5f15e695f",
+    "results/runs/generation-dev-20261014T162834Z-9b44982b/expanded/plain_flat/report.json": "c88abd32dac119c30aee0b7fc37c8d427aa4850a76f643889f1351755647eaf0"
+  },
+  "synthetic_support_probe_sha256": "2ece555e4f3dc8b961279cf6d00b3677d7aba823c14c281b9c906599b9728566",
+  "calibration_disagreements": [
+    {
+      "panel": "expanded",
+      "system": "routed_flat",
+      "case_id": "expanded/137",
+      "kind": "support verifier rejects; gold judge supports"
+    }
+  ],
+  "approval_origin": "Explicit owner response to concrete Spec 006 calibration review request; includes 35 dev outputs, synthetic probe and expanded/routed_flat expanded/137 disagreement"
+}
