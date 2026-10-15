@@ -16,6 +16,20 @@ from src.baseline.provider import chat_model,sanitized_failure
 from src.ingest.review import digest,normalized_json
 
 
+def replay_successful_output(question, original, adapter):
+    """Replay generation/support when the original judge RPC failed.
+
+    A failed remote judgment has no response cache. Preserve its original
+    pending judgment and scores explicitly rather than simulate that failure.
+    """
+    actual=adapter.answer({'question':question['question'],'as_of':question['as_of'],'evidence_budget':16})
+    if actual!=original['output']:
+        raise ValueError('Generation/support replay differs from original immutable output')
+    return {'id':question['id'],'original_record_sha256':original['sha256'],
+            'generation_support_exact_match':True,'judgments_replayed':False,
+            'reason':'Original judgment failure preserved; failed RPC has no reproducible response'}
+
+
 def main():
     parser=argparse.ArgumentParser();parser.add_argument('--batch',required=True,type=Path)
     parser.add_argument('--output',type=Path,default=ROOT/'results/generation-pipeline-replay.json');args=parser.parse_args()
@@ -32,27 +46,35 @@ def main():
         if base.config!=freeze['model']:raise ValueError('Model replay configuration changed')
         model=CachedModel(base,batch/'model-cache',cache_only=True)
         replay=ROOT/'results/runs'/('generation-pipeline-replay-'+uuid.uuid4().hex[:8]);replay.mkdir()
-        rows=[];embedding_attempts=0;failure_ids=[]
+        rows=[];embedding_attempts=0;failure_ids=[];judgment_failure_ids=[]
         for report_path in sorted(batch.glob('*/*/report.json')):
             panel_name,mode=report_path.parent.relative_to(batch).parts
             panel=panel_inputs(panel_name);by_id={q['id']:q for q in panel['gold']}
             expected=json.loads(report_path.read_text());store,embeddings=runtime(panel,cache_only=True)
             adapter=AnswerService(EvidenceRetriever(panel['snapshot'],store,embeddings,mode=mode,selected=freeze['selected_retrieval']),
                                   panel['snapshot'],model,model,system_type=expected['system_type'])
-            records=[];cases=[];count=0
+            records=[];cases=[];count=0;partial_count=0
             for identity in expected['case_ids']:
                 q=by_id[identity];cases.append(q)
                 original=json.loads((report_path.parent/'attempts'/(digest(identity)+'.json')).read_text())
+                if original['sha256']!=digest(normalized_json({k:v for k,v in original.items() if k!='sha256'})):
+                    raise ValueError('Original immutable attempt checksum changed')
                 if original['output']['status']!='ok':
                     # Network failures cannot be reproduced without a network call.
                     # Preserve them explicitly rather than claim successful replay.
                     records.append(original);failure_ids.append(panel_name+'/'+mode+'/'+identity);continue
+                if original['judgment'].get('error') or original['candidate_judgment'].get('error'):
+                    audit=replay_successful_output(q,original,adapter)
+                    immutable_json(replay/panel_name/mode/'partial-replays'/(digest(identity)+'.json'),audit)
+                    records.append(original);partial_count+=1
+                    judgment_failure_ids.append(panel_name+'/'+mode+'/'+identity);continue
                 actual=execute_case(q,adapter,model,panel['registry'],replay/panel_name/mode/'attempts'/(digest(identity)+'.json'),freeze['configuration_sha256'])
                 if actual!=original:raise ValueError('Pipeline replay differs from original immutable attempt')
                 records.append(actual);count+=1
             report=summarize(records,cases,adapter,expected['manifests'])
             if report!=expected:raise ValueError('Recomputed scores/report differ')
             rows.append({'panel':panel_name,'mode':mode,'reexecuted_successful_attempts':count,
+                         'generation_support_only_replays':partial_count,
                          'logical_sha256':report['logical_sha256'],'exact_match':True})
             embedding_attempts+=embeddings.provider_attempts
             print(json.dumps(rows[-1]),flush=True)
@@ -61,7 +83,9 @@ def main():
                 'original_batch':str(batch.relative_to(ROOT)),'replay_batch':str(replay.relative_to(ROOT)),
                 'configuration_sha256':freeze['configuration_sha256'],'systems':rows,
                 'model_provider_attempts':model.provider_attempts,'embedding_provider_attempts':embedding_attempts,
-                'preserved_unreplayed_failure_ids':failure_ids,'all_report_hashes_match':True}
+                'preserved_unreplayed_failure_ids':failure_ids,
+                'preserved_unreplayed_judgment_failure_ids':judgment_failure_ids,
+                'all_report_hashes_match':True}
         if model.provider_attempts or embedding_attempts:raise ValueError('Replay made a provider call')
         result['logical_sha256']=digest(normalized_json(result));immutable_json(replay/'report.json',result)
         target.write_text(json.dumps(result,indent=2)+'\n');print(json.dumps(result));return 0

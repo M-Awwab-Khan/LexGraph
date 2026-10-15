@@ -1,6 +1,6 @@
 {
   "spec": "006-citation-verification",
-  "status": "implementation and dev calibration approved; held-out execution and human judgment review pending",
+  "status": "implementation and calibration approved; held-out execution resumed; human judgment review pending",
   "recorded_at": "2026-10-14T16:47:45.655697+00:00",
   "implementation_commit": "7101816",
   "configuration_sha256": "923c3f99ceddd647c8b971aebfad4a4ed1cef60f9dc005e21320d5ddc5301420",
@@ -44,7 +44,7 @@
     "embedding_attempts": 0,
     "logical_sha256": "68cdc5cd5f7608b9012c27de69ab763dae16b371dbdc6ead25978fcf07b3e710"
   },
-  "heldout_generation_attempted": 0,
+  "heldout_generation_attempted": 94,
   "remaining": [
     "Historical43 two-system and fresh149 three-system answer runs",
     "Required owner held-out judgment review and final acceptance"
@@ -55,5 +55,7 @@
     "Development metrics do not establish held-out performance",
     "Reviewed edition-point text does not establish current legal force",
     "LEGAL-UQA remains quarantined; billed cost unknown"
-  ]
+  ],
+  "heldout_generation_attempted_note": "Saved attempts at resume, not final run total; includes recorded provider failures.",
+  "heldout_batch": "results/runs/generation-test-20261014T164952Z-9b212981"
 }

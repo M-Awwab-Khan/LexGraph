@@ -252,3 +252,7 @@ support probe accepts a provided quotation and rejects an unrelated phrase in
 one call; separate from legal benchmark metrics. Independent cache-only pipeline
 replay re-executes all 35 outputs and matches every report hash with zero provider
 calls. Concrete owner calibration review is pending; no held-out generation.
+
+## Spec 006 resumed execution and replay audit (2026-10-15)
+
+Owner approved development calibration with its documented disagreement, then explicitly stopped the held-out batch after 94 saved attempts. At the owner’s continuation request, the same frozen batch resumed without repeating saved attempts or failures. The standalone replay checker now replays generation/support for successful outputs with failed judgments, while preserving and explicitly listing unreplayed judge failures. It validates every original attempt checksum. Frozen generation/verifier/evaluation code and configuration are unchanged. Three targeted replay/review audit tests passed in 0.14s. Held-out comparisons and required human review remain incomplete.
