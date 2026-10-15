@@ -444,3 +444,7 @@ changing questions, outputs, prompts or scores, and indexes verifier/gold-judge
 disagreements. Audit token usage as known response metadata: failed RPC usage is
 unknown, and cached responses can repeat across logical outputs. Raw zero-token
 initialization placeholders do not measure failed-call usage or monetary cost.
+
+## ADR 040 — Replay the recorded runtime clock (2026-10-15)
+
+Resuming after midnight exposed a replay mismatch in original/020: the explicit legal query date stayed fixed, but a current-date hint recorded yesterday differed from the replay clock. The standalone replay now injects the original recorded current anchor (or recorded assumed date) through the existing retriever today parameter. No original output, score, query date, frozen implementation or prompt is changed. Judge RPC failures remain preserved and explicitly unreplayed; successful generation/support can still be checked independently. Four targeted replay/review tests passed in 0.13s, including a cross-day explicit-date regression.

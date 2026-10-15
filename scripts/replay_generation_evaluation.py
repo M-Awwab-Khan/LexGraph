@@ -16,6 +16,19 @@ from src.baseline.provider import chat_model,sanitized_failure
 from src.ingest.review import digest,normalized_json
 
 
+def recorded_clock(output):
+    """Use the recorded runtime clock, not a later replay day's 'current' hint."""
+    resolved=output.get('date_resolution') or {}
+    clocks={a['as_of'] for a in resolved.get('anchors',[]) if a['resolution']=='current'}
+    if len(clocks)>1:
+        raise ValueError('Inconsistent recorded current-date anchors')
+    if clocks:
+        return next(iter(clocks))
+    if resolved.get('assumed_date'):
+        return resolved['as_of']
+    return None
+
+
 def replay_successful_output(question, original, adapter):
     """Replay generation/support when the original judge RPC failed.
 
@@ -59,6 +72,7 @@ def main():
                 original=json.loads((report_path.parent/'attempts'/(digest(identity)+'.json')).read_text())
                 if original['sha256']!=digest(normalized_json({k:v for k,v in original.items() if k!='sha256'})):
                     raise ValueError('Original immutable attempt checksum changed')
+                adapter.retriever.today=recorded_clock(original['output'])
                 if original['output']['status']!='ok':
                     # Network failures cannot be reproduced without a network call.
                     # Preserve them explicitly rather than claim successful replay.
