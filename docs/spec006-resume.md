@@ -21,3 +21,13 @@ After completion, prepare the held-out review audit, distinguish provider failur
 ## Resumed
 
 Owner requested continuation on 2026-10-15T12:12:29.796956+00:00. Docker Desktop and the existing database container were started; the same batch resumed after validating its frozen configuration and approval gate. The 94 saved attempts loaded with zero new model calls. Remaining held-out calls are running sequentially.
+
+## Second continuation
+
+At 2026-10-15T15:36:51.625665+00:00, the previous execution process was no longer present. Saved attempts: historical graph 43, historical flat 43, fresh directed 149, fresh routed flat 55 (290 total). Resumed the exact frozen batch with a detached process and an ignored local log. Its current PID/log are recorded in the batch’s `active-execution.json`. Completed attempts and failures remain immutable; the resumed invocation’s model counter starts again at zero.
+
+## First-pass held-out execution complete
+
+At 2026-10-15T17:46:11.192570+00:00, all 533 first-pass attempts completed. Results: `results/generation-test.json`. Five reports replay exactly with zero live calls: 477 complete pipelines, 23 generation/support-only replays with failed judgments preserved, and 33 explicitly unreplayed pipeline failures. All database fingerprints match development; all 14 prior benchmark sources remain unchanged.
+
+A separate single-attempt sequential follow-up for 26 failed judge requests is running. It never regenerates answers or retries the 33 pipeline failures. Resume this follow-up with `.venv/bin/python scripts/followup_generation_judgments.py --batch results/runs/generation-test-20261014T164952Z-9b212981`; immutable follow-up attempts prevent repetition. Its target is the batch’s `judge-followup-v1` directory and `results/generation-test-judge-followup.json`. After completion, include original required review cases in the follow-up pack, prepare a separate review audit using `--output`, update the benchmark and acceptance metadata, and request owner judgment review. Spec 007 remains blocked on Spec 006 acceptance.

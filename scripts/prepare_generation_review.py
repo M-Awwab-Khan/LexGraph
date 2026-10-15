@@ -10,7 +10,10 @@ from src.generation.cache import immutable_json
 
 
 def main():
-    parser=argparse.ArgumentParser();parser.add_argument('--batch',required=True,type=Path);args=parser.parse_args()
+    parser=argparse.ArgumentParser();parser.add_argument('--batch',required=True,type=Path)
+    parser.add_argument('--output',type=Path);args=parser.parse_args()
+    target=(args.output or ROOT/'results/generation-heldout-review-audit.json').resolve()
+    if not target.is_relative_to((ROOT/'results').resolve()) or target.exists():raise ValueError('Use a new audit path under results/')
     batch=args.batch.resolve()
     if not batch.is_relative_to((ROOT/'results/runs').resolve()):raise ValueError('Local run batch required')
     manifest=json.loads((batch/'batch.json').read_text())
@@ -66,8 +69,6 @@ def main():
     result={'kind':'Held-out review preparation; metadata only; no model calls or score changes',
             'batch':str(batch.relative_to(ROOT)),'review_pack_sha256':gate['review_pack_sha256'],
             'disagreements':disagreements,'errors':errors,'usage_audit':usage,'human_review_completed':False}
-    target=ROOT/'results/generation-heldout-review-audit.json'
-    if target.exists():raise ValueError('Preserve existing review audit')
     target.write_text(json.dumps(result,indent=2)+'\n')
     print(json.dumps({'review_pack':str(pack.relative_to(ROOT)),'disagreements':len(disagreements),'error_cases':len(errors),'new_model_calls':0}))
 
