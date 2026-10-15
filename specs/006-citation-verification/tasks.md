@@ -8,5 +8,10 @@
 - [x] Run regressions and freeze configuration before dev calls.
 - [x] Run live development calibration; create hash-bound concrete review pack.
 - [x] Obtain owner calibration review before held-out generation.
-- [ ] Run fresh/historical held-out comparisons and required human review.
-- [ ] Record acceptance, limitations, benchmark update and zero-call replay.
+- [x] Complete all 533 fresh/historical held-out first attempts and preserve failures.
+- [x] Complete a separate single-attempt failed-judge follow-up; preserve original answers.
+- [x] Verify five-report zero-call replay, conditional score recomputation and benchmark update.
+- [x] Prepare hash-bound 158-case owner review pack with all disagreements/follow-ups.
+- [ ] Obtain required owner held-out judgment review.
+- [ ] Explicitly resolve or retain pending the two unavailable directed judgments; no silent retries.
+- [ ] Record final acceptance and remaining limitations before Spec 007.

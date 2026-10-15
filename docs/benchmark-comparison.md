@@ -162,7 +162,43 @@ These are 35 development outputs over 14 approved dev questions across five syst
 | expanded/routed_flat | 7 | 100.0% (14/14) | 100.0% (14/14) | 100.0% (14/14) | 93.3% (14/15) | 1 | 0 |
 | expanded/plain_flat | 7 | 85.7% (12/14) | 85.7% (12/14) | 100.0% (12/12) | 80.0% (12/15) | 0 | 0 |
 
-## 8. Reproducibility, unmeasured approaches and sources
+## 8. Spec 006 held-out generation — human judgment review pending
+
+Historical43 graph v1/plain flat and fresh149 directed/routed/plain flat use the same frozen generation/verifier flow within their respective panels. These new answer runs are separate from the original flat RAG baseline and retrieval-only panels. Candidate metrics expose verifier filtering effects. Raw first-run scores remain unchanged by subsequent review.
+
+| Panel/approach | Cases | Released accuracy | Candidate accuracy | Cited-claim support | Citation completeness | Evidence recall | All-case judged date correctness | Rejected claims | Failures |
+|---|---|---|---|---|---|---|---|---|---|
+| historical/graph_v1 | 43 | Pending judgment | Pending judgment | Pending judgment | Pending judgment | 97.2% (69/71) | Pending judgment | 11 | 8 |
+| historical/plain_flat | 43 | Pending judgment | Pending judgment | Pending judgment | Pending judgment | 100.0% (71/71) | Pending judgment | 12 | 7 |
+| fresh/directed | 149 | Pending judgment | Pending judgment | Pending judgment | Pending judgment | 96.2% (226/235) | Pending judgment | 13 | 15 |
+| fresh/routed_flat | 149 | Pending judgment | Pending judgment | Pending judgment | Pending judgment | 95.3% (224/235) | Pending judgment | 11 | 2 |
+| fresh/plain_flat | 149 | Pending judgment | Pending judgment | Pending judgment | Pending judgment | 91.1% (214/235) | Pending judgment | 8 | 1 |
+
+### Conditional judge follow-up — generated answers unchanged
+
+One sequential follow-up attempt was allowed only for failed judge requests. This is a conditional completion of judgments, not a new independent benchmark or a generation retry. All original answers and pipeline failures remain unchanged; the first-run reports above retain their pending judgments. New decisions require owner review. Provider reliability differs across runs, so these rows do not isolate retrieval quality.
+
+| Panel/approach | Cases | Released accuracy | Candidate accuracy | Cited-claim support | Citation completeness | Evidence recall | Pipeline failures | Pending answer judgments |
+|---|---|---|---|---|---|---|---|---|
+| historical/graph_v1 | 43 | 69.8% (60/86) | 81.4% (70/86) | 100.0% (59/59) | 59.5% (25/42) | 97.2% (69/71) | 8 | 0 |
+| historical/plain_flat | 43 | 75.6% (65/86) | 88.4% (76/86) | 100.0% (62/62) | 61.9% (26/42) | 100.0% (71/71) | 7 | 0 |
+| fresh/directed | 149 | Pending judgment | Pending judgment | Pending judgment | Pending judgment | 96.2% (226/235) | 15 | 2 |
+| fresh/routed_flat | 149 | 90.6% (270/298) | 92.6% (276/298) | 100.0% (230/230) | 87.2% (205/235) | 95.3% (224/235) | 2 | 0 |
+| fresh/plain_flat | 149 | 85.6% (255/298) | 86.2% (257/298) | 100.0% (209/209) | 77.4% (182/235) | 91.1% (214/235) | 1 | 0 |
+
+### Post-hoc shared-success diagnostic — conditional, not primary
+
+Restrict each panel to the same cases where every compared system completed its answer pipeline and has a released-answer judgment. Selection uses availability only, never accuracy. This excludes 19 fresh cases and 14 historical cases, including provider failures and pending judgments. It is an exploratory reliability diagnostic chosen after observing provider faults, not a replacement for the complete fixed-denominator benchmark. It cannot establish statistical superiority or remove same-model judging bias.
+
+| Panel/approach | Shared cases | Answer accuracy | Cited-claim support | Citation completeness |
+|---|---|---|---|---|
+| historical/graph_v1 | 29 | 89.7% (52/58) | 100.0% (50/50) | 75.0% (21/28) |
+| historical/plain_flat | 29 | 87.9% (51/58) | 100.0% (46/46) | 71.4% (20/28) |
+| fresh/directed | 130 | 90.8% (236/260) | 100.0% (197/197) | 87.9% (175/199) |
+| fresh/routed_flat | 130 | 92.7% (241/260) | 100.0% (197/197) | 87.9% (175/199) |
+| fresh/plain_flat | 130 | 88.1% (229/260) | 100.0% (187/187) | 81.4% (162/199) |
+
+## 9. Reproducibility, unmeasured approaches and sources
 
 | Cached replay | Result | Query provider calls |
 |---|---|---|
@@ -183,6 +219,9 @@ Sources (SHA-256 hashes are in the accompanying JSON):
 - [results/directed-fresh.json](../results/directed-fresh.json)
 - [results/directed-numeric-audit.json](../results/directed-numeric-audit.json)
 - [results/directed-retrieval-dev.json](../results/directed-retrieval-dev.json)
+- [results/generation-test.json](../results/generation-test.json)
+- [results/generation-test-judge-followup.json](../results/generation-test-judge-followup.json)
+- [results/generation-judge-followup-audit.json](../results/generation-judge-followup-audit.json)
 - [results/generation-dev.json](../results/generation-dev.json)
 - [docs/reviews/baseline-calibration-owner.json](../docs/reviews/baseline-calibration-owner.json)
 - [results/runs/baseline-dev-20261011T164305Z-32a7416f/flat_rag/20261011T164421Z-9611b461/report.json](../results/runs/baseline-dev-20261011T164305Z-32a7416f/flat_rag/20261011T164421Z-9611b461/report.json)

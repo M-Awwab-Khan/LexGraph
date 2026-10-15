@@ -31,3 +31,12 @@ def test_successful_judgment_is_not_replaced_when_candidate_failed(monkeypatch):
     assert actual['judgment']==passed
     assert actual['candidate_judgment']['decision'] is None
     assert actual['output']==original['output']
+
+
+def test_shared_success_filter_ignores_scores_and_requires_all_systems():
+    from scripts.audit_generation_judge_followup import shared_success_ids
+    def row(identity,status,decision,points):
+        return {'id':identity,'output':{'status':status},'judgment':{'decision':decision},'score':{'accuracy':points}}
+    systems={'graph':[row('wrong','ok',{},0),row('failed','error',None,0),row('pending','ok',None,0)],
+             'flat':[row('wrong','ok',{},2),row('failed','ok',{},2),row('pending','ok',{},2)]}
+    assert shared_success_ids(systems)==['wrong']

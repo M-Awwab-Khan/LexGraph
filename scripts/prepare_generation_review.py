@@ -57,6 +57,9 @@ def main():
     immutable_json(batch/'review-render-original.json',{'text':original,'sha256':digest(original)})
     revised=original.replace('# Spec 006 development calibration review','# Spec 006 held-out judgment review',1)
     revised=revised.replace('These are development cases, not held-out results.','These are the frozen historical43 and fresh149 held-out answer comparisons.',1)
+    if manifest.get('kind','').startswith('Conditional'):
+        revised=revised.replace('# Spec 006 held-out judgment review','# Spec 006 held-out judgment review — conditional judge follow-up',1)
+        revised+='\nThis pack includes separate failed-judge follow-ups. Generated answers, support decisions and original pipeline failures are unchanged. Original first-pass reports remain preserved. All previously required review cases remain included, even if a judge failure was resolved.\n'
     appendix=['\n## Verification and gold-judge disagreements\n',
               'These automated disagreements are not established errors. Review actual claims/cited text before deciding. No decisions or scores were changed.']
     appendix += ['- '+d['system']+' / '+d['id']+' / claim '+str(d['claim_index'])+': verifier '+str(d['verifier_supported'])+', candidate gold judge '+str(d['candidate_judge_supported']) for d in disagreements]

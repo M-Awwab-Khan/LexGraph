@@ -1,0 +1,602 @@
+{
+  "kind": "Held-out review preparation; metadata only; no model calls or score changes",
+  "batch": "results/runs/generation-test-20261014T164952Z-9b212981/judge-followup-v1",
+  "review_pack_sha256": "3514adbf5a8bf83a5032f6f94248394c8f485d3027b497aebcf99415fcc8a087",
+  "disagreements": [
+    {
+      "system": "historical/graph_v1",
+      "id": "original/034",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "historical/graph_v1",
+      "id": "original/026",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "historical/plain_flat",
+      "id": "original/026",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/directed",
+      "id": "fresh/006",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/directed",
+      "id": "fresh/006",
+      "claim_index": 2,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/directed",
+      "id": "fresh/129",
+      "claim_index": 2,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/directed",
+      "id": "fresh/066",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/directed",
+      "id": "fresh/064",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/directed",
+      "id": "fresh/100",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/directed",
+      "id": "fresh/054",
+      "claim_index": 1,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/directed",
+      "id": "fresh/078",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/routed_flat",
+      "id": "fresh/094",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/routed_flat",
+      "id": "fresh/044",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/routed_flat",
+      "id": "fresh/129",
+      "claim_index": 2,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/routed_flat",
+      "id": "fresh/004",
+      "claim_index": 1,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/routed_flat",
+      "id": "fresh/100",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/routed_flat",
+      "id": "fresh/104",
+      "claim_index": 2,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/routed_flat",
+      "id": "fresh/103",
+      "claim_index": 2,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/routed_flat",
+      "id": "fresh/034",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/routed_flat",
+      "id": "fresh/012",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/plain_flat",
+      "id": "fresh/094",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/plain_flat",
+      "id": "fresh/026",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/plain_flat",
+      "id": "fresh/004",
+      "claim_index": 1,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/plain_flat",
+      "id": "fresh/040",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/plain_flat",
+      "id": "fresh/138",
+      "claim_index": 1,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/plain_flat",
+      "id": "fresh/050",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/plain_flat",
+      "id": "fresh/072",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    }
+  ],
+  "errors": [
+    {
+      "system": "historical/graph_v1",
+      "id": "original/040",
+      "stage": "pipeline-error",
+      "output_error": {
+        "exception_type": "GoogleAPIError",
+        "status": 504
+      },
+      "judge_error": null,
+      "candidate_judge_error": null
+    },
+    {
+      "system": "historical/graph_v1",
+      "id": "original/044",
+      "stage": "support-error",
+      "output_error": {
+        "exception_type": "GoogleRateLimitError",
+        "status": null
+      },
+      "judge_error": null,
+      "candidate_judge_error": null
+    },
+    {
+      "system": "historical/graph_v1",
+      "id": "original/030",
+      "stage": "support-error",
+      "output_error": {
+        "exception_type": "GoogleAPIError",
+        "status": 504
+      },
+      "judge_error": null,
+      "candidate_judge_error": null
+    },
+    {
+      "system": "historical/graph_v1",
+      "id": "original/049",
+      "stage": "support-error",
+      "output_error": {
+        "exception_type": "GoogleRateLimitError",
+        "status": null
+      },
+      "judge_error": null,
+      "candidate_judge_error": null
+    },
+    {
+      "system": "historical/graph_v1",
+      "id": "original/037",
+      "stage": "support-error",
+      "output_error": {
+        "exception_type": "GoogleAPIError",
+        "status": 504
+      },
+      "judge_error": null,
+      "candidate_judge_error": null
+    },
+    {
+      "system": "historical/graph_v1",
+      "id": "original/042",
+      "stage": "support-error",
+      "output_error": {
+        "exception_type": "GoogleAPIError",
+        "status": 504
+      },
+      "judge_error": null,
+      "candidate_judge_error": null
+    },
+    {
+      "system": "historical/graph_v1",
+      "id": "original/048",
+      "stage": "pipeline-error",
+      "output_error": {
+        "exception_type": "GoogleAPIError",
+        "status": 504
+      },
+      "judge_error": null,
+      "candidate_judge_error": null
+    },
+    {
+      "system": "historical/graph_v1",
+      "id": "original/050",
+      "stage": "pipeline-error",
+      "output_error": {
+        "exception_type": "GoogleAPIError",
+        "status": 504
+      },
+      "judge_error": null,
+      "candidate_judge_error": null
+    },
+    {
+      "system": "historical/plain_flat",
+      "id": "original/005",
+      "stage": "support-error",
+      "output_error": {
+        "exception_type": "GoogleAPIError",
+        "status": 504
+      },
+      "judge_error": null,
+      "candidate_judge_error": null
+    },
+    {
+      "system": "historical/plain_flat",
+      "id": "original/025",
+      "stage": "support-error",
+      "output_error": {
+        "exception_type": "GoogleAPIError",
+        "status": 504
+      },
+      "judge_error": null,
+      "candidate_judge_error": null
+    },
+    {
+      "system": "historical/plain_flat",
+      "id": "original/040",
+      "stage": "support-error",
+      "output_error": {
+        "exception_type": "GoogleAPIError",
+        "status": 504
+      },
+      "judge_error": null,
+      "candidate_judge_error": null
+    },
+    {
+      "system": "historical/plain_flat",
+      "id": "original/041",
+      "stage": "support-error",
+      "output_error": {
+        "exception_type": "GoogleAPIError",
+        "status": 504
+      },
+      "judge_error": null,
+      "candidate_judge_error": null
+    },
+    {
+      "system": "historical/plain_flat",
+      "id": "original/007",
+      "stage": "support-error",
+      "output_error": {
+        "exception_type": "GoogleAPIError",
+        "status": 504
+      },
+      "judge_error": null,
+      "candidate_judge_error": null
+    },
+    {
+      "system": "historical/plain_flat",
+      "id": "original/008",
+      "stage": "pipeline-error",
+      "output_error": {
+        "exception_type": "GoogleAPIError",
+        "status": 504
+      },
+      "judge_error": null,
+      "candidate_judge_error": null
+    },
+    {
+      "system": "historical/plain_flat",
+      "id": "original/032",
+      "stage": "pipeline-error",
+      "output_error": {
+        "exception_type": "GoogleAPIError",
+        "status": 504
+      },
+      "judge_error": null,
+      "candidate_judge_error": null
+    },
+    {
+      "system": "fresh/directed",
+      "id": "fresh/111",
+      "stage": "pipeline-error",
+      "output_error": {
+        "exception_type": "GoogleAPIError",
+        "status": 504
+      },
+      "judge_error": null,
+      "candidate_judge_error": null
+    },
+    {
+      "system": "fresh/directed",
+      "id": "fresh/139",
+      "stage": "passed",
+      "output_error": null,
+      "judge_error": {
+        "exception_type": "GoogleAPIError",
+        "status": 504
+      },
+      "candidate_judge_error": {
+        "exception_type": "GoogleAPIError",
+        "status": 504
+      }
+    },
+    {
+      "system": "fresh/directed",
+      "id": "fresh/043",
+      "stage": "pipeline-error",
+      "output_error": {
+        "exception_type": "GoogleAPIError",
+        "status": 504
+      },
+      "judge_error": null,
+      "candidate_judge_error": null
+    },
+    {
+      "system": "fresh/directed",
+      "id": "fresh/024",
+      "stage": "pipeline-error",
+      "output_error": {
+        "exception_type": "GoogleRateLimitError",
+        "status": null
+      },
+      "judge_error": null,
+      "candidate_judge_error": null
+    },
+    {
+      "system": "fresh/directed",
+      "id": "fresh/080",
+      "stage": "pipeline-error",
+      "output_error": {
+        "exception_type": "GoogleAPIError",
+        "status": 504
+      },
+      "judge_error": null,
+      "candidate_judge_error": null
+    },
+    {
+      "system": "fresh/directed",
+      "id": "fresh/010",
+      "stage": "pipeline-error",
+      "output_error": {
+        "exception_type": "ChatGoogleGenerativeAIError",
+        "status": null
+      },
+      "judge_error": null,
+      "candidate_judge_error": null
+    },
+    {
+      "system": "fresh/directed",
+      "id": "fresh/025",
+      "stage": "pipeline-error",
+      "output_error": {
+        "exception_type": "GoogleRateLimitError",
+        "status": null
+      },
+      "judge_error": null,
+      "candidate_judge_error": null
+    },
+    {
+      "system": "fresh/directed",
+      "id": "fresh/042",
+      "stage": "passed",
+      "output_error": null,
+      "judge_error": {
+        "exception_type": "GoogleRateLimitError",
+        "status": null
+      },
+      "candidate_judge_error": {
+        "exception_type": "GoogleRateLimitError",
+        "status": null
+      }
+    },
+    {
+      "system": "fresh/directed",
+      "id": "fresh/029",
+      "stage": "pipeline-error",
+      "output_error": {
+        "exception_type": "GoogleAPIError",
+        "status": 504
+      },
+      "judge_error": null,
+      "candidate_judge_error": null
+    },
+    {
+      "system": "fresh/directed",
+      "id": "fresh/032",
+      "stage": "support-error",
+      "output_error": {
+        "exception_type": "GoogleAPIError",
+        "status": 504
+      },
+      "judge_error": null,
+      "candidate_judge_error": null
+    },
+    {
+      "system": "fresh/directed",
+      "id": "fresh/004",
+      "stage": "support-error",
+      "output_error": {
+        "exception_type": "GoogleAPIError",
+        "status": 504
+      },
+      "judge_error": null,
+      "candidate_judge_error": null
+    },
+    {
+      "system": "fresh/directed",
+      "id": "fresh/143",
+      "stage": "pipeline-error",
+      "output_error": {
+        "exception_type": "GoogleRateLimitError",
+        "status": null
+      },
+      "judge_error": null,
+      "candidate_judge_error": null
+    },
+    {
+      "system": "fresh/directed",
+      "id": "fresh/112",
+      "stage": "pipeline-error",
+      "output_error": {
+        "exception_type": "GoogleAPIError",
+        "status": 504
+      },
+      "judge_error": null,
+      "candidate_judge_error": null
+    },
+    {
+      "system": "fresh/directed",
+      "id": "fresh/104",
+      "stage": "pipeline-error",
+      "output_error": {
+        "exception_type": "GoogleAPIError",
+        "status": 504
+      },
+      "judge_error": null,
+      "candidate_judge_error": null
+    },
+    {
+      "system": "fresh/directed",
+      "id": "fresh/106",
+      "stage": "pipeline-error",
+      "output_error": {
+        "exception_type": "GoogleAPIError",
+        "status": 504
+      },
+      "judge_error": null,
+      "candidate_judge_error": null
+    },
+    {
+      "system": "fresh/directed",
+      "id": "fresh/103",
+      "stage": "pipeline-error",
+      "output_error": {
+        "exception_type": "GoogleAPIError",
+        "status": 504
+      },
+      "judge_error": null,
+      "candidate_judge_error": null
+    },
+    {
+      "system": "fresh/directed",
+      "id": "fresh/047",
+      "stage": "pipeline-error",
+      "output_error": {
+        "exception_type": "ChatGoogleGenerativeAIError",
+        "status": null
+      },
+      "judge_error": null,
+      "candidate_judge_error": null
+    },
+    {
+      "system": "fresh/routed_flat",
+      "id": "fresh/087",
+      "stage": "pipeline-error",
+      "output_error": {
+        "exception_type": "GoogleAPIError",
+        "status": 504
+      },
+      "judge_error": null,
+      "candidate_judge_error": null
+    },
+    {
+      "system": "fresh/routed_flat",
+      "id": "fresh/025",
+      "stage": "support-error",
+      "output_error": {
+        "exception_type": "GoogleAPIError",
+        "status": 504
+      },
+      "judge_error": null,
+      "candidate_judge_error": null
+    },
+    {
+      "system": "fresh/plain_flat",
+      "id": "fresh/102",
+      "stage": "pipeline-error",
+      "output_error": {
+        "exception_type": "GoogleAPIError",
+        "status": 504
+      },
+      "judge_error": null,
+      "candidate_judge_error": null
+    }
+  ],
+  "usage_audit": {
+    "kind": "Reported response token usage; actual charged totals unknown",
+    "logical_successful_response_tokens": {
+      "generation_input": 3842145,
+      "generation_output": 569636,
+      "support_input": 606347,
+      "support_output": 361953
+    },
+    "unknown_failed_generation_usage": 20,
+    "unknown_failed_support_usage": 13,
+    "note": "Successful cached responses may repeat across logical outputs. Failed RPC token usage is unknown; zero initialization placeholders must not be read as measured usage. Billed cost is unknown."
+  },
+  "human_review_completed": false
+}

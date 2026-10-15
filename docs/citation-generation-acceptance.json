@@ -1,7 +1,7 @@
 {
   "spec": "006-citation-verification",
-  "status": "implementation and calibration approved; held-out execution resumed; human judgment review pending",
-  "recorded_at": "2026-10-14T16:47:45.655697+00:00",
+  "status": "held-out execution and offline audits complete; owner judgment review and two missing directed judgments pending",
+  "recorded_at": "2026-10-15T17:56:44.079494+00:00",
   "implementation_commit": "7101816",
   "configuration_sha256": "923c3f99ceddd647c8b971aebfad4a4ed1cef60f9dc005e21320d5ddc5301420",
   "offline_tests": {
@@ -44,18 +44,61 @@
     "embedding_attempts": 0,
     "logical_sha256": "68cdc5cd5f7608b9012c27de69ab763dae16b371dbdc6ead25978fcf07b3e710"
   },
-  "heldout_generation_attempted": 94,
+  "heldout_generation_attempted": 533,
   "remaining": [
-    "Historical43 two-system and fresh149 three-system answer runs",
-    "Required owner held-out judgment review and final acceptance"
+    "Owner review of the 158-case conditional held-out judgment pack, including 27 verifier/gold-judge disagreements",
+    "Two directed fresh answer judgments remain unavailable after the single follow-up; retain pending until explicitly resolved",
+    "Final Spec 006 acceptance before Spec 007"
   ],
   "limitations": [
     "Same model generates/verifies/judges; correlated mistakes possible",
     "Verifier/judge disagreement retained, no automatic correction",
     "Development metrics do not establish held-out performance",
     "Reviewed edition-point text does not establish current legal force",
-    "LEGAL-UQA remains quarantined; billed cost unknown"
+    "LEGAL-UQA remains quarantined; billed cost unknown",
+    "Provider reliability differs across systems; full-denominator answer scores do not isolate retrieval quality",
+    "Shared-success analysis is post-hoc and conditional on availability, not a primary benchmark",
+    "Failed/interrupted RPC usage and total billed cost remain unknown"
   ],
-  "heldout_generation_attempted_note": "Saved attempts at resume, not final run total; includes recorded provider failures.",
-  "heldout_batch": "results/runs/generation-test-20261014T164952Z-9b212981"
+  "heldout_generation_attempted_note": "All fixed first-pass attempts complete; 33 pipeline failures retained.",
+  "heldout_batch": "results/runs/generation-test-20261014T164952Z-9b212981",
+  "heldout": {
+    "batch": "results/runs/generation-test-20261014T164952Z-9b212981",
+    "pipeline_failures": 33,
+    "pending_released_judgments_first_pass": 23,
+    "tables_match_development": true,
+    "prior_benchmark_sources_unchanged": 14,
+    "owner_review_completed": false
+  },
+  "heldout_replay": {
+    "full_pipelines": 477,
+    "generation_support_only": 23,
+    "preserved_unreplayed_failures": 33,
+    "all_five_report_hashes_match": true,
+    "model_calls": 0,
+    "embedding_calls": 0
+  },
+  "conditional_judge_followup": {
+    "batch": "results/runs/generation-test-20261014T164952Z-9b212981/judge-followup-v1",
+    "model_attempts": 26,
+    "changed_judgment_cases": 25,
+    "answers_unchanged": 533,
+    "pending_released_judgments": 2,
+    "pending_cases": [
+      "fresh/directed/fresh/042",
+      "fresh/directed/fresh/139"
+    ],
+    "pipeline_failures_unchanged": 33,
+    "review_pack": "results/runs/generation-test-20261014T164952Z-9b212981/judge-followup-v1/owner-review.md",
+    "review_pack_sha256": "3514adbf5a8bf83a5032f6f94248394c8f485d3027b497aebcf99415fcc8a087",
+    "review_cases": 158,
+    "verifier_judge_disagreements": 27,
+    "owner_review_completed": false
+  },
+  "additional_offline_checks": {
+    "focused_generation_and_audit_tests_passed": 39,
+    "runtime_seconds": 0.21,
+    "conditional_scores_recomputed": true,
+    "conditional_score_audit": "results/generation-judge-followup-audit.json"
+  }
 }

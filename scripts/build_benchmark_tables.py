@@ -28,6 +28,7 @@ def main():
     calibration=read('results/directed-retrieval-dev.json')
     generation_test=read('results/generation-test.json') if (ROOT/'results/generation-test.json').exists() else None
     generation_followup=read('results/generation-test-judge-followup.json') if (ROOT/'results/generation-test-judge-followup.json').exists() else None
+    generation_followup_audit=read('results/generation-judge-followup-audit.json') if (ROOT/'results/generation-judge-followup-audit.json').exists() else None
     generation_test_approved=(ROOT/'docs/reviews/generation-heldout-owner.json').exists()
     generation_approved=(ROOT/'docs/reviews/generation-calibration-owner.json').exists()
     generation=read('results/generation-dev.json') if (ROOT/'results/generation-dev.json').exists() else None
@@ -111,6 +112,12 @@ def main():
                'One sequential follow-up attempt was allowed only for failed judge requests. This is a conditional completion of judgments, not a new independent benchmark or a generation retry. All original answers and pipeline failures remain unchanged; the first-run reports above retain their pending judgments. New decisions require owner review. Provider reliability differs across runs, so these rows do not isolate retrieval quality.', '']
         text+=table(['Panel/approach','Cases','Released accuracy','Candidate accuracy','Cited-claim support','Citation completeness','Evidence recall','Pipeline failures','Pending answer judgments'],
                     [[name,v['aggregate']['attempted'],value(v['aggregate']['accuracy']),value(v['candidate_aggregate']['accuracy']),value(v['aggregate']['support_precision']),value(v['aggregate']['citation_completeness']),value(v['aggregate']['retrieval_recall']),v['aggregate']['failures'],v['aggregate']['accuracy'].get('pending',0)] for name,v in generation_followup['systems'].items()])
+    if generation_followup_audit:
+        text+=['### Post-hoc shared-success diagnostic — conditional, not primary','',
+               'Restrict each panel to the same cases where every compared system completed its answer pipeline and has a released-answer judgment. Selection uses availability only, never accuracy. This excludes 19 fresh cases and 14 historical cases, including provider failures and pending judgments. It is an exploratory reliability diagnostic chosen after observing provider faults, not a replacement for the complete fixed-denominator benchmark. It cannot establish statistical superiority or remove same-model judging bias.', '']
+        text+=table(['Panel/approach','Shared cases','Answer accuracy','Cited-claim support','Citation completeness'],
+                    [[name,panel['included_cases'],value(metrics['accuracy']),value(metrics['support_precision']),value(metrics['citation_completeness'])]
+                     for panel in generation_followup_audit['shared_success_diagnostic'].values() for name,metrics in panel['systems'].items()])
     text+=[f"## {9 if generation_test else (8 if generation else 7)}. Reproducibility, unmeasured approaches and sources",'']
     replay_rows=[]
     for name,live in [('retrieval-replay',original),('expanded-retrieval-replay',expanded),('directed-fresh-replay',fresh)]:
@@ -133,6 +140,7 @@ def main():
             'generation_development_owner_approved':generation_approved,
             'generation_heldout':generation_test['systems'] if generation_test else None,
             'generation_heldout_conditional_judge_followup':generation_followup['systems'] if generation_followup else None,
+            'generation_heldout_shared_success_diagnostic':generation_followup_audit['shared_success_diagnostic'] if generation_followup_audit else None,
             'generation_heldout_owner_reviewed':generation_test_approved,
             'limitations':['Different panels/corpora/metrics must not be pooled or compared as a single trend','Answer accuracy is normalized judge points; retrieval recall is evidence coverage','First-run failures remain primary; retries and numeric audit are explicitly conditional','LEGAL-UQA remains unscored; any new graph-generated answer runs and their review status are separate from retrieval panels']}
     (ROOT/'docs/benchmark-comparison.md').write_text('\n'.join(text)+'\n')

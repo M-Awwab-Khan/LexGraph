@@ -32,6 +32,16 @@ def followup(question, original, model, registry, system):
     return record
 
 
+def render_followup_review(target, original_batch, reports, records, cases):
+    # Review every originally required case even if its failed judge is now fixed.
+    selected=deepcopy(reports)
+    for name,report in selected.items():
+        previous=json.loads((original_batch/name/'report.json').read_text())
+        report['human_review_required']=sorted(set(report['human_review_required'])|set(previous['human_review_required']))
+    review_pack(target,selected,records,cases)
+    return {name:r['human_review_required'] for name,r in selected.items()}
+
+
 def main():
     parser=argparse.ArgumentParser();parser.add_argument('--batch',type=Path,required=True);args=parser.parse_args()
     batch=args.batch.resolve()
@@ -80,14 +90,15 @@ def main():
             if json.loads(report_path.read_text())!=report:raise ValueError('Immutable follow-up report changed')
         else:immutable_json(report_path,report)
         reports[name]=report;records_by_system[name]=records;cases_by_panel[panel_name]=cases
-    review_pack(target,reports,records_by_system,cases_by_panel)
+    required_review=render_followup_review(target,batch,reports,records_by_system,cases_by_panel)
     template={**manifest,'calibration_batch':str(target.relative_to(ROOT)),'status':'pending owner review','reviewer':None,'reviewed_at':None,'approval_text':None,
-              'review_pack_sha256':digest((target/'owner-review.md').read_text()),
+              'review_pack_sha256':digest((target/'owner-review.md').read_text()),'required_review_case_ids':required_review,
               'report_sha256':{str((target/name/'report.json').relative_to(ROOT)):r['logical_sha256'] for name,r in reports.items()}}
     (target/'review-template.json').write_text(json.dumps(template,indent=2)+'\n')
     result={'kind':manifest['kind'],'batch':str(target.relative_to(ROOT)),'original_batch':str(batch.relative_to(ROOT)),
             'configuration_sha256':freeze['configuration_sha256'],'systems':reports,'changed_judgment_cases':changed,
-            'this_execution_model_attempts':model.provider_attempts,'this_execution_embedding_attempts':0,'answers_unchanged':True,'human_review_completed':False}
+            'this_execution_model_attempts':model.provider_attempts,'this_execution_embedding_attempts':0,'answers_unchanged':True,'human_review_completed':False,
+            'required_review_case_ids':required_review}
     (target/'execution-summary.json').write_text(json.dumps(result,indent=2)+'\n')
     (ROOT/'results/generation-test-judge-followup.json').write_text(json.dumps(result,indent=2)+'\n')
     print(json.dumps({'followup_batch':result['batch'],'new_model_attempts':model.provider_attempts,'changed_judgment_cases':len(changed)}),flush=True)
