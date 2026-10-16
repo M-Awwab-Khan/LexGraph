@@ -12,6 +12,7 @@
     "results/generation-test-judge-followup.json": "2f996d9cac1c17700534b8e3042e58031ca46efb5597a318695d25f1e6fa0880",
     "results/generation-judge-followup-audit.json": "7015b23246feca760c0965607ac8cc77054295d57642f8a50b21560102dd94ce",
     "results/generation-test-judge-followup-v2.json": "211dbcd1b6f991da9a689aaa072b41822d74cae680ea53c4d3d734da1e8975c5",
+    "docs/reviews/generation-heldout-v2-owner.json": "34d548a17d5084dd02a1380e13f999c64e0969c83cfc3feada496f3a4ef69db4",
     "results/generation-dev.json": "c92e52a9ca240ce5157d970e2b40eb977707395dec2dc3eec3b57f6156805d1e",
     "docs/reviews/baseline-calibration-owner.json": "84d41d6e8314af057c0db07c63c16665cf034c04db2934512d0b052dc9ef986c",
     "results/runs/baseline-dev-20261011T164305Z-32a7416f/flat_rag/20261011T164421Z-9611b461/report.json": "6ad877394d57594b15b114b36f1fcd33c079207e82b2f1da9f1e3b64a43cd618",
@@ -41342,6 +41343,7 @@
       "logical_sha256": "c2657211570ea2ebf531a1f0b6fc1456fb8780f16851b15cc17457ddc458ca5a"
     }
   },
+  "generation_heldout_v2_owner_reviewed": true,
   "generation_heldout_owner_reviewed": true,
   "limitations": [
     "Different panels/corpora/metrics must not be pooled or compared as a single trend",

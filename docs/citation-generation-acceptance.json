@@ -1,6 +1,6 @@
 {
   "spec": "006-citation-verification",
-  "status": "available held-out judgments owner approved; all model judgments complete; two new retry judgments await supplemental review",
+  "status": "accepted with measured limitations",
   "recorded_at": "2026-10-16T16:08:59.657524+00:00",
   "implementation_commit": "7101816",
   "configuration_sha256": "923c3f99ceddd647c8b971aebfad4a4ed1cef60f9dc005e21320d5ddc5301420",
@@ -45,10 +45,7 @@
     "logical_sha256": "68cdc5cd5f7608b9012c27de69ab763dae16b371dbdc6ead25978fcf07b3e710"
   },
   "heldout_generation_attempted": 533,
-  "remaining": [
-    "Owner supplemental review of two new v2 judgments (fresh/042 and fresh/139); earlier 158-case approval remains valid",
-    "Record final Spec 006 acceptance before starting Spec 007"
-  ],
+  "remaining": [],
   "limitations": [
     "Same model generates/verifies/judges; correlated mistakes possible",
     "Verifier/judge disagreement retained, no automatic correction",
@@ -109,12 +106,15 @@
     "answers_unchanged": 533,
     "pending_model_judgments": 0,
     "pipeline_failures_unchanged": 33,
-    "owner_review_completed": false,
+    "owner_review_completed": true,
     "review_pack": "results/runs/generation-test-20261014T164952Z-9b212981/judge-followup-v1/judge-followup-v2/owner-review.md",
     "review_pack_sha256": "50fa51303515810104a373230a2316bd7e137f48836ce9f09d5676c447daec73",
     "required_review_cases": [
       "fresh/directed/fresh/042",
       "fresh/directed/fresh/139"
-    ]
-  }
+    ],
+    "approval_record": "docs/reviews/generation-heldout-v2-owner.json"
+  },
+  "accepted_at": "2026-10-16T16:22:16.746091+00:00",
+  "final_metrics_source": "results/generation-test-judge-followup-v2.json"
 }

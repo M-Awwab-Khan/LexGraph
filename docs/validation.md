@@ -268,3 +268,5 @@ A separate conditional follow-up made 26 sequential judge requests for 25 cases,
 ## Spec 006 final judge retries (2026-10-16)
 
 Owner approved the 158-case available-judgment pack; exact pack/report hashes validated before recording approval. Two separately authorized sequential judge calls completed fresh/042 and fresh/139. Generated answers, support decisions and all 33 pipeline failures remain unchanged; original first-pass and v1 reports are preserved. Delta review includes only the two new judgments. Targeted follow-up/review/replay tests: 8 passed in 0.36s, including a regression preventing previously approved cases from being requested again. Frozen model/generation/verifier code remains unchanged. Supplemental owner review remains pending.
+
+Spec 006 accepted on 2026-10-16 after explicit owner approval of the two supplemental judgments (docs/reviews/generation-heldout-v2-owner.json). All review gates are satisfied. Historical first-pass/v1 pending records remain immutable; final conditional v2 has no missing judgments. All 33 pipeline failures and measured limitations remain. Proceed to Spec 007.

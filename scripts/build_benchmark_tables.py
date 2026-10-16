@@ -30,6 +30,7 @@ def main():
     generation_followup=read('results/generation-test-judge-followup.json') if (ROOT/'results/generation-test-judge-followup.json').exists() else None
     generation_followup_audit=read('results/generation-judge-followup-audit.json') if (ROOT/'results/generation-judge-followup-audit.json').exists() else None
     generation_v2=read('results/generation-test-judge-followup-v2.json') if (ROOT/'results/generation-test-judge-followup-v2.json').exists() else None
+    generation_v2_approved=read('docs/reviews/generation-heldout-v2-owner.json') if (ROOT/'docs/reviews/generation-heldout-v2-owner.json').exists() else None
     generation_test_approved=(ROOT/'docs/reviews/generation-heldout-owner.json').exists()
     generation_approved=(ROOT/'docs/reviews/generation-calibration-owner.json').exists()
     generation=read('results/generation-dev.json') if (ROOT/'results/generation-dev.json').exists() else None
@@ -120,8 +121,8 @@ def main():
                     [[name,panel['included_cases'],value(metrics['accuracy']),value(metrics['support_precision']),value(metrics['citation_completeness'])]
                      for panel in generation_followup_audit['shared_success_diagnostic'].values() for name,metrics in panel['systems'].items()])
     if generation_v2:
-        text+=['### Two remaining judge retries — supplemental owner review pending','',
-               'The owner approved the available judgments in the preceding pack and authorized retrying the two unavailable directed judgments. Two sequential requests completed them. No answer, support decision, retrieval result, successful judgment or pipeline failure was changed. These are separate conditional scores; the two new judgments require their own review. The preceding shared-success diagnostic remains the original 130-case analysis.', '']
+        text+=['### Two remaining judge retries — '+('owner reviewed' if generation_v2_approved else 'supplemental owner review pending'),'',
+               'The owner approved the available judgments in the preceding pack and authorized retrying the two unavailable directed judgments. Two sequential requests completed them. No answer, support decision, retrieval result, successful judgment or pipeline failure was changed. These are separate conditional scores; supplemental review status is recorded separately. The preceding shared-success diagnostic remains the original 130-case analysis.', '']
         text+=table(['Panel/approach','Cases','Released accuracy','Cited-claim support','Citation completeness','Pipeline failures','Missing model judgments'],
                     [[name,v['aggregate']['attempted'],value(v['aggregate']['accuracy']),value(v['aggregate']['support_precision']),value(v['aggregate']['citation_completeness']),v['aggregate']['failures'],v['aggregate']['accuracy'].get('pending',0)] for name,v in generation_v2['systems'].items()])
     text+=[f"## {9 if generation_test else (8 if generation else 7)}. Reproducibility, unmeasured approaches and sources",'']
@@ -148,6 +149,7 @@ def main():
             'generation_heldout_conditional_judge_followup':generation_followup['systems'] if generation_followup else None,
             'generation_heldout_shared_success_diagnostic':generation_followup_audit['shared_success_diagnostic'] if generation_followup_audit else None,
             'generation_heldout_conditional_judge_followup_v2':generation_v2['systems'] if generation_v2 else None,
+            'generation_heldout_v2_owner_reviewed':bool(generation_v2_approved),
             'generation_heldout_owner_reviewed':generation_test_approved,
             'limitations':['Different panels/corpora/metrics must not be pooled or compared as a single trend','Answer accuracy is normalized judge points; retrieval recall is evidence coverage','First-run failures remain primary; retries and numeric audit are explicitly conditional','LEGAL-UQA remains unscored; any new graph-generated answer runs and their review status are separate from retrieval panels']}
     (ROOT/'docs/benchmark-comparison.md').write_text('\n'.join(text)+'\n')

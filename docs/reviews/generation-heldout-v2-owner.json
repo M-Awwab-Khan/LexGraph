@@ -1,0 +1,221 @@
+{
+  "split": "test",
+  "configuration_sha256": "923c3f99ceddd647c8b971aebfad4a4ed1cef60f9dc005e21320d5ddc5301420",
+  "kind": "Conditional failed-judge follow-up; original answers and pipeline failures unchanged",
+  "calibration_batch": "results/runs/generation-test-20261014T164952Z-9b212981/judge-followup-v1/judge-followup-v2",
+  "status": "approved",
+  "reviewer": "Awwab (project owner)",
+  "reviewed_at": "2026-10-16T16:22:16.746091+00:00",
+  "approval_text": "yes reviewed lgtm",
+  "review_pack_sha256": "50fa51303515810104a373230a2316bd7e137f48836ce9f09d5676c447daec73",
+  "required_review_case_ids": {
+    "historical/graph_v1": [],
+    "historical/plain_flat": [],
+    "fresh/directed": [
+      "fresh/042",
+      "fresh/139"
+    ],
+    "fresh/routed_flat": [],
+    "fresh/plain_flat": []
+  },
+  "report_sha256": {
+    "results/runs/generation-test-20261014T164952Z-9b212981/judge-followup-v1/judge-followup-v2/historical/graph_v1/report.json": "a64016dbf1b80f919eebdfef7f6f10645c2a25e014c9cac07c83c0ac9d07ec83",
+    "results/runs/generation-test-20261014T164952Z-9b212981/judge-followup-v1/judge-followup-v2/historical/plain_flat/report.json": "57130b155032b5070f086f2d18bde8bbabe0b83b8609fe0dc92699ca486f872b",
+    "results/runs/generation-test-20261014T164952Z-9b212981/judge-followup-v1/judge-followup-v2/fresh/directed/report.json": "a959213cb6c2e7ef4072dda29da46f3bdd380afe9c587442a33fc8ca82ca089b",
+    "results/runs/generation-test-20261014T164952Z-9b212981/judge-followup-v1/judge-followup-v2/fresh/routed_flat/report.json": "771eeb348563fcfbce5558312f40b8253df66a1d75198b8898bea6f3f4c3fb04",
+    "results/runs/generation-test-20261014T164952Z-9b212981/judge-followup-v1/judge-followup-v2/fresh/plain_flat/report.json": "c2657211570ea2ebf531a1f0b6fc1456fb8780f16851b15cc17457ddc458ca5a"
+  },
+  "heldout_disagreements": [
+    {
+      "system": "historical/graph_v1",
+      "id": "original/034",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "historical/graph_v1",
+      "id": "original/026",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "historical/plain_flat",
+      "id": "original/026",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/directed",
+      "id": "fresh/006",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/directed",
+      "id": "fresh/006",
+      "claim_index": 2,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/directed",
+      "id": "fresh/129",
+      "claim_index": 2,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/directed",
+      "id": "fresh/066",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/directed",
+      "id": "fresh/064",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/directed",
+      "id": "fresh/100",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/directed",
+      "id": "fresh/054",
+      "claim_index": 1,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/directed",
+      "id": "fresh/078",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/routed_flat",
+      "id": "fresh/094",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/routed_flat",
+      "id": "fresh/044",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/routed_flat",
+      "id": "fresh/129",
+      "claim_index": 2,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/routed_flat",
+      "id": "fresh/004",
+      "claim_index": 1,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/routed_flat",
+      "id": "fresh/100",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/routed_flat",
+      "id": "fresh/104",
+      "claim_index": 2,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/routed_flat",
+      "id": "fresh/103",
+      "claim_index": 2,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/routed_flat",
+      "id": "fresh/034",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/routed_flat",
+      "id": "fresh/012",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/plain_flat",
+      "id": "fresh/094",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/plain_flat",
+      "id": "fresh/026",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/plain_flat",
+      "id": "fresh/004",
+      "claim_index": 1,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/plain_flat",
+      "id": "fresh/040",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/plain_flat",
+      "id": "fresh/138",
+      "claim_index": 1,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/plain_flat",
+      "id": "fresh/050",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    },
+    {
+      "system": "fresh/plain_flat",
+      "id": "fresh/072",
+      "claim_index": 0,
+      "verifier_supported": false,
+      "candidate_judge_supported": true
+    }
+  ],
+  "reviewed_batch": "results/runs/generation-test-20261014T164952Z-9b212981/judge-followup-v1/judge-followup-v2",
+  "approval_origin": "Owner explicitly approved the two new judgments fresh/042 and fresh/139 in the supplemental pack."
+}

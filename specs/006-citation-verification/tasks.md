@@ -14,5 +14,5 @@
 - [x] Prepare hash-bound 158-case owner review pack with all disagreements/follow-ups.
 - [x] Obtain owner review of the available held-out judgments (158-case pack).
 - [x] Resolve the two unavailable directed judgments with separately authorized sequential retries.
-- [ ] Obtain supplemental review of the two new judgments; do not repeat the earlier 158-case review.
-- [ ] Record final acceptance and remaining limitations before Spec 007.
+- [x] Obtain supplemental review of the two new judgments; do not repeat the earlier 158-case review.
+- [x] Record final acceptance and remaining limitations before Spec 007.

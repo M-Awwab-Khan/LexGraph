@@ -198,9 +198,9 @@ Restrict each panel to the same cases where every compared system completed its 
 | fresh/routed_flat | 130 | 92.7% (241/260) | 100.0% (197/197) | 87.9% (175/199) |
 | fresh/plain_flat | 130 | 88.1% (229/260) | 100.0% (187/187) | 81.4% (162/199) |
 
-### Two remaining judge retries — supplemental owner review pending
+### Two remaining judge retries — owner reviewed
 
-The owner approved the available judgments in the preceding pack and authorized retrying the two unavailable directed judgments. Two sequential requests completed them. No answer, support decision, retrieval result, successful judgment or pipeline failure was changed. These are separate conditional scores; the two new judgments require their own review. The preceding shared-success diagnostic remains the original 130-case analysis.
+The owner approved the available judgments in the preceding pack and authorized retrying the two unavailable directed judgments. Two sequential requests completed them. No answer, support decision, retrieval result, successful judgment or pipeline failure was changed. These are separate conditional scores; supplemental review status is recorded separately. The preceding shared-success diagnostic remains the original 130-case analysis.
 
 | Panel/approach | Cases | Released accuracy | Cited-claim support | Citation completeness | Pipeline failures | Missing model judgments |
 |---|---|---|---|---|---|---|
@@ -235,6 +235,7 @@ Sources (SHA-256 hashes are in the accompanying JSON):
 - [results/generation-test-judge-followup.json](../results/generation-test-judge-followup.json)
 - [results/generation-judge-followup-audit.json](../results/generation-judge-followup-audit.json)
 - [results/generation-test-judge-followup-v2.json](../results/generation-test-judge-followup-v2.json)
+- [docs/reviews/generation-heldout-v2-owner.json](../docs/reviews/generation-heldout-v2-owner.json)
 - [results/generation-dev.json](../results/generation-dev.json)
 - [docs/reviews/baseline-calibration-owner.json](../docs/reviews/baseline-calibration-owner.json)
 - [results/runs/baseline-dev-20261011T164305Z-32a7416f/flat_rag/20261011T164421Z-9611b461/report.json](../results/runs/baseline-dev-20261011T164305Z-32a7416f/flat_rag/20261011T164421Z-9611b461/report.json)
