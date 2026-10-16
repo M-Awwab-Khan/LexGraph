@@ -12,6 +12,7 @@
 - [x] Complete a separate single-attempt failed-judge follow-up; preserve original answers.
 - [x] Verify five-report zero-call replay, conditional score recomputation and benchmark update.
 - [x] Prepare hash-bound 158-case owner review pack with all disagreements/follow-ups.
-- [ ] Obtain required owner held-out judgment review.
-- [ ] Explicitly resolve or retain pending the two unavailable directed judgments; no silent retries.
+- [x] Obtain owner review of the available held-out judgments (158-case pack).
+- [x] Resolve the two unavailable directed judgments with separately authorized sequential retries.
+- [ ] Obtain supplemental review of the two new judgments; do not repeat the earlier 158-case review.
 - [ ] Record final acceptance and remaining limitations before Spec 007.

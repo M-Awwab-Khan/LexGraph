@@ -32,10 +32,13 @@ def followup(question, original, model, registry, system):
     return record
 
 
-def render_followup_review(target, original_batch, reports, records, cases):
+def render_followup_review(target, original_batch, reports, records, cases, new_cases=None):
     # Review every originally required case even if its failed judge is now fixed.
     selected=deepcopy(reports)
     for name,report in selected.items():
+        if new_cases is not None:
+            report['human_review_required']=[c['id'] for c in new_cases if c['system']==name]
+            continue
         previous=json.loads((original_batch/name/'report.json').read_text())
         report['human_review_required']=sorted(set(report['human_review_required'])|set(previous['human_review_required']))
     review_pack(target,selected,records,cases)
@@ -43,7 +46,9 @@ def render_followup_review(target, original_batch, reports, records, cases):
 
 
 def main():
-    parser=argparse.ArgumentParser();parser.add_argument('--batch',type=Path,required=True);args=parser.parse_args()
+    parser=argparse.ArgumentParser();parser.add_argument('--batch',type=Path,required=True)
+    parser.add_argument('--name',default='judge-followup-v1');parser.add_argument('--output',type=Path)
+    parser.add_argument('--review-new-only',action='store_true');args=parser.parse_args()
     batch=args.batch.resolve()
     if not batch.is_relative_to((ROOT/'results/runs').resolve()):raise ValueError('Local batch required')
     original_summary=json.loads((batch/'execution-summary.json').read_text())
@@ -52,7 +57,23 @@ def main():
     check_calibration(json.loads((ROOT/'docs/reviews/generation-calibration-owner.json').read_text()),freeze['configuration_sha256'])
     base=chat_model()
     if base.config!=freeze['model']:raise ValueError('Frozen model changed')
-    target=batch/'judge-followup-v1';target.mkdir(exist_ok=True)
+    if Path(args.name).name!=args.name or args.name in ('.','..'):raise ValueError('Simple follow-up directory name required')
+    output=(args.output or ROOT/'results/generation-test-judge-followup.json').resolve()
+    if not output.is_relative_to((ROOT/'results').resolve()):raise ValueError('Summary must stay under results/')
+    target=batch/args.name
+    approval_path=ROOT/'docs/reviews/generation-heldout-owner.json'
+    if approval_path.exists():
+        approval=json.loads(approval_path.read_text())
+        if approval.get('reviewed_batch')==str(target.relative_to(ROOT)):raise ValueError('Preserve owner-approved follow-up pack')
+    if args.review_new_only:
+        if not approval_path.exists() or approval.get('status')!='approved' or approval.get('reviewed_batch')!=str(batch.relative_to(ROOT)):
+            raise ValueError('Prior batch must have owner approval before delta-only review')
+        if digest((batch/'owner-review.md').read_text())!=approval['review_pack_sha256']:raise ValueError('Approved pack changed')
+        for name,sha in approval['report_sha256'].items():
+            if json.loads((ROOT/name).read_text())['logical_sha256']!=sha:raise ValueError('Approved report changed')
+    if output.exists() and json.loads(output.read_text())['batch']!=str(target.relative_to(ROOT)):
+        raise ValueError('Use a separate summary for a new follow-up')
+    target.mkdir(exist_ok=True)
     manifest={'split':'test','configuration_sha256':freeze['configuration_sha256'],
               'kind':'Conditional failed-judge follow-up; original answers and pipeline failures unchanged'}
     if not (target/'batch.json').exists():immutable_json(target/'batch.json',manifest)
@@ -90,7 +111,7 @@ def main():
             if json.loads(report_path.read_text())!=report:raise ValueError('Immutable follow-up report changed')
         else:immutable_json(report_path,report)
         reports[name]=report;records_by_system[name]=records;cases_by_panel[panel_name]=cases
-    required_review=render_followup_review(target,batch,reports,records_by_system,cases_by_panel)
+    required_review=render_followup_review(target,batch,reports,records_by_system,cases_by_panel,changed if args.review_new_only else None)
     template={**manifest,'calibration_batch':str(target.relative_to(ROOT)),'status':'pending owner review','reviewer':None,'reviewed_at':None,'approval_text':None,
               'review_pack_sha256':digest((target/'owner-review.md').read_text()),'required_review_case_ids':required_review,
               'report_sha256':{str((target/name/'report.json').relative_to(ROOT)):r['logical_sha256'] for name,r in reports.items()}}
@@ -100,7 +121,7 @@ def main():
             'this_execution_model_attempts':model.provider_attempts,'this_execution_embedding_attempts':0,'answers_unchanged':True,'human_review_completed':False,
             'required_review_case_ids':required_review}
     (target/'execution-summary.json').write_text(json.dumps(result,indent=2)+'\n')
-    (ROOT/'results/generation-test-judge-followup.json').write_text(json.dumps(result,indent=2)+'\n')
+    output.write_text(json.dumps(result,indent=2)+'\n')
     print(json.dumps({'followup_batch':result['batch'],'new_model_attempts':model.provider_attempts,'changed_judgment_cases':len(changed)}),flush=True)
 
 

@@ -162,7 +162,7 @@ These are 35 development outputs over 14 approved dev questions across five syst
 | expanded/routed_flat | 7 | 100.0% (14/14) | 100.0% (14/14) | 100.0% (14/14) | 93.3% (14/15) | 1 | 0 |
 | expanded/plain_flat | 7 | 85.7% (12/14) | 85.7% (12/14) | 100.0% (12/12) | 80.0% (12/15) | 0 | 0 |
 
-## 8. Spec 006 held-out generation — human judgment review pending
+## 8. Spec 006 held-out generation — owner reviewed
 
 Historical43 graph v1/plain flat and fresh149 directed/routed/plain flat use the same frozen generation/verifier flow within their respective panels. These new answer runs are separate from the original flat RAG baseline and retrieval-only panels. Candidate metrics expose verifier filtering effects. Raw first-run scores remain unchanged by subsequent review.
 
@@ -198,6 +198,18 @@ Restrict each panel to the same cases where every compared system completed its 
 | fresh/routed_flat | 130 | 92.7% (241/260) | 100.0% (197/197) | 87.9% (175/199) |
 | fresh/plain_flat | 130 | 88.1% (229/260) | 100.0% (187/187) | 81.4% (162/199) |
 
+### Two remaining judge retries — supplemental owner review pending
+
+The owner approved the available judgments in the preceding pack and authorized retrying the two unavailable directed judgments. Two sequential requests completed them. No answer, support decision, retrieval result, successful judgment or pipeline failure was changed. These are separate conditional scores; the two new judgments require their own review. The preceding shared-success diagnostic remains the original 130-case analysis.
+
+| Panel/approach | Cases | Released accuracy | Cited-claim support | Citation completeness | Pipeline failures | Missing model judgments |
+|---|---|---|---|---|---|---|
+| historical/graph_v1 | 43 | 69.8% (60/86) | 100.0% (59/59) | 59.5% (25/42) | 8 | 0 |
+| historical/plain_flat | 43 | 75.6% (65/86) | 100.0% (62/62) | 61.9% (26/42) | 7 | 0 |
+| fresh/directed | 149 | 81.5% (243/298) | 100.0% (206/206) | 78.3% (184/235) | 15 | 0 |
+| fresh/routed_flat | 149 | 90.6% (270/298) | 100.0% (230/230) | 87.2% (205/235) | 2 | 0 |
+| fresh/plain_flat | 149 | 85.6% (255/298) | 100.0% (209/209) | 77.4% (182/235) | 1 | 0 |
+
 ## 9. Reproducibility, unmeasured approaches and sources
 
 | Cached replay | Result | Query provider calls |
@@ -222,6 +234,7 @@ Sources (SHA-256 hashes are in the accompanying JSON):
 - [results/generation-test.json](../results/generation-test.json)
 - [results/generation-test-judge-followup.json](../results/generation-test-judge-followup.json)
 - [results/generation-judge-followup-audit.json](../results/generation-judge-followup-audit.json)
+- [results/generation-test-judge-followup-v2.json](../results/generation-test-judge-followup-v2.json)
 - [results/generation-dev.json](../results/generation-dev.json)
 - [docs/reviews/baseline-calibration-owner.json](../docs/reviews/baseline-calibration-owner.json)
 - [results/runs/baseline-dev-20261011T164305Z-32a7416f/flat_rag/20261011T164421Z-9611b461/report.json](../results/runs/baseline-dev-20261011T164305Z-32a7416f/flat_rag/20261011T164421Z-9611b461/report.json)

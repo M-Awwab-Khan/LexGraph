@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Verify conditional judge scores and report a post-hoc shared-success diagnostic."""
 import json
+import argparse
 from pathlib import Path
 import sys
 from types import SimpleNamespace
@@ -18,7 +19,10 @@ def shared_success_ids(records):
 
 
 def main():
-    summary=json.loads((ROOT/'results/generation-test-judge-followup.json').read_text())
+    parser=argparse.ArgumentParser();parser.add_argument('--summary',type=Path,default=ROOT/'results/generation-test-judge-followup.json')
+    parser.add_argument('--output',type=Path,default=ROOT/'results/generation-judge-followup-audit.json');args=parser.parse_args()
+    if not args.summary.resolve().is_relative_to((ROOT/'results').resolve()) or not args.output.resolve().is_relative_to((ROOT/'results').resolve()):raise ValueError('Local results paths required')
+    summary=json.loads(args.summary.read_text())
     batch=ROOT/summary['batch'];base=ROOT/summary['original_batch'];panels={};by_panel={};verified=0;changed=0
     for name,report in summary['systems'].items():
         panel_name=name.split('/')[0]
@@ -56,9 +60,9 @@ def main():
     result={'kind':'Offline audit of separate judge follow-up; original scores and all generated answers preserved',
         'batch':summary['batch'],'verified_unchanged_answers':verified,'changed_judgment_cases':changed,
         'all_conditional_scores_and_reports_recomputed':True,'model_calls':0,'embedding_calls':0,
-        'conditional_summary_sha256':digest((ROOT/'results/generation-test-judge-followup.json').read_text()),
+        'conditional_summary_sha256':digest(args.summary.read_text()),
         'shared_success_diagnostic':diagnostic,'human_review_completed':False}
-    (ROOT/'results/generation-judge-followup-audit.json').write_text(json.dumps(result,indent=2)+'\n')
+    args.output.write_text(json.dumps(result,indent=2)+'\n')
     print(json.dumps({'verified_unchanged_answers':verified,'changed_judgment_cases':changed,
         'shared_success':{p:{'cases':v['included_cases'],'accuracy':{n:r['accuracy'] for n,r in v['systems'].items()}} for p,v in diagnostic.items()},'new_model_calls':0}))
 

@@ -1,7 +1,7 @@
 # Feature Specification: Citation-constrained generation and verifier
 
 **Branch:** 006-citation-verification | **Created:** 2026-10-14
-**Status:** Held-out 533 attempts and exact cache replay complete. Conditional judge follow-up complete; owner review and two missing directed judgments remain pending. Spec 007 not started.
+**Status:** Owner approved the available held-out judgments. All model judgments are now complete after two authorized retries; only supplemental review of those two new judgments remains before final acceptance.
 **Input:** Owner: “yes go ahead with spec 6”; accepted Specs 001–005 and approved gold.
 
 ## User scenarios and testing

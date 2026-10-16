@@ -18,7 +18,11 @@ def main():
     if not batch.is_relative_to((ROOT/'results/runs').resolve()):raise ValueError('Local run batch required')
     manifest=json.loads((batch/'batch.json').read_text())
     if manifest['split']!='test':raise ValueError('Do not alter approved development review packs')
-    if (ROOT/'docs/reviews/generation-heldout-owner.json').exists():raise ValueError('Preserve already reviewed held-out pack')
+    approval_path=ROOT/'docs/reviews/generation-heldout-owner.json'
+    if approval_path.exists():
+        approval=json.loads(approval_path.read_text())
+        if approval.get('reviewed_batch')==str(batch.relative_to(ROOT)):
+            raise ValueError('Preserve already reviewed held-out pack')
     summary=json.loads((batch/'execution-summary.json').read_text())
     disagreements=[];errors=[];usage={'kind':'Reported response token usage; actual charged totals unknown',
                                    'logical_successful_response_tokens':{'generation_input':0,'generation_output':0,'support_input':0,'support_output':0},
@@ -59,7 +63,7 @@ def main():
     revised=revised.replace('These are development cases, not held-out results.','These are the frozen historical43 and fresh149 held-out answer comparisons.',1)
     if manifest.get('kind','').startswith('Conditional'):
         revised=revised.replace('# Spec 006 held-out judgment review','# Spec 006 held-out judgment review — conditional judge follow-up',1)
-        revised+='\nThis pack includes separate failed-judge follow-ups. Generated answers, support decisions and original pipeline failures are unchanged. Original first-pass reports remain preserved. All previously required review cases remain included, even if a judge failure was resolved.\n'
+        revised+='\nThis pack includes separate failed-judge follow-ups. Generated answers, support decisions and original pipeline failures are unchanged. Original first-pass reports remain preserved. Review scope follows the required case IDs in review-template.json; previous owner approvals remain recorded separately.\n'
     appendix=['\n## Verification and gold-judge disagreements\n',
               'These automated disagreements are not established errors. Review actual claims/cited text before deciding. No decisions or scores were changed.']
     appendix += ['- '+d['system']+' / '+d['id']+' / claim '+str(d['claim_index'])+': verifier '+str(d['verifier_supported'])+', candidate gold judge '+str(d['candidate_judge_supported']) for d in disagreements]

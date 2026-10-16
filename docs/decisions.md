@@ -456,3 +456,7 @@ All 533 held-out first attempts are immutable: 33 pipeline failures and 23 missi
 ## ADR 042 — Label shared-success results as exploratory (2026-10-15)
 
 Provider reliability differed materially: fresh directed 15 pipeline failures, routed flat two, plain flat one. Even after the single judge follow-up, two directed judgments remain unavailable. Preserve all full-denominator rows and pending values. Add a post-hoc paired availability diagnostic using only cases where every compared system completed and has a released-answer judgment: 130 fresh and 29 historical cases. Selection never uses accuracy or support scores. Label the diagnostic conditional/exploratory, retain excluded IDs, and do not claim statistical superiority, an independent benchmark, or improved primary scores. All 533 generated answers are unchanged; a zero-call audit recomputes each conditional score/report.
+
+## ADR 043 — Bind available-judgment approval and isolate the final retries (2026-10-16)
+
+Owner response "yes i approve proceed" approves the previously presented available judgments and authorizes the proposed two sequential judge retries. Bind that approval to the exact reviewed pack and five report hashes, explicitly excluding unseen future judgments. Preserve every earlier report and answer. A separately named v2 follow-up made two successful requests, grading fresh/042 at 2/2 and fresh/139 at 1/2. New review scope is these two judgments only; all prior approvals persist. Do not infer approval of unseen judgments or start Spec 007 before Spec 006 acceptance.

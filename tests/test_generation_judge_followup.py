@@ -40,3 +40,14 @@ def test_shared_success_filter_ignores_scores_and_requires_all_systems():
     systems={'graph':[row('wrong','ok',{},0),row('failed','error',None,0),row('pending','ok',None,0)],
              'flat':[row('wrong','ok',{},2),row('failed','ok',{},2),row('pending','ok',{},2)]}
     assert shared_success_ids(systems)==['wrong']
+
+
+def test_delta_review_does_not_request_previously_approved_cases(tmp_path,monkeypatch):
+    captured=[]
+    monkeypatch.setattr(module,'review_pack',lambda target,reports,records,cases:captured.append(reports))
+    original={'fresh/directed':{'human_review_required':['already-reviewed','new']},
+              'fresh/plain_flat':{'human_review_required':['already-reviewed-flat']}}
+    required=module.render_followup_review(tmp_path,tmp_path/'unused',original,{}, {},
+                                          [{'system':'fresh/directed','id':'new'}])
+    assert required=={'fresh/directed':['new'],'fresh/plain_flat':[]}
+    assert original['fresh/directed']['human_review_required']==['already-reviewed','new']
