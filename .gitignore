@@ -32,3 +32,8 @@ data/processed/baseline/
 
 # Query embeddings, retrieval evidence and local replay artifacts.
 data/processed/retrieval/
+
+# Local web build and test artifacts.
+*.tsbuildinfo
+web/test-results/
+web/playwright-report/

@@ -1,6 +1,6 @@
 # Spec 007 — Dated constitutional research web app
 
-Status: specified before implementation, 2026-10-16. Spec 006 accepted after both owner judgment approvals.
+Status: accepted for local research use, 2026-10-16; specified before implementation. Spec 006 accepted after both owner judgment approvals.
 
 Provide a local Next.js/React TypeScript interface for cited Q&A and deterministic article history. Reuse accepted generation, verification and graph code unchanged. English informational/educational use only; visible not-legal-advice disclaimer. No public hosting, publication, new gold, corpus expansion, gamification, authentication or benchmark tuning.
 

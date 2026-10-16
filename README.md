@@ -2,12 +2,12 @@
 
 Temporal, citation-constrained constitutional Q&A for Pakistan. The repository
 has a local Postgres graph, tested ingestion and a deterministic query API.
-The offline evaluation harness is implemented; a QA application remains to build.
+The evaluation harness, generation/verifier and local research web app are implemented.
 
 Read [handoff](HANDOFF_LexGraphPK.md), [constitution](constitution.md),
 [decisions](docs/decisions.md) and [actual spike findings](spikes/history-reconstruction.md).
 
-## Current state — 2026-10-14
+## Current state — 2026-10-16
 
 Shell downloads work. Git is initialized and the initial scaffold is committed.
 152 original source snapshots are retained locally with SHA-256 and provenance,
@@ -138,7 +138,7 @@ Held-out required-unit recall: graph **97.2%**, flat16 **100%**. Graph expansion
 improves the three-seed diagnostic (**80.3%**) but does not beat full flat retrieval
 on this small corpus. All live attempts succeeded, all selected units were dated
 correctly, and cached replay used zero model calls. These are retrieval scores;
-answer generation/semantic verification remain Spec 006 work. See the workflow
+answer generation/semantic verification were subsequently accepted in Spec 006. See the workflow
 for the two incomplete cases and the nonempty-but-unanswerable dev case.
 
 An [expanded evaluation draft](docs/expanded-evaluation.md) adds 120 proposed
@@ -154,7 +154,7 @@ flat**, **90.6% plain flat**, and **80.9% graph v1**. Those frozen scores retain
 one evaluation-only numeric-order failure; its independent zero-call diagnosis
 is reported separately. See [fresh results](docs/directed-fresh-results.md).
 Generation and citation-support verification are implemented under Spec 006;
-development calibration and held-out answer review remain to complete.
+development calibration and both held-out judgment reviews are owner-approved; Spec 006 is accepted with measured provider failures and limitations.
 
 The [complete benchmark comparison](docs/benchmark-comparison.md) collects all
 answer/retrieval panels, budgets, development candidates and conditional audits,
@@ -172,3 +172,20 @@ review. Existing retrieval/baseline scores remain unchanged.
 .venv/bin/python -m src.generation "What does Article 10A provide?" --as-of 2025-11-21
 .venv/bin/python scripts/run_generation_evaluation.py --split dev
 ```
+
+## Research web app
+
+[Spec 007 local workspace](docs/research-web.md) provides dated Q&A, exact citation inspection, visible withheld claims and deterministic article history. It uses the existing reviewed snapshots and frozen generation/verifier. Source browsing needs no model or database; live Q&A uses the configured local Postgres and Vertex runtime.
+
+```sh
+# Terminal 1, repository root
+.venv/bin/python -m src.api --port 8000
+
+# Terminal 2
+cd web
+npm ci
+npm run build
+npm start
+```
+
+Open http://127.0.0.1:3000. Publication is not configured; raw sources and model responses stay local. See the [startup and verification guide](docs/research-web.md) and [acceptance record](docs/research-web-acceptance.json).
