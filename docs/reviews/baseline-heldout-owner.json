@@ -1,0 +1,940 @@
+{
+  "review_pack_sha256": "445cb912b142227a6c64e7ff849798335a97a45d4ee2fa24b9fdc97915cf3765",
+  "review_pack": "data/processed/baseline/heldout-review-10dd2e73f50aa7b48e57ad649cc74fddd154e554f45da56b9d50a4a9227da8ef/owner-review.md",
+  "required_ids": {
+    "flat_rag": [
+      "original/005",
+      "original/006",
+      "original/007",
+      "original/008",
+      "original/009",
+      "original/010",
+      "original/011",
+      "original/012",
+      "original/013",
+      "original/014",
+      "original/015",
+      "original/016",
+      "original/020",
+      "original/024",
+      "original/029",
+      "original/030",
+      "original/031",
+      "original/034",
+      "original/040",
+      "original/043",
+      "original/047",
+      "original/048",
+      "original/049"
+    ],
+    "no_retrieval": [
+      "original/005",
+      "original/006",
+      "original/007",
+      "original/008",
+      "original/009",
+      "original/010",
+      "original/011",
+      "original/012",
+      "original/013",
+      "original/014",
+      "original/015",
+      "original/016",
+      "original/020",
+      "original/024",
+      "original/030",
+      "original/031",
+      "original/034",
+      "original/040",
+      "original/042",
+      "original/043",
+      "original/047",
+      "original/048",
+      "original/049"
+    ]
+  },
+  "run_hashes": {
+    "flat_rag": "6b67d9a7cce4dd162cea7f2745ec4d1ef7d0339c65587b41d6f2c280273f1b29",
+    "no_retrieval": "7f67ad0fd020c10e87534d2141aa86af5a00f95280f726896644ec1e15962f9d"
+  },
+  "reviewer": "project owner (conversation approval)",
+  "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+  "reviews": {
+    "flat_rag": {
+      "original/005": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "6b67d9a7cce4dd162cea7f2745ec4d1ef7d0339c65587b41d6f2c280273f1b29",
+        "approved_judgment_sha256": "72ccca401b4609078a44d4a561f562ca3fe7cea8871f311f6294cbf381a1e45a",
+        "approved_judgment": {
+          "accuracy": 2,
+          "claim_support": [
+            {
+              "claim_index": 0,
+              "gold_claim_ids": [
+                "original/005/claim/1"
+              ],
+              "supported": true
+            }
+          ],
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report.",
+          "temporal_correct": true,
+          "uncertain": false
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      },
+      "original/006": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "6b67d9a7cce4dd162cea7f2745ec4d1ef7d0339c65587b41d6f2c280273f1b29",
+        "approved_judgment_sha256": "3237294884698017233b28d8f54c0a7d6cc7dfa534c08fe68e9bbe87fc6f4df9",
+        "approved_judgment": {
+          "accuracy": 2,
+          "claim_support": [
+            {
+              "claim_index": 0,
+              "gold_claim_ids": [
+                "original/006/claim/1"
+              ],
+              "supported": true
+            }
+          ],
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report.",
+          "temporal_correct": true,
+          "uncertain": false
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      },
+      "original/007": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "6b67d9a7cce4dd162cea7f2745ec4d1ef7d0339c65587b41d6f2c280273f1b29",
+        "approved_judgment_sha256": "9f62e1061063b0ffe1e5109914644075d2a72f11eb0b4ca737ae2bb0460c736c",
+        "approved_judgment": {
+          "accuracy": 2,
+          "claim_support": [
+            {
+              "claim_index": 0,
+              "gold_claim_ids": [
+                "original/007/claim/1"
+              ],
+              "supported": true
+            }
+          ],
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report.",
+          "temporal_correct": true,
+          "uncertain": false
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      },
+      "original/008": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "6b67d9a7cce4dd162cea7f2745ec4d1ef7d0339c65587b41d6f2c280273f1b29",
+        "approved_judgment_sha256": null,
+        "approved_judgment": null,
+        "schema_correction": null,
+        "provider_failure_reviewed": true
+      },
+      "original/009": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "6b67d9a7cce4dd162cea7f2745ec4d1ef7d0339c65587b41d6f2c280273f1b29",
+        "approved_judgment_sha256": null,
+        "approved_judgment": null,
+        "schema_correction": null,
+        "provider_failure_reviewed": true
+      },
+      "original/010": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "6b67d9a7cce4dd162cea7f2745ec4d1ef7d0339c65587b41d6f2c280273f1b29",
+        "approved_judgment_sha256": null,
+        "approved_judgment": null,
+        "schema_correction": null,
+        "provider_failure_reviewed": true
+      },
+      "original/011": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "6b67d9a7cce4dd162cea7f2745ec4d1ef7d0339c65587b41d6f2c280273f1b29",
+        "approved_judgment_sha256": "7bee4a859ffa8da48baf920c582df0c44b412f72fd083c808164e765286ffa9e",
+        "approved_judgment": {
+          "accuracy": 2,
+          "claim_support": [
+            {
+              "claim_index": 0,
+              "gold_claim_ids": [
+                "original/011/claim/1"
+              ],
+              "supported": true
+            }
+          ],
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report.",
+          "temporal_correct": true,
+          "uncertain": false
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      },
+      "original/012": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "6b67d9a7cce4dd162cea7f2745ec4d1ef7d0339c65587b41d6f2c280273f1b29",
+        "approved_judgment_sha256": "0843f47b6b700890e0f865259409ecd1cd200b3501b1e929f9b41667ba129645",
+        "approved_judgment": {
+          "accuracy": 2,
+          "claim_support": [
+            {
+              "claim_index": 0,
+              "gold_claim_ids": [
+                "original/012/claim/1"
+              ],
+              "supported": true
+            }
+          ],
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report.",
+          "temporal_correct": true,
+          "uncertain": false
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      },
+      "original/013": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "6b67d9a7cce4dd162cea7f2745ec4d1ef7d0339c65587b41d6f2c280273f1b29",
+        "approved_judgment_sha256": null,
+        "approved_judgment": null,
+        "schema_correction": null,
+        "provider_failure_reviewed": true
+      },
+      "original/014": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "6b67d9a7cce4dd162cea7f2745ec4d1ef7d0339c65587b41d6f2c280273f1b29",
+        "approved_judgment_sha256": "143c401e40910d11cc88f231c96cdea8ba3442a5365d1c4329606e253ccd3443",
+        "approved_judgment": {
+          "accuracy": 2,
+          "claim_support": [
+            {
+              "claim_index": 0,
+              "gold_claim_ids": [
+                "original/014/claim/1"
+              ],
+              "supported": true
+            }
+          ],
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report.",
+          "temporal_correct": true,
+          "uncertain": false
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      },
+      "original/015": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "6b67d9a7cce4dd162cea7f2745ec4d1ef7d0339c65587b41d6f2c280273f1b29",
+        "approved_judgment_sha256": "bd41763992fa4494d28896b9a2b7b3f3286342aee2cebb19e62be1711bde99e2",
+        "approved_judgment": {
+          "accuracy": 2,
+          "claim_support": [
+            {
+              "claim_index": 0,
+              "gold_claim_ids": [
+                "original/015/claim/1"
+              ],
+              "supported": true
+            },
+            {
+              "claim_index": 1,
+              "gold_claim_ids": [
+                "original/015/claim/1"
+              ],
+              "supported": true
+            }
+          ],
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report.",
+          "temporal_correct": true,
+          "uncertain": false
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      },
+      "original/016": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "6b67d9a7cce4dd162cea7f2745ec4d1ef7d0339c65587b41d6f2c280273f1b29",
+        "approved_judgment_sha256": "0e178bb14ead57ae11b863ca1785ba9f8794ae7d4f96ab03fe56f337b4c9c947",
+        "approved_judgment": {
+          "accuracy": 2,
+          "temporal_correct": true,
+          "claim_support": [
+            {
+              "claim_index": 0,
+              "supported": true,
+              "gold_claim_ids": [
+                "original/016/claim/1"
+              ]
+            }
+          ],
+          "uncertain": false,
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report."
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      },
+      "original/020": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "6b67d9a7cce4dd162cea7f2745ec4d1ef7d0339c65587b41d6f2c280273f1b29",
+        "approved_judgment_sha256": null,
+        "approved_judgment": null,
+        "schema_correction": null,
+        "provider_failure_reviewed": true
+      },
+      "original/024": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "6b67d9a7cce4dd162cea7f2745ec4d1ef7d0339c65587b41d6f2c280273f1b29",
+        "approved_judgment_sha256": null,
+        "approved_judgment": null,
+        "schema_correction": null,
+        "provider_failure_reviewed": true
+      },
+      "original/029": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "6b67d9a7cce4dd162cea7f2745ec4d1ef7d0339c65587b41d6f2c280273f1b29",
+        "approved_judgment_sha256": "4714342dffffb62063c73016da1b559530827b4a178e98c4d35951c4ff9bb689",
+        "approved_judgment": {
+          "accuracy": 0,
+          "claim_support": [],
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report.",
+          "temporal_correct": true,
+          "uncertain": false
+        },
+        "schema_correction": "schema-only correction explicitly approved in held-out review pack",
+        "provider_failure_reviewed": false
+      },
+      "original/030": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "6b67d9a7cce4dd162cea7f2745ec4d1ef7d0339c65587b41d6f2c280273f1b29",
+        "approved_judgment_sha256": "20d890d047e99201a7b1b8b41ea716ff2bd85ccd882f1b092e31e270d21bab38",
+        "approved_judgment": {
+          "accuracy": 2,
+          "claim_support": [
+            {
+              "claim_index": 0,
+              "gold_claim_ids": [
+                "original/030/claim/1"
+              ],
+              "supported": true
+            },
+            {
+              "claim_index": 1,
+              "gold_claim_ids": [
+                "original/030/claim/1"
+              ],
+              "supported": true
+            }
+          ],
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report.",
+          "temporal_correct": true,
+          "uncertain": false
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      },
+      "original/031": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "6b67d9a7cce4dd162cea7f2745ec4d1ef7d0339c65587b41d6f2c280273f1b29",
+        "approved_judgment_sha256": "4f731c9dbcd4de3ba7028165725df97550617fd45ed4d8af75564524c33d8ab3",
+        "approved_judgment": {
+          "accuracy": 0,
+          "claim_support": [],
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report.",
+          "temporal_correct": true,
+          "uncertain": false
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      },
+      "original/034": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "6b67d9a7cce4dd162cea7f2745ec4d1ef7d0339c65587b41d6f2c280273f1b29",
+        "approved_judgment_sha256": "5cdcf9dce99effad3e3fe787a9bd67d787c1063d56a4e64f5cbc595616c7d065",
+        "approved_judgment": {
+          "accuracy": 2,
+          "claim_support": [
+            {
+              "claim_index": 0,
+              "gold_claim_ids": [
+                "original/034/claim/1"
+              ],
+              "supported": true
+            }
+          ],
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report.",
+          "temporal_correct": true,
+          "uncertain": false
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      },
+      "original/040": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "6b67d9a7cce4dd162cea7f2745ec4d1ef7d0339c65587b41d6f2c280273f1b29",
+        "approved_judgment_sha256": "cec9ccf168571c511e92b641ed00549ffd21d0fffa0a53ae4422013a9d4146fd",
+        "approved_judgment": {
+          "accuracy": 2,
+          "claim_support": [
+            {
+              "claim_index": 0,
+              "gold_claim_ids": [
+                "original/040/claim/1"
+              ],
+              "supported": true
+            }
+          ],
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report.",
+          "temporal_correct": true,
+          "uncertain": false
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      },
+      "original/043": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "6b67d9a7cce4dd162cea7f2745ec4d1ef7d0339c65587b41d6f2c280273f1b29",
+        "approved_judgment_sha256": "3d4e7306f03645059b2220110909cc8e2d38386706f2b2d55531b8f8b729bcaa",
+        "approved_judgment": {
+          "accuracy": 2,
+          "claim_support": [
+            {
+              "claim_index": 0,
+              "gold_claim_ids": [
+                "original/043/claim/1"
+              ],
+              "supported": true
+            }
+          ],
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report.",
+          "temporal_correct": true,
+          "uncertain": false
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      },
+      "original/047": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "6b67d9a7cce4dd162cea7f2745ec4d1ef7d0339c65587b41d6f2c280273f1b29",
+        "approved_judgment_sha256": "1e3af8287e383c417c887995492ae530eda3f7a874acaf70fa4afe267110ce7f",
+        "approved_judgment": {
+          "accuracy": 2,
+          "temporal_correct": true,
+          "claim_support": [
+            {
+              "claim_index": 0,
+              "supported": true,
+              "gold_claim_ids": [
+                "original/047/claim/1"
+              ]
+            }
+          ],
+          "uncertain": false,
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report."
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      },
+      "original/048": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "6b67d9a7cce4dd162cea7f2745ec4d1ef7d0339c65587b41d6f2c280273f1b29",
+        "approved_judgment_sha256": "8028261929173100c321c0d15f986c04245ce84789ae111d933bdd0b7fdb04f7",
+        "approved_judgment": {
+          "accuracy": 2,
+          "claim_support": [
+            {
+              "claim_index": 0,
+              "gold_claim_ids": [
+                "original/048/claim/1"
+              ],
+              "supported": true
+            }
+          ],
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report.",
+          "temporal_correct": true,
+          "uncertain": false
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      },
+      "original/049": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "6b67d9a7cce4dd162cea7f2745ec4d1ef7d0339c65587b41d6f2c280273f1b29",
+        "approved_judgment_sha256": "08be5dddc5262c711d8bb855f892bf7b85853b0058fc093f8ed3667e3881a99c",
+        "approved_judgment": {
+          "accuracy": 0,
+          "claim_support": [],
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report.",
+          "temporal_correct": true,
+          "uncertain": false
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      }
+    },
+    "no_retrieval": {
+      "original/005": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "7f67ad0fd020c10e87534d2141aa86af5a00f95280f726896644ec1e15962f9d",
+        "approved_judgment_sha256": "fa5f4dc6b8774a5f4c596e9a101aea0cc4ddb9cf4275224b32a4e290812410be",
+        "approved_judgment": {
+          "accuracy": 2,
+          "temporal_correct": true,
+          "claim_support": [
+            {
+              "claim_index": 0,
+              "supported": false,
+              "gold_claim_ids": []
+            },
+            {
+              "claim_index": 1,
+              "supported": false,
+              "gold_claim_ids": []
+            },
+            {
+              "claim_index": 2,
+              "supported": false,
+              "gold_claim_ids": [
+                "original/005/claim/1"
+              ]
+            }
+          ],
+          "uncertain": false,
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report."
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      },
+      "original/006": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "7f67ad0fd020c10e87534d2141aa86af5a00f95280f726896644ec1e15962f9d",
+        "approved_judgment_sha256": "6b9cc7da462d3bc17e154aa87c855a977c301686de162916daf37a44d58eae4a",
+        "approved_judgment": {
+          "accuracy": 2,
+          "claim_support": [
+            {
+              "claim_index": 0,
+              "gold_claim_ids": [],
+              "supported": false
+            },
+            {
+              "claim_index": 1,
+              "gold_claim_ids": [
+                "original/006/claim/1"
+              ],
+              "supported": false
+            }
+          ],
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report.",
+          "temporal_correct": true,
+          "uncertain": false
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      },
+      "original/007": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "7f67ad0fd020c10e87534d2141aa86af5a00f95280f726896644ec1e15962f9d",
+        "approved_judgment_sha256": "7aee4402cebfc5205e28db42bb3df016efbdd562379a281e0b6372300ce02cbe",
+        "approved_judgment": {
+          "accuracy": 2,
+          "claim_support": [
+            {
+              "claim_index": 0,
+              "gold_claim_ids": [],
+              "supported": false
+            },
+            {
+              "claim_index": 1,
+              "gold_claim_ids": [
+                "original/007/claim/1"
+              ],
+              "supported": false
+            }
+          ],
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report.",
+          "temporal_correct": true,
+          "uncertain": false
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      },
+      "original/008": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "7f67ad0fd020c10e87534d2141aa86af5a00f95280f726896644ec1e15962f9d",
+        "approved_judgment_sha256": "9856a1f0ace3083ad795598deaade19bc701aeb55bd3f469885938880542f445",
+        "approved_judgment": {
+          "accuracy": 0,
+          "claim_support": [],
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report.",
+          "temporal_correct": true,
+          "uncertain": true
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      },
+      "original/009": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "7f67ad0fd020c10e87534d2141aa86af5a00f95280f726896644ec1e15962f9d",
+        "approved_judgment_sha256": "1e0200161f2f80b35edf9bae4defec60e67fcf98681575af40bcbe655e029d7c",
+        "approved_judgment": {
+          "accuracy": 0,
+          "temporal_correct": false,
+          "claim_support": [],
+          "uncertain": true,
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report."
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      },
+      "original/010": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "7f67ad0fd020c10e87534d2141aa86af5a00f95280f726896644ec1e15962f9d",
+        "approved_judgment_sha256": "181312f4df6056ef3aa0c1161a4a1a2c11ae3c0178c0c57298232e510ed1938e",
+        "approved_judgment": {
+          "accuracy": 0,
+          "claim_support": [],
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report.",
+          "temporal_correct": false,
+          "uncertain": true
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      },
+      "original/011": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "7f67ad0fd020c10e87534d2141aa86af5a00f95280f726896644ec1e15962f9d",
+        "approved_judgment_sha256": "7c5dd433d4936490fe269775976c7753e89c5bb27c75818883d00d35f0cb485e",
+        "approved_judgment": {
+          "accuracy": 0,
+          "claim_support": [],
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report.",
+          "temporal_correct": true,
+          "uncertain": false
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      },
+      "original/012": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "7f67ad0fd020c10e87534d2141aa86af5a00f95280f726896644ec1e15962f9d",
+        "approved_judgment_sha256": "6c27186c1ceaf9ff40dbaf256fa6a53d064933bb4d8db370ef5bd383c2a7c7ee",
+        "approved_judgment": {
+          "accuracy": 0,
+          "claim_support": [],
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report.",
+          "temporal_correct": true,
+          "uncertain": true
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      },
+      "original/013": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "7f67ad0fd020c10e87534d2141aa86af5a00f95280f726896644ec1e15962f9d",
+        "approved_judgment_sha256": "fb4c59275d0e3e71e596945b8203f870ef01e6a3864b8b348c2e9bbc88ca7ea1",
+        "approved_judgment": {
+          "accuracy": 0,
+          "claim_support": [],
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report.",
+          "temporal_correct": true,
+          "uncertain": true
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      },
+      "original/014": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "7f67ad0fd020c10e87534d2141aa86af5a00f95280f726896644ec1e15962f9d",
+        "approved_judgment_sha256": null,
+        "approved_judgment": null,
+        "schema_correction": null,
+        "provider_failure_reviewed": true
+      },
+      "original/015": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "7f67ad0fd020c10e87534d2141aa86af5a00f95280f726896644ec1e15962f9d",
+        "approved_judgment_sha256": "8a01591a516746d9bac550cb954b5d1448e885291ed21ae78a887e7f4f355956",
+        "approved_judgment": {
+          "accuracy": 2,
+          "claim_support": [
+            {
+              "claim_index": 0,
+              "gold_claim_ids": [
+                "original/015/claim/1"
+              ],
+              "supported": false
+            },
+            {
+              "claim_index": 1,
+              "gold_claim_ids": [],
+              "supported": false
+            }
+          ],
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report.",
+          "temporal_correct": true,
+          "uncertain": false
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      },
+      "original/016": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "7f67ad0fd020c10e87534d2141aa86af5a00f95280f726896644ec1e15962f9d",
+        "approved_judgment_sha256": "e0256edb53cea8f5ada3405195a9f31d778f7e7206a3236426a2e207373a22cb",
+        "approved_judgment": {
+          "accuracy": 0,
+          "claim_support": [],
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report.",
+          "temporal_correct": true,
+          "uncertain": true
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      },
+      "original/020": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "7f67ad0fd020c10e87534d2141aa86af5a00f95280f726896644ec1e15962f9d",
+        "approved_judgment_sha256": "5a55ca5884619f7bada26eea3c303f44f610ae55022bb27b65b340bf984997d8",
+        "approved_judgment": {
+          "accuracy": 2,
+          "temporal_correct": true,
+          "claim_support": [],
+          "uncertain": false,
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report."
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      },
+      "original/024": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "7f67ad0fd020c10e87534d2141aa86af5a00f95280f726896644ec1e15962f9d",
+        "approved_judgment_sha256": "c6f8a8470469c804e0246eeab0875f7ab83486c09a2d6cd5b356e82514d6bf14",
+        "approved_judgment": {
+          "accuracy": 0,
+          "claim_support": [],
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report.",
+          "temporal_correct": true,
+          "uncertain": true
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      },
+      "original/030": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "7f67ad0fd020c10e87534d2141aa86af5a00f95280f726896644ec1e15962f9d",
+        "approved_judgment_sha256": "960929c512cd45e4b9927ad2492760fd3f606627eef8e397103799d2ea9d3fe5",
+        "approved_judgment": {
+          "accuracy": 0,
+          "claim_support": [],
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report.",
+          "temporal_correct": true,
+          "uncertain": false
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      },
+      "original/031": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "7f67ad0fd020c10e87534d2141aa86af5a00f95280f726896644ec1e15962f9d",
+        "approved_judgment_sha256": "702bce396445befbd2d25680274b580349e49b80a4d6da89848fdc0520333374",
+        "approved_judgment": {
+          "accuracy": 0,
+          "claim_support": [],
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report.",
+          "temporal_correct": true,
+          "uncertain": true
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      },
+      "original/034": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "7f67ad0fd020c10e87534d2141aa86af5a00f95280f726896644ec1e15962f9d",
+        "approved_judgment_sha256": "dd0ab9e3f9c1b1b921afe8c8bd7aa5bf2f11c022c48e16a1515e3f27a18c398c",
+        "approved_judgment": {
+          "accuracy": 0,
+          "claim_support": [],
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report.",
+          "temporal_correct": true,
+          "uncertain": false
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      },
+      "original/040": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "7f67ad0fd020c10e87534d2141aa86af5a00f95280f726896644ec1e15962f9d",
+        "approved_judgment_sha256": "7bd01de672e1385501bcc6cb8da33b87e28bad805d8dc71db277bbcd2c6f57b2",
+        "approved_judgment": {
+          "accuracy": 0,
+          "claim_support": [],
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report.",
+          "temporal_correct": true,
+          "uncertain": true
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      },
+      "original/042": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "7f67ad0fd020c10e87534d2141aa86af5a00f95280f726896644ec1e15962f9d",
+        "approved_judgment_sha256": "d8c09f9e7c530ae8f6e7f6f0b4d7c4fd4ced3b9f82485c18992426be41744f80",
+        "approved_judgment": {
+          "accuracy": 0,
+          "claim_support": [],
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report.",
+          "temporal_correct": true,
+          "uncertain": false
+        },
+        "schema_correction": "schema-only correction explicitly approved in held-out review pack",
+        "provider_failure_reviewed": false
+      },
+      "original/043": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "7f67ad0fd020c10e87534d2141aa86af5a00f95280f726896644ec1e15962f9d",
+        "approved_judgment_sha256": "30cf3bf01ad47a4ce312318de08dd2153a4ef0e94965e22e29c5d1b8b7960aa9",
+        "approved_judgment": {
+          "accuracy": 0,
+          "claim_support": [],
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report.",
+          "temporal_correct": true,
+          "uncertain": false
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      },
+      "original/047": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "7f67ad0fd020c10e87534d2141aa86af5a00f95280f726896644ec1e15962f9d",
+        "approved_judgment_sha256": "d522168dc34a2f251016b9f5e19be0982bcad5a2487f3dc5bf73718ab1cae900",
+        "approved_judgment": {
+          "accuracy": 0,
+          "claim_support": [],
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report.",
+          "temporal_correct": true,
+          "uncertain": false
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      },
+      "original/048": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "7f67ad0fd020c10e87534d2141aa86af5a00f95280f726896644ec1e15962f9d",
+        "approved_judgment_sha256": "da6eea90b833cc37643ed2f2ade307d56a9361147aef77e0573a61f79d6abc99",
+        "approved_judgment": {
+          "accuracy": 0,
+          "claim_support": [],
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report.",
+          "temporal_correct": true,
+          "uncertain": true
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      },
+      "original/049": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T17:05:45.620644+00:00",
+        "run_sha256": "7f67ad0fd020c10e87534d2141aa86af5a00f95280f726896644ec1e15962f9d",
+        "approved_judgment_sha256": "2ce71449f47b0969859513380129407cfb2050e4a04b8de208d423136e9a6762",
+        "approved_judgment": {
+          "accuracy": 0,
+          "claim_support": [],
+          "disputed": false,
+          "rationale": "Owner approved the pinned local judgment; schema-only correction where specified. Original rationale remains in the immutable raw report.",
+          "temporal_correct": true,
+          "uncertain": false
+        },
+        "schema_correction": null,
+        "provider_failure_reviewed": false
+      }
+    }
+  },
+  "status": "approved",
+  "approval_text": "I reviewed the pack and approve the judgments and proposed corrections"
+}

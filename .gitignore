@@ -26,3 +26,6 @@ results/runs/
 
 # Local service-account credentials.
 .credentials/
+
+# Baseline corpus/vectors contain source-derived text.
+data/processed/baseline/

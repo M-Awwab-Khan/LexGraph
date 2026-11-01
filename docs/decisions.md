@@ -182,3 +182,73 @@ the source chat model for generation/judging and preserve its embedding model
 setting. The optional Google factory loads .env without overriding process
 settings. Credential equality and mappings were checked without displaying
 values; the source environment is unchanged. No live provider call was made.
+
+
+## ADR 020 — Bounded flat corpus and separate vector schema (2026-10-11)
+
+Use the same approved evidence universe for baseline and later graph comparisons:
+25 provision versions plus 12 qualified relation assertions, all as flat documents.
+Exclude unreviewed broad current displays. Relation assertions are data, not graph
+traversal. Absent states are explicit metadata. Fixed 1200/120 character chunking
+currently yields 37 chunks. Apply date filtering for all systems; differences
+should measure retrieval/generation rather than giving a baseline expired text.
+Exact cosine ranking uses a separate baseline Postgres schema and top-k 16.
+The small active corpus often fits that budget; record this comparison limit.
+
+## ADR 021 — Judge uses actual cited passages (2026-10-11)
+
+Spec 002's first judge prompt supplied gold evidence but lacked actual retrieved
+passages. Introduce judge-v2 before any live development/held-out judgments so
+semantic citation support uses the supplied cited text. Preserve raw judgments,
+prompts, invalid responses and usage; do not infer support merely from node-ID
+resolution or full gold wording. Original gold and split hashes remain unchanged.
+
+## ADR 022 — Model-backed dev review precedes held-out execution (2026-10-11)
+
+The owner authorized Spec 003 and existing credentials/unlimited budget. Minimal
+chat and document/query embedding probes succeeded. Development runs are allowed
+under that authorization; human judge calibration is a separate required gate
+before held-out execution. Pin model/index/prompt/split configuration in the
+calibration ledger. Do not treat gold approval as approval of model outputs or
+self-approve the required human sample. Financial charges stay unknown rather
+than substituting zero for missing billing data.
+
+
+## ADR 023 — Preserve first held-out failures and reviewed score revisions (2026-10-11)
+
+The first held-out runs attempted 43 items per system. Flat-RAG recorded eight
+HTTP 429 failures; control recorded one HTTP 504 failure. No failed item was
+retried or dropped. Two malformed judge schemas left scores pending. The owner
+reviewed 23 required items per system and explicitly approved schema-only fixes
+for flat original/029 and control original/042; both accuracy scores remain zero.
+The ledger and effective summary preserve original raw judgments separately.
+Flat accuracy is 58/86 and control 10/86, including provider failures. Citation
+precision on cited claims is not completeness: strict gold-claim completeness
+is 19/42 for flat-RAG. No graph performance claim follows from these numbers.
+
+## ADR 024 — Post-run reliability fixes do not rewrite held-out performance (2026-10-11)
+
+Uncovered dates previously requested a remote query embedding before returning
+an empty result; this produced an avoidable rate-limit failure on a required
+abstention. Check local reviewed date coverage first, so unknown dates abstain
+without any model/embedding call. This is a generic coverage/failure safeguard,
+not question-specific retrieval tuning. First held-out artifacts remain unchanged;
+no held-out rerun or replacement score is reported. Also snapshot embedding usage
+lists rather than sharing mutable counters, and explicitly disable provider
+embedding truncation as declared in the configuration. First run implementation
+is pinned at d58dbdc; subsequent fixes are distinguished in acceptance metadata.
+
+## ADR 025 — Owner-requested sequential retry follow-up (2026-10-11)
+
+The owner requested retrying the nine failed requests sequentially. The eight
+flat-RAG failures occurred at query embedding before context/generation; the
+control failure occurred during generation. Use concurrency one and a 15-second
+pause between questions. Original first-run reports and approved scores remain
+unchanged. Seven flat retries and the control retry returned answers; one flat
+generation returned HTTP 504. No embedding HTTP 429 recurred. One retry judge
+call failed; a separate sequential judge-only attempt on the saved answer
+succeeded. Preserve all attempts and distinguish the generic local coverage
+guard already implemented after the first run. The owner reviewed and approved
+all nine retry cases including the follow-up judgment. Combined follow-up
+accuracy is 70/86 (81.4%) flat-RAG and 10/86 (11.6%) control. This is an approved
+conditional retry experiment, not a replacement of the first-run benchmark.

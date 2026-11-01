@@ -26,11 +26,11 @@ expired text, incomplete transcriptions and revival dates are documented.
 
 [Spec 001](specs/001-schema-ingestion/spec.md) and
 [Spec 002](specs/002-evaluation/spec.md), are owner-approved. Spec 001 is implemented and accepted for the bounded approved scope and
-reconciled current structural inventory. **Spec 003 has not been started**;
-the handoff requires a report/review stop first. Work one implementation spec at
+reconciled current structural inventory. **Spec 003 is implemented and accepted for the bounded baseline**, including
+owner-reviewed dev calibration and held-out judgments. Spec 004 has not started. Work one implementation spec at
 a time. LEGAL-UQA (619 rows) is acquired but quarantined for unknown reviewed
 dates/evidence mappings. The owner approved all 50 original gold questions. The
-offline harness and generic model boundary pass 19 tests; no benchmark results exist.
+offline harness and generic model boundary pass 19 tests; held-out baseline/control runs and required human reviews are complete.
 
 The owner selected Postgres + pgvector and Spec Kit. Specify CLI 1.1.3 was
 confirmed in the prior session. Generic command instructions are in
@@ -78,6 +78,23 @@ python3 -m pytest tests/test_source_spike.py tests/test_ingestion.py -q
 The loader uses container-local `psql` in `lexgraph-pk-db`, database
 `lexgraph_pk_v2`; no database port is published. Raw and generated text stay ignored.
 [Acceptance evidence](docs/ingestion-acceptance.json) and known source quarantines
-are documented. Spec 002 offline implementation is complete; Spec 003 is unstarted. See
+are documented. Spec 002 offline implementation is complete; Spec 003 baseline is accepted; see [baseline workflow](docs/flat-baseline.md). See
 [evaluation workflow](docs/evaluation.md) for acquisition, approval, split,
 fixture checks and remaining model-run dependencies.
+
+
+## First held-out baseline results
+
+43 original test questions per system; seven dev cases were excluded. Flat-RAG
+accuracy: **67.4%** (58/86 rubric points). Closed-book control: **11.6%** (10/86).
+Eight flat attempts failed with HTTP 429; one control attempt failed with HTTP
+504. All failures remain in denominators. Flat gold-claim citation completeness
+is 45.2%; retrieval recall is 85.9%. These are bounded evidence/verification tasks,
+not a measure of general legal knowledge. No graph comparison has run.
+
+The owner reviewed 23 required cases per system and approved two explicit judge
+schema corrections. [Results](results/flat-baseline-heldout.json),
+[acceptance](docs/flat-baseline-acceptance.json) and
+[baseline workflow](docs/flat-baseline.md) preserve run/configuration hashes,
+limitations and approval records. Raw answers, vectors, review packs and credentials
+remain ignored. Post-run reliability fixes have not replaced or rerun these scores.

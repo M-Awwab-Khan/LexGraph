@@ -1,0 +1,13 @@
+{
+  "configuration_sha256": "ab01380da47fe317854bd5a93a49ae74269b745cca08a7f57ae9ccc74536ef07",
+  "dev_batch": "results/runs/baseline-dev-20261011T164305Z-32a7416f",
+  "reviewer": "project owner (conversation approval)",
+  "reviewed_at": "2026-10-11T16:48:25.648943+00:00",
+  "status": "approved",
+  "approval_text": "I reviewed both packs and approve the calibration",
+  "scope": "Both seven-item dev calibration packs; incorrect refusal is a temporal failure",
+  "dev_run_hashes": {
+    "flat_rag": "b16c2901587a2a9012612eda274f693449d3cefc0db32da5dd8999a680478ec8",
+    "no_retrieval": "42367986f0f2aa691ba13fec6361be4cedead243e81f100b15cc4b2a69914fe4"
+  }
+}

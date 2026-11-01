@@ -1,0 +1,233 @@
+{
+  "status": "approved",
+  "approval_text": "I reviewed the retry pack and approve the judgments",
+  "reviewer": "project owner (conversation approval)",
+  "reviewed_at": "2026-10-11T18:05:21.594268+00:00",
+  "review_pack": "results/runs/baseline-retry-20261011T175323Z-866d451a/judge-followup-12af84e8/owner-review.md",
+  "review_pack_sha256": "7e5941e1403fffd9f5c449575cd60473abb29557a2c248a5b1bd9c84fae906dc",
+  "reviews": {
+    "flat_rag": {
+      "original/008": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T18:05:21.594268+00:00",
+        "retry_run_sha256": "59ac64b6131e481c6de9df450baebf313f2546a4d55ec72742358740d745b131",
+        "original_judgment_sha256": "eab1284de82dfa4a9e053afa67a105c931da98271334bdd0453a003dc5916ee5",
+        "approved_judgment": {
+          "accuracy": 2,
+          "claim_support": [
+            {
+              "claim_index": 0,
+              "gold_claim_ids": [
+                "original/008/claim/1"
+              ],
+              "supported": true
+            }
+          ],
+          "disputed": false,
+          "rationale": "Owner approved the pinned retry judgment; original rationale remains in the local immutable report or judge-followup audit.",
+          "temporal_correct": true,
+          "uncertain": false
+        },
+        "provider_failure_reviewed": false,
+        "judge_followup_sha256": null
+      },
+      "original/009": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T18:05:21.594268+00:00",
+        "retry_run_sha256": "3883be8afe9e57b2215f4e50fbffef4045b7bfad836977c24781c3c410402036",
+        "original_judgment_sha256": "4e732811b5f96b4aa7cf7c05080304c2dd39265dedc07b4e777d6b0501dc5857",
+        "approved_judgment": {
+          "accuracy": 2,
+          "claim_support": [
+            {
+              "claim_index": 0,
+              "gold_claim_ids": [
+                "original/009/claim/1"
+              ],
+              "supported": true
+            },
+            {
+              "claim_index": 1,
+              "gold_claim_ids": [
+                "original/009/claim/1"
+              ],
+              "supported": true
+            }
+          ],
+          "disputed": false,
+          "rationale": "Owner approved the pinned retry judgment; original rationale remains in the local immutable report or judge-followup audit.",
+          "temporal_correct": true,
+          "uncertain": false
+        },
+        "provider_failure_reviewed": false,
+        "judge_followup_sha256": "55d7ac09b8b3d1616881a0ea5180d8c4bb49c4882fecaab53c9ff95832c6a4a6"
+      },
+      "original/010": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T18:05:21.594268+00:00",
+        "retry_run_sha256": "1a1f1db4513946aae4a18eb8145e21c5f67b3cee8fe4892c82b98e3ef1b41f6f",
+        "original_judgment_sha256": null,
+        "approved_judgment": null,
+        "provider_failure_reviewed": true,
+        "judge_followup_sha256": null
+      },
+      "original/013": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T18:05:21.594268+00:00",
+        "retry_run_sha256": "ac97606a3fbee0592368dd15ff18d25b73982836aa2fe28e90de49716a75aac6",
+        "original_judgment_sha256": "c26e0dab7f902f234c15d001d37cfe4cce7770b9ead92225affde089784c6bbe",
+        "approved_judgment": {
+          "accuracy": 0,
+          "claim_support": [],
+          "disputed": false,
+          "rationale": "Owner approved the pinned retry judgment; original rationale remains in the local immutable report or judge-followup audit.",
+          "temporal_correct": false,
+          "uncertain": false
+        },
+        "provider_failure_reviewed": false,
+        "judge_followup_sha256": null
+      },
+      "original/020": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T18:05:21.594268+00:00",
+        "retry_run_sha256": "74d8103edd81d4c924c5fd599dd6812f68fb406e55f3c87e71c3ce49e3892cf2",
+        "original_judgment_sha256": "379bc4046c599afe0b111172e74b4e43a26aa695c7239b7a7d03cacee3e5c926",
+        "approved_judgment": {
+          "accuracy": 2,
+          "temporal_correct": true,
+          "claim_support": [],
+          "uncertain": false,
+          "disputed": false,
+          "rationale": "Owner approved the pinned retry judgment; original rationale remains in the local immutable report or judge-followup audit."
+        },
+        "provider_failure_reviewed": false,
+        "judge_followup_sha256": null
+      },
+      "original/022": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T18:05:21.594268+00:00",
+        "retry_run_sha256": "b58315fd0c316952959be36aa39fef2f80520ad7c17c2424e5d27157ded90469",
+        "original_judgment_sha256": "7c5e1a3e0a9eed474831ce0f12aaa70fedb22a1f8ee769896e649fee44af3cf4",
+        "approved_judgment": {
+          "accuracy": 2,
+          "claim_support": [
+            {
+              "claim_index": 0,
+              "gold_claim_ids": [
+                "original/022/claim/1"
+              ],
+              "supported": true
+            },
+            {
+              "claim_index": 1,
+              "gold_claim_ids": [
+                "original/022/claim/1"
+              ],
+              "supported": true
+            },
+            {
+              "claim_index": 2,
+              "gold_claim_ids": [
+                "original/022/claim/1"
+              ],
+              "supported": true
+            }
+          ],
+          "disputed": false,
+          "rationale": "Owner approved the pinned retry judgment; original rationale remains in the local immutable report or judge-followup audit.",
+          "temporal_correct": true,
+          "uncertain": false
+        },
+        "provider_failure_reviewed": false,
+        "judge_followup_sha256": null
+      },
+      "original/023": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T18:05:21.594268+00:00",
+        "retry_run_sha256": "0137d5aa797f4f0a01426fc9f1edca6807b9aa566c06eba2be7f6e031803d7bf",
+        "original_judgment_sha256": "3f1816087f61d0659f0892518e0f031e9952d36b93a269ae5153cfed6e61e3fb",
+        "approved_judgment": {
+          "accuracy": 2,
+          "claim_support": [
+            {
+              "claim_index": 0,
+              "gold_claim_ids": [
+                "original/023/claim/1"
+              ],
+              "supported": true
+            },
+            {
+              "claim_index": 1,
+              "gold_claim_ids": [
+                "original/023/claim/1"
+              ],
+              "supported": true
+            },
+            {
+              "claim_index": 2,
+              "gold_claim_ids": [
+                "original/023/claim/1"
+              ],
+              "supported": true
+            }
+          ],
+          "disputed": false,
+          "rationale": "Owner approved the pinned retry judgment; original rationale remains in the local immutable report or judge-followup audit.",
+          "temporal_correct": true,
+          "uncertain": false
+        },
+        "provider_failure_reviewed": false,
+        "judge_followup_sha256": null
+      },
+      "original/024": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T18:05:21.594268+00:00",
+        "retry_run_sha256": "2ef6a22eca429a6879107bc08192b5bca6d8f1f3ff2474889978dc025b4d959d",
+        "original_judgment_sha256": "9e3051cde0ea03496630b767573d7c09dc25067cdad33805d4feefb0bdd8df25",
+        "approved_judgment": {
+          "accuracy": 2,
+          "claim_support": [
+            {
+              "claim_index": 0,
+              "gold_claim_ids": [
+                "original/024/claim/1"
+              ],
+              "supported": true
+            },
+            {
+              "claim_index": 1,
+              "gold_claim_ids": [
+                "original/024/claim/1"
+              ],
+              "supported": true
+            }
+          ],
+          "disputed": false,
+          "rationale": "Owner approved the pinned retry judgment; original rationale remains in the local immutable report or judge-followup audit.",
+          "temporal_correct": true,
+          "uncertain": false
+        },
+        "provider_failure_reviewed": false,
+        "judge_followup_sha256": null
+      }
+    },
+    "no_retrieval": {
+      "original/014": {
+        "reviewer": "project owner (conversation approval)",
+        "reviewed_at": "2026-10-11T18:05:21.594268+00:00",
+        "retry_run_sha256": "e5fc5f9f554a8f8991c8480858cad99ee9dfa879159816ac6ddfb1f99e9911a2",
+        "original_judgment_sha256": "0589c2583eb7aba6165f8f619c7574d7626e6ba69840541000bc19172698db0d",
+        "approved_judgment": {
+          "accuracy": 0,
+          "claim_support": [],
+          "disputed": false,
+          "rationale": "Owner approved the pinned retry judgment; original rationale remains in the local immutable report or judge-followup audit.",
+          "temporal_correct": true,
+          "uncertain": true
+        },
+        "provider_failure_reviewed": false,
+        "judge_followup_sha256": null
+      }
+    }
+  }
+}
