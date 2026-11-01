@@ -1,7 +1,7 @@
 # Feature Specification: Citation-constrained generation and verifier
 
 **Branch:** 006-citation-verification | **Created:** 2026-10-14
-**Status:** Authorized; implementation in progress. Live acceptance requires owner calibration and held-out judgment review.
+**Status:** Accepted with measured limitations on 2026-10-16. Both held-out judgment packs approved by owner; no missing model judgments. Provider failures remain in all denominators.
 **Input:** Owner: “yes go ahead with spec 6”; accepted Specs 001–005 and approved gold.
 
 ## User scenarios and testing

@@ -225,3 +225,48 @@ evidence rather than no-evidence status. These are retrieval metrics, not
 correct-answer/abstention judgments. Original gold/split and baseline files
 unchanged; no held-out tuning. Source/code/contract hashes and whitespace/
 constitution-mirror checks pass. Hosted CI not executed. Spec 006 not started.
+
+## Spec 006 — generation/verifier implementation (2026-10-14)
+
+32 new offline tests cover canonical context integrity, membership/review/date
+checks, relation source closure, malformed generation/support decisions, semantic
+rejection/uncertainty, provider failure sanitization, partial rendering, absence,
+assumed dates, cache checksums, candidate/released metrics and calibration gates.
+The relevant combined regression passes 184 tests; the 11-fixture smoke hash
+remains 96a2c9a333aff099fe87f3d8ebe6f9ba3e642f8eb227119fef85ae9c1c3dcc87.
+All 14 source files of the consolidated existing benchmarks and constitution
+mirror were checked unchanged. CLI unknown Article 999 at the approved point
+returns abstention, coverage gap and zero generation/support calls.
+
+Source/model/prompt/SDK/index/gold configuration frozen before dev model calls:
+923c3f99ceddd647c8b971aebfad4a4ed1cef60f9dc005e21320d5ddc5301420.
+The test-run gate was exercised without owner calibration and rejected before
+held-out calls. No new held-out answer metrics or final Spec 006 acceptance
+can be claimed until calibration and required judgment reviews finish.
+
+Live dev: 35 outputs, five system/panel combinations, 14 unique questions; 87
+actual chat attempts, zero embedding calls, zero pipeline failures. All table
+fingerprints unchanged. One verifier/judge disagreement remains in expanded/137
+routed-flat (withheld claim, completeness decreases). Additional synthetic live
+support probe accepts a provided quotation and rejects an unrelated phrase in
+one call; separate from legal benchmark metrics. Independent cache-only pipeline
+replay re-executes all 35 outputs and matches every report hash with zero provider
+calls. Concrete owner calibration review is pending; no held-out generation.
+
+## Spec 006 resumed execution and replay audit (2026-10-15)
+
+Owner approved development calibration with its documented disagreement, then explicitly stopped the held-out batch after 94 saved attempts. At the owner’s continuation request, the same frozen batch resumed without repeating saved attempts or failures. The standalone replay checker now replays generation/support for successful outputs with failed judgments, while preserving and explicitly listing unreplayed judge failures. It validates every original attempt checksum. Frozen generation/verifier/evaluation code and configuration are unchanged. Three targeted replay/review audit tests passed in 0.14s. Held-out comparisons and required human review remain incomplete.
+
+Historical held-out checkpoint replay: both completed reports match exactly, with zero model/embedding calls. Re-executed 66 complete successful pipelines and five generation/support-only outputs with original failed judgments preserved. Fifteen pipeline failures remain explicitly unreplayed. This checkpoint covers historical comparisons only, not the unfinished fresh panel. Metadata: results/generation-historical-checkpoint-replay.json.
+
+## Spec 006 held-out completion (2026-10-15)
+
+All 533 first-pass attempts saved, including 33 provider pipeline failures and 23 unavailable released-answer judgments. All five report hashes match independent zero-call replay: 477 full pipelines, 23 generation/support-only outputs, 33 explicitly preserved unreplayed failures. Final database fingerprints match development; all 14 prior benchmark sources and constitution mirror remain unchanged.
+
+A separate conditional follow-up made 26 sequential judge requests for 25 cases, preserving every answer, support decision and pipeline failure. Two fresh directed judgments remain unavailable (rate limit/504); other released-answer judgments are complete. All 533 answer identities and conditional scores/reports recomputed in an offline audit. Focused generation/review/replay/follow-up suite: 39 passed in 0.21s. Required human pack retains all 158 original required cases and indexes 27 verifier/gold-judge disagreements. No owner approval is inferred. No Spec 007.
+
+## Spec 006 final judge retries (2026-10-16)
+
+Owner approved the 158-case available-judgment pack; exact pack/report hashes validated before recording approval. Two separately authorized sequential judge calls completed fresh/042 and fresh/139. Generated answers, support decisions and all 33 pipeline failures remain unchanged; original first-pass and v1 reports are preserved. Delta review includes only the two new judgments. Targeted follow-up/review/replay tests: 8 passed in 0.36s, including a regression preventing previously approved cases from being requested again. Frozen model/generation/verifier code remains unchanged. Supplemental owner review remains pending.
+
+Spec 006 accepted on 2026-10-16 after explicit owner approval of the two supplemental judgments (docs/reviews/generation-heldout-v2-owner.json). All review gates are satisfied. Historical first-pass/v1 pending records remain immutable; final conditional v2 has no missing judgments. All 33 pipeline failures and measured limitations remain. Proceed to Spec 007.

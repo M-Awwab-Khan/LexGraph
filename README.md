@@ -92,7 +92,7 @@ accuracy: **67.4%** (58/86 rubric points). Closed-book control: **11.6%** (10/86
 Eight flat attempts failed with HTTP 429; one control attempt failed with HTTP
 504. All failures remain in denominators. Flat gold-claim citation completeness
 is 45.2%; retrieval recall is 85.9%. These are bounded evidence/verification tasks,
-not a measure of general legal knowledge. No graph comparison has run.
+not a measure of general legal knowledge. No held-out graph-generated answer comparison has run.
 
 The owner reviewed 23 required cases per system and approved two explicit judge
 schema corrections. [Results](results/flat-baseline-heldout.json),
@@ -118,7 +118,7 @@ Reviewed absence is distinct from unknown coverage; whole Article 175 and
 Article 8 remain unverified. See the query documentation for exact scope and
 structural/date limitations. [Sequential retry results](results/flat-baseline-sequential-retry.json)
 record the separately owner-approved flat baseline follow-up (81.4% accuracy;
-control 11.6%), without replacing the first-run results above. No graph-generated
+control 11.6%), without replacing the first-run results above. No held-out graph-generated
 answer comparison has run. Spec 005 retrieval is now implemented and measured;
 Spec 006 implementation and development calibration are in progress.
 
@@ -153,7 +153,8 @@ approved fresh panel, primary-budget recall is **95.7% directed**, **94.9% route
 flat**, **90.6% plain flat**, and **80.9% graph v1**. Those frozen scores retain
 one evaluation-only numeric-order failure; its independent zero-call diagnosis
 is reported separately. See [fresh results](docs/directed-fresh-results.md).
-Generation and citation-support verification remain Spec 006 work.
+Generation and citation-support verification are implemented under Spec 006;
+development calibration and held-out answer review remain to complete.
 
 The [complete benchmark comparison](docs/benchmark-comparison.md) collects all
 answer/retrieval panels, budgets, development candidates and conditional audits,

@@ -88,3 +88,48 @@ support verification and gold judging use the same configured model: correlated
 errors require human calibration and this is not an independent expert certificate.
 LEGAL-UQA remains quarantined; no claim of graph-generated held-out accuracy until
 those runs and reviews finish.
+
+## Measured development state — 2026-10-14
+
+Build frozen in 7101816; 35 outputs over 14 dev questions completed with zero
+failures. The owner subsequently approved calibration with its disagreement documented. Main run made 87 actual chat attempts and
+zero embedding calls; all three graph/vector stores were unchanged. Historical
+graph/flat both scored 14/14 judge points. Expanded graph v2/routed flat both scored
+14/14; plain flat 12/14. Citation completeness: historical 4/4 for both; expanded
+15/15 graph, 14/15 routed flat, 12/15 plain flat. Emitted cited-claim support is
+100% in these automated dev judgments, not proof of general faithfulness.
+
+One routed-flat claim in expanded/137 was rejected by the support verifier while
+the independent gold judge considered its candidate supported. Filtering reduced
+completeness; no faithfulness improvement is established. The owner reviewed and approved retaining this disagreement before held-out calls. A separate post-initial-dev synthetic probe accepted an
+exact synthetic quotation and rejected an unrelated phrase in one live support
+call; this is not constitutional gold or a blind score.
+
+Independent pipeline replay re-executed all 35 attempts (generation, verification,
+judging and scoring from exact saved prompt/vector caches), matched every original
+record/report, and made zero provider calls. For completed calibration replay use:
+
+```sh
+.venv/bin/python scripts/replay_generation_evaluation.py --batch results/runs/generation-dev-20261014T162834Z-9b44982b --output results/generation-replay-new.json
+```
+
+The immutable replay metadata already exists; repeated diagnostic executions must
+use separately versioned metadata rather than replace it. Acceptance remains
+conditional: see citation-generation-acceptance.json, results/generation-dev.json
+and the concrete local owner-review.md linked in that summary. The held-out execution state is recorded below. Spec 007 has not started.
+
+The owner approved calibration on 2026-10-14 with the disagreement documented;
+docs/reviews/generation-calibration-owner.json binds the actual pack/configuration.
+All 533 historical43/fresh149 held-out first attempts are complete. Original development records remain immutable pre-approval artifacts.
+
+First-pass reports retain 33 provider pipeline failures and 23 pending released-answer judgments. A separate 26-request sequential judge follow-up preserves all 533 generated answers and all pipeline failures; two directed judgments remain unavailable (fresh/042 and fresh/139). See results/generation-test.json and results/generation-test-judge-followup.json.
+
+Five first-pass reports replay exactly with zero live calls: 477 full pipelines and 23 generation/support-only checks; 33 failed pipelines are explicitly preserved. Separate offline auditing recomputes all conditional scores/reports and validates unchanged answers. The shared-success comparison is a post-hoc availability diagnostic, not a replacement for full-denominator results. See benchmark-comparison.md.
+
+The final local review pack is results/runs/generation-test-20261014T164952Z-9b212981/judge-followup-v1/owner-review.md: 158 cases, including all 27 verifier/gold-judge disagreements and every follow-up case. Its exact hash and report hashes are in review-template.json and citation-generation-acceptance.json. Owner judgment review, explicit resolution of the two missing judgments and final acceptance remain pending. Do not start Spec 007. No further model retries are running.
+
+## Available-judgment approval and final retries — 2026-10-16
+
+The owner approved the previous 158-case pack’s available judgments, with disagreements retained. Approval: docs/reviews/generation-heldout-owner.json. Two separately authorized sequential retries completed the remaining directed judgments; no answer, verifier decision or pipeline failure changed. Results: results/generation-test-judge-followup-v2.json; zero-call score audit: results/generation-judge-followup-v2-audit.json. All 533 answers remain unchanged, with 33 original pipeline failures. The only remaining human review is the two new decisions in the v2 owner-review.md pack linked by citation-generation-acceptance.json. Spec 006 acceptance and Spec 007 remain pending that supplemental review.
+
+Spec 006 accepted on 2026-10-16 after explicit owner approval of the two supplemental judgments (docs/reviews/generation-heldout-v2-owner.json). All review gates are satisfied. Historical first-pass/v1 pending records remain immutable; final conditional v2 has no missing judgments. All 33 pipeline failures and measured limitations remain. Proceed to Spec 007.

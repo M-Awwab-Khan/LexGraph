@@ -13,6 +13,8 @@ def main():
         p=ROOT/name;sources[name]=hashlib.sha256(p.read_bytes()).hexdigest()
         return json.loads(p.read_text())
     def value(m):
+        if m.get('pending'):
+            return 'Pending judgment'
         if m['denominator']:
             assert abs(m['value']-m['numerator']/m['denominator'])<1e-12
             return f"{m['value']:.1%} ({m['numerator']}/{m['denominator']})"
@@ -24,6 +26,14 @@ def main():
     original=read('results/graph-retrieval.json');expanded=read('results/expanded-retrieval.json')
     fresh=read('results/directed-fresh.json');audit=read('results/directed-numeric-audit.json')
     calibration=read('results/directed-retrieval-dev.json')
+    generation_test=read('results/generation-test.json') if (ROOT/'results/generation-test.json').exists() else None
+    generation_followup=read('results/generation-test-judge-followup.json') if (ROOT/'results/generation-test-judge-followup.json').exists() else None
+    generation_followup_audit=read('results/generation-judge-followup-audit.json') if (ROOT/'results/generation-judge-followup-audit.json').exists() else None
+    generation_v2=read('results/generation-test-judge-followup-v2.json') if (ROOT/'results/generation-test-judge-followup-v2.json').exists() else None
+    generation_v2_approved=read('docs/reviews/generation-heldout-v2-owner.json') if (ROOT/'docs/reviews/generation-heldout-v2-owner.json').exists() else None
+    generation_test_approved=(ROOT/'docs/reviews/generation-heldout-owner.json').exists()
+    generation_approved=(ROOT/'docs/reviews/generation-calibration-owner.json').exists()
+    generation=read('results/generation-dev.json') if (ROOT/'results/generation-dev.json').exists() else None
     labels={'flat_rag':'Flat RAG','no_retrieval':'Closed-book control','graph16':'Graph v1','flat16':'Plain flat','seed_only':'Three vector seeds only'}
     text=['# LexGraph-PK complete benchmark comparison','',
           'Generated from saved result files; no new model calls or benchmark reruns. Percentages include exact numerators/denominators. Compare approaches within the same panel: corpus, question set and metric change between panels.', '',
@@ -88,7 +98,34 @@ def main():
         text+=table(['Approach/configuration','Evidence recall','All-required coverage','Failures'],
                     [[s]+[value(v['splits'][split][k]) for k in ('gold_unit_recall','all_required_recall')]+[v['splits'][split]['failures']] for s,v in report['systems'].items()])
     text+=['Both directed candidates (reference-first/vector-first) are included above. Dev selection chose reference-first using family-macro all-required recall at 16, then macro recall, then its predefined tie break. Dev 100% is not held-out 100%.', '',
-           '## 7. Reproducibility, unmeasured approaches and sources', '']
+           ]
+    if generation:
+        text+=['## 7. Spec 006 development generation calibration — '+('owner approved' if generation_approved else 'human review pending'), '',
+               'These are 35 development outputs over 14 approved dev questions across five system/panel combinations. They are not held-out answer scores or final Spec 006 acceptance; calibration approval is recorded separately from immutable original reports. Historical and edition-point contexts are separate. The same generation/verifier flow applies to all approaches within a panel.', '']
+        text+=table(['Panel/approach','Dev cases','Released accuracy','Candidate accuracy','Released citation support','Citation completeness','Rejected claims','Failures'],
+                    [[name,v['aggregate']['attempted'],value(v['aggregate']['accuracy']),value(v['candidate_aggregate']['accuracy']),value(v['aggregate']['support_precision']),value(v['aggregate']['citation_completeness']),v['verifier']['rejected_claims'],v['aggregate']['failures']] for name,v in generation['systems'].items()])
+    if generation_test:
+        text+=['## 8. Spec 006 held-out generation — '+('owner reviewed' if generation_test_approved else 'human judgment review pending'),'',
+               'Historical43 graph v1/plain flat and fresh149 directed/routed/plain flat use the same frozen generation/verifier flow within their respective panels. These new answer runs are separate from the original flat RAG baseline and retrieval-only panels. Candidate metrics expose verifier filtering effects. Raw first-run scores remain unchanged by subsequent review.', '']
+        text+=table(['Panel/approach','Cases','Released accuracy','Candidate accuracy','Cited-claim support','Citation completeness','Evidence recall','All-case judged date correctness','Rejected claims','Failures'],
+                    [[name,v['aggregate']['attempted'],value(v['aggregate']['accuracy']),value(v['candidate_aggregate']['accuracy']),value(v['aggregate']['support_precision']),value(v['aggregate']['citation_completeness']),value(v['aggregate']['retrieval_recall']),value(v['all_case_judged_date_correctness']),v['verifier']['rejected_claims'],v['aggregate']['failures']] for name,v in generation_test['systems'].items()])
+    if generation_followup:
+        text+=['### Conditional judge follow-up — generated answers unchanged','',
+               'One sequential follow-up attempt was allowed only for failed judge requests. This is a conditional completion of judgments, not a new independent benchmark or a generation retry. All original answers and pipeline failures remain unchanged; the first-run reports above retain their pending judgments. New decisions require owner review. Provider reliability differs across runs, so these rows do not isolate retrieval quality.', '']
+        text+=table(['Panel/approach','Cases','Released accuracy','Candidate accuracy','Cited-claim support','Citation completeness','Evidence recall','Pipeline failures','Pending answer judgments'],
+                    [[name,v['aggregate']['attempted'],value(v['aggregate']['accuracy']),value(v['candidate_aggregate']['accuracy']),value(v['aggregate']['support_precision']),value(v['aggregate']['citation_completeness']),value(v['aggregate']['retrieval_recall']),v['aggregate']['failures'],v['aggregate']['accuracy'].get('pending',0)] for name,v in generation_followup['systems'].items()])
+    if generation_followup_audit:
+        text+=['### Post-hoc shared-success diagnostic — conditional, not primary','',
+               'Restrict each panel to the same cases where every compared system completed its answer pipeline and has a released-answer judgment. Selection uses availability only, never accuracy. This excludes 19 fresh cases and 14 historical cases, including provider failures and pending judgments. It is an exploratory reliability diagnostic chosen after observing provider faults, not a replacement for the complete fixed-denominator benchmark. It cannot establish statistical superiority or remove same-model judging bias.', '']
+        text+=table(['Panel/approach','Shared cases','Answer accuracy','Cited-claim support','Citation completeness'],
+                    [[name,panel['included_cases'],value(metrics['accuracy']),value(metrics['support_precision']),value(metrics['citation_completeness'])]
+                     for panel in generation_followup_audit['shared_success_diagnostic'].values() for name,metrics in panel['systems'].items()])
+    if generation_v2:
+        text+=['### Two remaining judge retries — '+('owner reviewed' if generation_v2_approved else 'supplemental owner review pending'),'',
+               'The owner approved the available judgments in the preceding pack and authorized retrying the two unavailable directed judgments. Two sequential requests completed them. No answer, support decision, retrieval result, successful judgment or pipeline failure was changed. These are separate conditional scores; supplemental review status is recorded separately. The preceding shared-success diagnostic remains the original 130-case analysis.', '']
+        text+=table(['Panel/approach','Cases','Released accuracy','Cited-claim support','Citation completeness','Pipeline failures','Missing model judgments'],
+                    [[name,v['aggregate']['attempted'],value(v['aggregate']['accuracy']),value(v['aggregate']['support_precision']),value(v['aggregate']['citation_completeness']),v['aggregate']['failures'],v['aggregate']['accuracy'].get('pending',0)] for name,v in generation_v2['systems'].items()])
+    text+=[f"## {9 if generation_test else (8 if generation else 7)}. Reproducibility, unmeasured approaches and sources",'']
     replay_rows=[]
     for name,live in [('retrieval-replay',original),('expanded-retrieval-replay',expanded),('directed-fresh-replay',fresh)]:
         replay=read('results/'+name+'.json')
@@ -99,14 +136,22 @@ def main():
     text+=table(['Cached replay','Result','Query provider calls'],replay_rows)
     graph=read('results/graph-query-eval.json')
     text += [f"Deterministic Graph API: {graph['passed']}/{graph['attempted']} query checks; {sum(x['passed'] for x in graph['relation_boundary_checks'])}/{len(graph['relation_boundary_checks'])} relation-boundary checks. These are functional correctness tests, not answer/retrieval benchmark accuracy.", '',
-             'LEGAL-UQA: 619 acquired pairs remain quarantined and unscored. Spec 006 citation-constrained graph generation/verifier has not been implemented, so improved-graph answer accuracy, semantic citation faithfulness and generated-answer temporal correctness are not yet measured. Billed monetary cost is not available in the saved reports.', '',
+             'LEGAL-UQA: 619 acquired pairs remain quarantined and unscored. Spec 006 generation/verifier implementation and owner-approved dev calibration exist. Any completed new held-out generation scores appear separately above with review status; final acceptance requires the owner judgment review. No generation score may be inferred from retrieval recall. Billed monetary cost is not available in the saved reports.', '',
              'Sources (SHA-256 hashes are in the accompanying JSON):','']
     text += ['- ['+s+'](../'+s+')' for s in sources]
     result={'kind':'Consolidation of saved benchmark/calibration results; no new scores or model calls','source_sha256':sources,
             'answer_heldout':answer_data,'original_retrieval':original['systems'],'expanded_retrieval':expanded['systems'],
             'fresh_first_run':fresh['systems'],'fresh_conditional_numeric_audit':audit['conditional_aggregates'],
             'baseline_development':dev_data,'directed_development':calibration['systems'],
-            'limitations':['Different panels/corpora/metrics must not be pooled or compared as a single trend','Answer accuracy is normalized judge points; retrieval recall is evidence coverage','First-run failures remain primary; retries and numeric audit are explicitly conditional','No improved-graph generated-answer or LEGAL-UQA results exist']}
+            'generation_development':generation['systems'] if generation else None,
+            'generation_development_owner_approved':generation_approved,
+            'generation_heldout':generation_test['systems'] if generation_test else None,
+            'generation_heldout_conditional_judge_followup':generation_followup['systems'] if generation_followup else None,
+            'generation_heldout_shared_success_diagnostic':generation_followup_audit['shared_success_diagnostic'] if generation_followup_audit else None,
+            'generation_heldout_conditional_judge_followup_v2':generation_v2['systems'] if generation_v2 else None,
+            'generation_heldout_v2_owner_reviewed':bool(generation_v2_approved),
+            'generation_heldout_owner_reviewed':generation_test_approved,
+            'limitations':['Different panels/corpora/metrics must not be pooled or compared as a single trend','Answer accuracy is normalized judge points; retrieval recall is evidence coverage','First-run failures remain primary; retries and numeric audit are explicitly conditional','LEGAL-UQA remains unscored; any new graph-generated answer runs and their review status are separate from retrieval panels']}
     (ROOT/'docs/benchmark-comparison.md').write_text('\n'.join(text)+'\n')
     (ROOT/'results/benchmark-comparison.json').write_text(json.dumps(result,indent=2)+'\n')
     print(json.dumps({'markdown':'docs/benchmark-comparison.md','json':'results/benchmark-comparison.json','verified_source_files':len(sources),'new_model_calls':0}))

@@ -1,0 +1,645 @@
+{
+  "kind": "Offline audit of separate judge follow-up; original scores and all generated answers preserved",
+  "batch": "results/runs/generation-test-20261014T164952Z-9b212981/judge-followup-v1/judge-followup-v2",
+  "verified_unchanged_answers": 533,
+  "changed_judgment_cases": 2,
+  "all_conditional_scores_and_reports_recomputed": true,
+  "model_calls": 0,
+  "embedding_calls": 0,
+  "conditional_summary_sha256": "211dbcd1b6f991da9a689aaa072b41822d74cae680ea53c4d3d734da1e8975c5",
+  "shared_success_diagnostic": {
+    "historical": {
+      "kind": "Post-hoc diagnostic, conditional on every compared system succeeding and having a released-answer judgment; not the primary benchmark",
+      "included_case_ids": [
+        "original/006",
+        "original/009",
+        "original/010",
+        "original/011",
+        "original/012",
+        "original/013",
+        "original/014",
+        "original/015",
+        "original/016",
+        "original/020",
+        "original/021",
+        "original/022",
+        "original/023",
+        "original/024",
+        "original/026",
+        "original/027",
+        "original/028",
+        "original/029",
+        "original/031",
+        "original/033",
+        "original/034",
+        "original/035",
+        "original/036",
+        "original/038",
+        "original/039",
+        "original/043",
+        "original/045",
+        "original/046",
+        "original/047"
+      ],
+      "included_cases": 29,
+      "excluded_case_ids": [
+        "original/005",
+        "original/007",
+        "original/008",
+        "original/025",
+        "original/030",
+        "original/032",
+        "original/037",
+        "original/040",
+        "original/041",
+        "original/042",
+        "original/044",
+        "original/048",
+        "original/049",
+        "original/050"
+      ],
+      "systems": {
+        "historical/graph_v1": {
+          "accuracy": {
+            "numerator": 52,
+            "denominator": 58,
+            "value": 0.896551724137931,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "temporal": {
+            "numerator": 26,
+            "denominator": 29,
+            "value": 0.896551724137931,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "required_abstention": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 28,
+            "reason": null
+          },
+          "citation_resolution": {
+            "numerator": 86,
+            "denominator": 86,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 4,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 86,
+            "denominator": 86,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 4,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 86,
+            "denominator": 86,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 4,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 50,
+            "denominator": 50,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 4,
+            "reason": null
+          },
+          "citation_completeness": {
+            "numerator": 21,
+            "denominator": 28,
+            "value": 0.75,
+            "pending": 0,
+            "excluded": 1,
+            "reason": null
+          },
+          "retrieval_recall": {
+            "numerator": 46,
+            "denominator": 47,
+            "value": 0.9787234042553191,
+            "pending": 0,
+            "excluded": 1,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 27,
+            "denominator": 28,
+            "value": 0.9642857142857143,
+            "pending": 0,
+            "excluded": 1,
+            "reason": null
+          },
+          "attempted": 29,
+          "failures": 0
+        },
+        "historical/plain_flat": {
+          "accuracy": {
+            "numerator": 51,
+            "denominator": 58,
+            "value": 0.8793103448275862,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "temporal": {
+            "numerator": 26,
+            "denominator": 29,
+            "value": 0.896551724137931,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "required_abstention": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 28,
+            "reason": null
+          },
+          "citation_resolution": {
+            "numerator": 76,
+            "denominator": 76,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 4,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 76,
+            "denominator": 76,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 4,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 76,
+            "denominator": 76,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 4,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 46,
+            "denominator": 46,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 4,
+            "reason": null
+          },
+          "citation_completeness": {
+            "numerator": 20,
+            "denominator": 28,
+            "value": 0.7142857142857143,
+            "pending": 0,
+            "excluded": 1,
+            "reason": null
+          },
+          "retrieval_recall": {
+            "numerator": 47,
+            "denominator": 47,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 1,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 28,
+            "denominator": 28,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 1,
+            "reason": null
+          },
+          "attempted": 29,
+          "failures": 0
+        }
+      }
+    },
+    "fresh": {
+      "kind": "Post-hoc diagnostic, conditional on every compared system succeeding and having a released-answer judgment; not the primary benchmark",
+      "included_case_ids": [
+        "fresh/001",
+        "fresh/002",
+        "fresh/003",
+        "fresh/005",
+        "fresh/006",
+        "fresh/007",
+        "fresh/008",
+        "fresh/009",
+        "fresh/011",
+        "fresh/012",
+        "fresh/013",
+        "fresh/014",
+        "fresh/015",
+        "fresh/016",
+        "fresh/017",
+        "fresh/018",
+        "fresh/019",
+        "fresh/020",
+        "fresh/021",
+        "fresh/022",
+        "fresh/023",
+        "fresh/026",
+        "fresh/027",
+        "fresh/028",
+        "fresh/030",
+        "fresh/031",
+        "fresh/033",
+        "fresh/034",
+        "fresh/035",
+        "fresh/036",
+        "fresh/037",
+        "fresh/038",
+        "fresh/039",
+        "fresh/040",
+        "fresh/041",
+        "fresh/042",
+        "fresh/044",
+        "fresh/045",
+        "fresh/046",
+        "fresh/048",
+        "fresh/049",
+        "fresh/050",
+        "fresh/051",
+        "fresh/052",
+        "fresh/053",
+        "fresh/054",
+        "fresh/055",
+        "fresh/056",
+        "fresh/057",
+        "fresh/058",
+        "fresh/059",
+        "fresh/060",
+        "fresh/061",
+        "fresh/062",
+        "fresh/063",
+        "fresh/064",
+        "fresh/065",
+        "fresh/066",
+        "fresh/067",
+        "fresh/068",
+        "fresh/069",
+        "fresh/070",
+        "fresh/071",
+        "fresh/072",
+        "fresh/073",
+        "fresh/074",
+        "fresh/075",
+        "fresh/076",
+        "fresh/077",
+        "fresh/078",
+        "fresh/079",
+        "fresh/081",
+        "fresh/082",
+        "fresh/083",
+        "fresh/084",
+        "fresh/085",
+        "fresh/086",
+        "fresh/088",
+        "fresh/089",
+        "fresh/090",
+        "fresh/091",
+        "fresh/092",
+        "fresh/093",
+        "fresh/094",
+        "fresh/095",
+        "fresh/096",
+        "fresh/097",
+        "fresh/098",
+        "fresh/099",
+        "fresh/100",
+        "fresh/101",
+        "fresh/105",
+        "fresh/107",
+        "fresh/108",
+        "fresh/109",
+        "fresh/110",
+        "fresh/113",
+        "fresh/114",
+        "fresh/115",
+        "fresh/116",
+        "fresh/117",
+        "fresh/118",
+        "fresh/119",
+        "fresh/120",
+        "fresh/121",
+        "fresh/122",
+        "fresh/123",
+        "fresh/124",
+        "fresh/125",
+        "fresh/126",
+        "fresh/127",
+        "fresh/128",
+        "fresh/129",
+        "fresh/130",
+        "fresh/131",
+        "fresh/132",
+        "fresh/133",
+        "fresh/134",
+        "fresh/135",
+        "fresh/136",
+        "fresh/137",
+        "fresh/138",
+        "fresh/139",
+        "fresh/140",
+        "fresh/141",
+        "fresh/142",
+        "fresh/144",
+        "fresh/145",
+        "fresh/146",
+        "fresh/147",
+        "fresh/148",
+        "fresh/149"
+      ],
+      "included_cases": 132,
+      "excluded_case_ids": [
+        "fresh/004",
+        "fresh/010",
+        "fresh/024",
+        "fresh/025",
+        "fresh/029",
+        "fresh/032",
+        "fresh/043",
+        "fresh/047",
+        "fresh/080",
+        "fresh/087",
+        "fresh/102",
+        "fresh/103",
+        "fresh/104",
+        "fresh/106",
+        "fresh/111",
+        "fresh/112",
+        "fresh/143"
+      ],
+      "systems": {
+        "fresh/directed": {
+          "accuracy": {
+            "numerator": 239,
+            "denominator": 264,
+            "value": 0.9053030303030303,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 132,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 5,
+            "denominator": 5,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 127,
+            "reason": null
+          },
+          "citation_resolution": {
+            "numerator": 210,
+            "denominator": 210,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 14,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 210,
+            "denominator": 210,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 14,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 210,
+            "denominator": 210,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 14,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 201,
+            "denominator": 201,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 14,
+            "reason": null
+          },
+          "citation_completeness": {
+            "numerator": 179,
+            "denominator": 203,
+            "value": 0.8817733990147784,
+            "pending": 0,
+            "excluded": 5,
+            "reason": null
+          },
+          "retrieval_recall": {
+            "numerator": 194,
+            "denominator": 203,
+            "value": 0.9556650246305419,
+            "pending": 0,
+            "excluded": 5,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 118,
+            "denominator": 127,
+            "value": 0.9291338582677166,
+            "pending": 0,
+            "excluded": 5,
+            "reason": null
+          },
+          "attempted": 132,
+          "failures": 0
+        },
+        "fresh/routed_flat": {
+          "accuracy": {
+            "numerator": 244,
+            "denominator": 264,
+            "value": 0.9242424242424242,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 132,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 5,
+            "denominator": 5,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 127,
+            "reason": null
+          },
+          "citation_resolution": {
+            "numerator": 202,
+            "denominator": 202,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 13,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 202,
+            "denominator": 202,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 13,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 202,
+            "denominator": 202,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 13,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 201,
+            "denominator": 201,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 13,
+            "reason": null
+          },
+          "citation_completeness": {
+            "numerator": 179,
+            "denominator": 203,
+            "value": 0.8817733990147784,
+            "pending": 0,
+            "excluded": 5,
+            "reason": null
+          },
+          "retrieval_recall": {
+            "numerator": 194,
+            "denominator": 203,
+            "value": 0.9556650246305419,
+            "pending": 0,
+            "excluded": 5,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 119,
+            "denominator": 127,
+            "value": 0.937007874015748,
+            "pending": 0,
+            "excluded": 5,
+            "reason": null
+          },
+          "attempted": 132,
+          "failures": 0
+        },
+        "fresh/plain_flat": {
+          "accuracy": {
+            "numerator": 232,
+            "denominator": 264,
+            "value": 0.8787878787878788,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 132,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 5,
+            "denominator": 5,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 127,
+            "reason": null
+          },
+          "citation_resolution": {
+            "numerator": 191,
+            "denominator": 191,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 19,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 191,
+            "denominator": 191,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 19,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 191,
+            "denominator": 191,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 19,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 191,
+            "denominator": 191,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 19,
+            "reason": null
+          },
+          "citation_completeness": {
+            "numerator": 166,
+            "denominator": 203,
+            "value": 0.8177339901477833,
+            "pending": 0,
+            "excluded": 5,
+            "reason": null
+          },
+          "retrieval_recall": {
+            "numerator": 188,
+            "denominator": 203,
+            "value": 0.9261083743842364,
+            "pending": 0,
+            "excluded": 5,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 114,
+            "denominator": 127,
+            "value": 0.8976377952755905,
+            "pending": 0,
+            "excluded": 5,
+            "reason": null
+          },
+          "attempted": 132,
+          "failures": 0
+        }
+      }
+    }
+  },
+  "human_review_completed": false
+}

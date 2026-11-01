@@ -32,3 +32,17 @@ blinded gold judge. Same configured model is a correlated judge limitation.
 Answer strings are deterministic compositions of checked claims; raw candidates
 are separately evaluated to make filtering effects visible. All model logs and
 passages go under ignored results/runs; tracked reports contain hashes/aggregates.
+
+## Implementation validation
+
+32 new adversarial checks and 184 relevant regression checks pass; the existing
+11-fixture smoke hash is unchanged. Unknown-article CLI abstains with zero model
+calls. Held-out gate rejected an unapproved run before calls. Build frozen in
+7101816 with source/configuration manifest; development execution is in progress.
+
+Live dev and independent replay complete: 35 outputs, zero pipeline failures,
+87 actual chat attempts, zero embedding calls, unchanged three graph/vector stores.
+One support verifier/gold judge disagreement is retained for owner review. Separate
+synthetic live support probe passes; independent replay matches all 35 records and
+five reports with zero calls. Held-out and final acceptance remain pending human
+calibration and judgment review. No tuning from held-out results.

@@ -407,3 +407,56 @@ calls: all seven original dev plus deterministic type-stratified seven expanded
 cases (3 lookup, 2 multi-provision, 2 reference). New held-out answer calls wait
 for owner review of these actual calibration outputs. No new legal/gold approval
 or Spec 007 work is needed for implementation.
+
+## ADR 037 — Distinguish support validation from legal benchmark scores (2026-10-14)
+
+The first development calibration outputs did not require semantic rejections.
+Add a separate live synthetic verifier probe: an exact supplied synthetic quotation
+and an unrelated literal phrase, both using explicitly synthetic fixture evidence.
+This is additional development validation selected after those outputs, never
+new legal gold or a blind performance score. Preserve its actual decisions and
+attach them to the concrete owner calibration pack. Do not change frozen prompts,
+retrieval or real gold. An independent zero-call replay also re-executes successful
+pipelines from caches; unreproducible network failures must be explicitly preserved,
+not described as re-executed successes.
+
+## ADR 038 — Preserve verifier/judge disagreement and conditional acceptance (2026-10-14)
+
+The frozen 35-output dev run has zero pipeline failures. Historical graph/flat
+and expanded directed/routed flat score 14/14 accuracy points; expanded plain flat
+12/14. In routed-flat expanded/137, the support verifier rejects one claim the
+independent gold judge regards as supported. Citation completeness decreases
+15/15 to 14/15 while accuracy stays 14/14. Preserve both judgments and highlight
+possible false-positive withholding for actual owner calibration, not an automatic
+faithfulness improvement. No prompts/gold/retrieval were changed after dev calls.
+Independent cached pipeline replay matches all 35 records/five reports with zero
+calls. Synthetic probe passes separately. Record implementation validation and
+pending human/held-out gates; do not claim final Spec 006 acceptance or start 007.
+
+## ADR 039 — Keep provider faults and response-usage limits explicit (2026-10-14)
+
+The first completed historical answer panels contain provider timeouts and rate
+limits, including missing gold-judge decisions. Preserve them in the first-run
+reports; pending judgments remain null, not invented zero/correct grades. Any
+follow-up provider attempts must be a separate conditional view. Review preparation
+corrects the reused development-only pack heading for held-out records without
+changing questions, outputs, prompts or scores, and indexes verifier/gold-judge
+disagreements. Audit token usage as known response metadata: failed RPC usage is
+unknown, and cached responses can repeat across logical outputs. Raw zero-token
+initialization placeholders do not measure failed-call usage or monetary cost.
+
+## ADR 040 — Replay the recorded runtime clock (2026-10-15)
+
+Resuming after midnight exposed a replay mismatch in original/020: the explicit legal query date stayed fixed, but a current-date hint recorded yesterday differed from the replay clock. The standalone replay now injects the original recorded current anchor (or recorded assumed date) through the existing retriever today parameter. No original output, score, query date, frozen implementation or prompt is changed. Judge RPC failures remain preserved and explicitly unreplayed; successful generation/support can still be checked independently. Four targeted replay/review tests passed in 0.13s, including a cross-day explicit-date regression.
+
+## ADR 041 — Complete failed judges in a separate conditional view (2026-10-15)
+
+All 533 held-out first attempts are immutable: 33 pipeline failures and 23 missing released-answer judgments remain in the primary report. There are 26 distinct failed released/candidate judge requests. Allow one sequential follow-up per failed request, using the exact frozen judge and saved answers. Never regenerate answers, recheck claim support, retry pipeline failures or replace successful judgments. Publish derived scores separately as conditional judge completion, preserving all primary denominators/failures and requiring human review of new decisions. The first-pass five report hashes independently replay exactly: 477 full pipelines plus 23 generation/support-only outputs; 33 network failures explicitly unreplayed. Same-model correlation, time-varying provider reliability and unknown billed usage remain limitations.
+
+## ADR 042 — Label shared-success results as exploratory (2026-10-15)
+
+Provider reliability differed materially: fresh directed 15 pipeline failures, routed flat two, plain flat one. Even after the single judge follow-up, two directed judgments remain unavailable. Preserve all full-denominator rows and pending values. Add a post-hoc paired availability diagnostic using only cases where every compared system completed and has a released-answer judgment: 130 fresh and 29 historical cases. Selection never uses accuracy or support scores. Label the diagnostic conditional/exploratory, retain excluded IDs, and do not claim statistical superiority, an independent benchmark, or improved primary scores. All 533 generated answers are unchanged; a zero-call audit recomputes each conditional score/report.
+
+## ADR 043 — Bind available-judgment approval and isolate the final retries (2026-10-16)
+
+Owner response "yes i approve proceed" approves the previously presented available judgments and authorizes the proposed two sequential judge retries. Bind that approval to the exact reviewed pack and five report hashes, explicitly excluding unseen future judgments. Preserve every earlier report and answer. A separately named v2 follow-up made two successful requests, grading fresh/042 at 2/2 and fresh/139 at 1/2. New review scope is these two judgments only; all prior approvals persist. Do not infer approval of unseen judgments or start Spec 007 before Spec 006 acceptance.

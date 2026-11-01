@@ -1,0 +1,5273 @@
+{
+  "kind": "Spec 006 test evaluation; human review pending",
+  "batch": "results/runs/generation-test-20261014T164952Z-9b212981",
+  "configuration_sha256": "923c3f99ceddd647c8b971aebfad4a4ed1cef60f9dc005e21320d5ddc5301420",
+  "systems": {
+    "historical/graph_v1": {
+      "kind": "Spec 006 generation evaluation; pending human review",
+      "system_type": "lexgraph",
+      "aggregate": {
+        "accuracy": {
+          "numerator": 58,
+          "denominator": 86,
+          "value": null,
+          "pending": 1,
+          "excluded": 0,
+          "reason": "judgment-pending"
+        },
+        "temporal": {
+          "numerator": 29,
+          "denominator": 43,
+          "value": null,
+          "pending": 1,
+          "excluded": 0,
+          "reason": "judgment-pending"
+        },
+        "required_abstention": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 42,
+          "reason": null
+        },
+        "citation_resolution": {
+          "numerator": 107,
+          "denominator": 107,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 14,
+          "reason": null
+        },
+        "citation_membership": {
+          "numerator": 107,
+          "denominator": 107,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 14,
+          "reason": null
+        },
+        "citation_date": {
+          "numerator": 107,
+          "denominator": 107,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 14,
+          "reason": null
+        },
+        "support_precision": {
+          "numerator": 58,
+          "denominator": 59,
+          "value": null,
+          "pending": 1,
+          "excluded": 14,
+          "reason": "judgment-pending"
+        },
+        "citation_completeness": {
+          "numerator": 24,
+          "denominator": 42,
+          "value": null,
+          "pending": 1,
+          "excluded": 1,
+          "reason": "judgment-pending"
+        },
+        "retrieval_recall": {
+          "numerator": 69,
+          "denominator": 71,
+          "value": 0.971830985915493,
+          "pending": 0,
+          "excluded": 1,
+          "reason": null
+        },
+        "all_gold_recall": {
+          "numerator": 40,
+          "denominator": 42,
+          "value": 0.9523809523809523,
+          "pending": 0,
+          "excluded": 1,
+          "reason": null
+        },
+        "attempted": 43,
+        "failures": 8
+      },
+      "candidate_aggregate": {
+        "accuracy": {
+          "numerator": 66,
+          "denominator": 86,
+          "value": null,
+          "pending": 2,
+          "excluded": 0,
+          "reason": "judgment-pending"
+        },
+        "temporal": {
+          "numerator": 33,
+          "denominator": 43,
+          "value": null,
+          "pending": 2,
+          "excluded": 0,
+          "reason": "judgment-pending"
+        },
+        "required_abstention": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 42,
+          "reason": null
+        },
+        "citation_resolution": {
+          "numerator": 119,
+          "denominator": 119,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 9,
+          "reason": null
+        },
+        "citation_membership": {
+          "numerator": 119,
+          "denominator": 119,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 9,
+          "reason": null
+        },
+        "citation_date": {
+          "numerator": 119,
+          "denominator": 119,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 9,
+          "reason": null
+        },
+        "support_precision": {
+          "numerator": 68,
+          "denominator": 70,
+          "value": null,
+          "pending": 2,
+          "excluded": 9,
+          "reason": "judgment-pending"
+        },
+        "citation_completeness": {
+          "numerator": 27,
+          "denominator": 42,
+          "value": null,
+          "pending": 2,
+          "excluded": 1,
+          "reason": "judgment-pending"
+        },
+        "retrieval_recall": {
+          "numerator": 69,
+          "denominator": 71,
+          "value": 0.971830985915493,
+          "pending": 0,
+          "excluded": 1,
+          "reason": null
+        },
+        "all_gold_recall": {
+          "numerator": 40,
+          "denominator": 42,
+          "value": 0.9523809523809523,
+          "pending": 0,
+          "excluded": 1,
+          "reason": null
+        },
+        "attempted": 43,
+        "failures": 3
+      },
+      "strata": {
+        "multi-hop": {
+          "accuracy": {
+            "numerator": 20,
+            "denominator": 30,
+            "value": 0.6666666666666666,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "temporal": {
+            "numerator": 10,
+            "denominator": 15,
+            "value": 0.6666666666666666,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 15,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 57,
+            "denominator": 57,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 5,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 57,
+            "denominator": 57,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 5,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 57,
+            "denominator": 57,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 5,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 30,
+            "denominator": 30,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 5,
+            "reason": null
+          },
+          "citation_completeness": {
+            "numerator": 6,
+            "denominator": 15,
+            "value": 0.4,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "retrieval_recall": {
+            "numerator": 35,
+            "denominator": 37,
+            "value": 0.9459459459459459,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 13,
+            "denominator": 15,
+            "value": 0.8666666666666667,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 15,
+          "failures": 1
+        },
+        "schedule-exemption": {
+          "accuracy": {
+            "numerator": 14,
+            "denominator": 30,
+            "value": null,
+            "pending": 1,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "temporal": {
+            "numerator": 7,
+            "denominator": 15,
+            "value": null,
+            "pending": 1,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 15,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 9,
+            "denominator": 9,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 7,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 9,
+            "denominator": 9,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 7,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 9,
+            "denominator": 9,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 7,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 7,
+            "denominator": 8,
+            "value": null,
+            "pending": 1,
+            "excluded": 7,
+            "reason": "judgment-pending"
+          },
+          "citation_completeness": {
+            "numerator": 7,
+            "denominator": 15,
+            "value": null,
+            "pending": 1,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "retrieval_recall": {
+            "numerator": 22,
+            "denominator": 22,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 15,
+            "denominator": 15,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 15,
+          "failures": 7
+        },
+        "temporal": {
+          "accuracy": {
+            "numerator": 24,
+            "denominator": 26,
+            "value": 0.9230769230769231,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "temporal": {
+            "numerator": 12,
+            "denominator": 13,
+            "value": 0.9230769230769231,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "required_abstention": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 12,
+            "reason": null
+          },
+          "citation_resolution": {
+            "numerator": 41,
+            "denominator": 41,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 41,
+            "denominator": 41,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 41,
+            "denominator": 41,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 21,
+            "denominator": 21,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "citation_completeness": {
+            "numerator": 11,
+            "denominator": 12,
+            "value": 0.9166666666666666,
+            "pending": 0,
+            "excluded": 1,
+            "reason": null
+          },
+          "retrieval_recall": {
+            "numerator": 12,
+            "denominator": 12,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 1,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 12,
+            "denominator": 12,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 1,
+            "reason": null
+          },
+          "attempted": 13,
+          "failures": 0
+        }
+      },
+      "candidate_strata": {
+        "multi-hop": {
+          "accuracy": {
+            "numerator": 22,
+            "denominator": 30,
+            "value": 0.7333333333333333,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "temporal": {
+            "numerator": 11,
+            "denominator": 15,
+            "value": 0.7333333333333333,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 15,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 63,
+            "denominator": 63,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 4,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 63,
+            "denominator": 63,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 4,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 63,
+            "denominator": 63,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 4,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 35,
+            "denominator": 35,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 4,
+            "reason": null
+          },
+          "citation_completeness": {
+            "numerator": 7,
+            "denominator": 15,
+            "value": 0.4666666666666667,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "retrieval_recall": {
+            "numerator": 35,
+            "denominator": 37,
+            "value": 0.9459459459459459,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 13,
+            "denominator": 15,
+            "value": 0.8666666666666667,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 15,
+          "failures": 0
+        },
+        "schedule-exemption": {
+          "accuracy": {
+            "numerator": 20,
+            "denominator": 30,
+            "value": null,
+            "pending": 2,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "temporal": {
+            "numerator": 10,
+            "denominator": 15,
+            "value": null,
+            "pending": 2,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 15,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 15,
+            "denominator": 15,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 3,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 15,
+            "denominator": 15,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 3,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 15,
+            "denominator": 15,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 3,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 12,
+            "denominator": 14,
+            "value": null,
+            "pending": 2,
+            "excluded": 3,
+            "reason": "judgment-pending"
+          },
+          "citation_completeness": {
+            "numerator": 9,
+            "denominator": 15,
+            "value": null,
+            "pending": 2,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "retrieval_recall": {
+            "numerator": 22,
+            "denominator": 22,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 15,
+            "denominator": 15,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 15,
+          "failures": 3
+        },
+        "temporal": {
+          "accuracy": {
+            "numerator": 24,
+            "denominator": 26,
+            "value": 0.9230769230769231,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "temporal": {
+            "numerator": 12,
+            "denominator": 13,
+            "value": 0.9230769230769231,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "required_abstention": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 12,
+            "reason": null
+          },
+          "citation_resolution": {
+            "numerator": 41,
+            "denominator": 41,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 41,
+            "denominator": 41,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 41,
+            "denominator": 41,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 21,
+            "denominator": 21,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "citation_completeness": {
+            "numerator": 11,
+            "denominator": 12,
+            "value": 0.9166666666666666,
+            "pending": 0,
+            "excluded": 1,
+            "reason": null
+          },
+          "retrieval_recall": {
+            "numerator": 12,
+            "denominator": 12,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 1,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 12,
+            "denominator": 12,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 1,
+            "reason": null
+          },
+          "attempted": 13,
+          "failures": 0
+        }
+      },
+      "all_case_judged_date_correctness": {
+        "numerator": 34,
+        "denominator": 43,
+        "value": null,
+        "pending": 1
+      },
+      "verifier": {
+        "candidate_claims": 70,
+        "rejected_claims": 11,
+        "released_claims": 59,
+        "rejection_rate": 0.15714285714285714,
+        "support_failures": 5,
+        "flagged_cases": 7,
+        "generation_calls_in_recorded_attempts": 42,
+        "support_calls_in_recorded_attempts": 34
+      },
+      "usage": {
+        "generation_input_tokens": 350158,
+        "generation_output_tokens": 62904,
+        "support_input_tokens": 120783,
+        "support_output_tokens": 29606,
+        "billed_cost": null
+      },
+      "human_review_required": [
+        "original/005",
+        "original/006",
+        "original/007",
+        "original/008",
+        "original/009",
+        "original/010",
+        "original/011",
+        "original/012",
+        "original/013",
+        "original/014",
+        "original/015",
+        "original/016",
+        "original/020",
+        "original/024",
+        "original/026",
+        "original/030",
+        "original/031",
+        "original/034",
+        "original/037",
+        "original/040",
+        "original/041",
+        "original/042",
+        "original/043",
+        "original/044",
+        "original/047",
+        "original/048",
+        "original/049",
+        "original/050"
+      ],
+      "human_review_completed": false,
+      "logical_sha256": "478e5974ac8f8f75507e574bfb13ffd4350740c423992e4e21d3ca91e9b3e539",
+      "report_directory": "results/runs/generation-test-20261014T164952Z-9b212981/historical/graph_v1"
+    },
+    "historical/plain_flat": {
+      "kind": "Spec 006 generation evaluation; pending human review",
+      "system_type": "flat_rag",
+      "aggregate": {
+        "accuracy": {
+          "numerator": 57,
+          "denominator": 86,
+          "value": null,
+          "pending": 4,
+          "excluded": 0,
+          "reason": "judgment-pending"
+        },
+        "temporal": {
+          "numerator": 29,
+          "denominator": 43,
+          "value": null,
+          "pending": 4,
+          "excluded": 0,
+          "reason": "judgment-pending"
+        },
+        "required_abstention": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 42,
+          "reason": null
+        },
+        "citation_resolution": {
+          "numerator": 97,
+          "denominator": 97,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 11,
+          "reason": null
+        },
+        "citation_membership": {
+          "numerator": 97,
+          "denominator": 97,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 11,
+          "reason": null
+        },
+        "citation_date": {
+          "numerator": 97,
+          "denominator": 97,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 11,
+          "reason": null
+        },
+        "support_precision": {
+          "numerator": 55,
+          "denominator": 62,
+          "value": null,
+          "pending": 4,
+          "excluded": 11,
+          "reason": "judgment-pending"
+        },
+        "citation_completeness": {
+          "numerator": 24,
+          "denominator": 42,
+          "value": null,
+          "pending": 4,
+          "excluded": 1,
+          "reason": "judgment-pending"
+        },
+        "retrieval_recall": {
+          "numerator": 71,
+          "denominator": 71,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 1,
+          "reason": null
+        },
+        "all_gold_recall": {
+          "numerator": 42,
+          "denominator": 42,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 1,
+          "reason": null
+        },
+        "attempted": 43,
+        "failures": 7
+      },
+      "candidate_aggregate": {
+        "accuracy": {
+          "numerator": 68,
+          "denominator": 86,
+          "value": null,
+          "pending": 4,
+          "excluded": 0,
+          "reason": "judgment-pending"
+        },
+        "temporal": {
+          "numerator": 34,
+          "denominator": 43,
+          "value": null,
+          "pending": 4,
+          "excluded": 0,
+          "reason": "judgment-pending"
+        },
+        "required_abstention": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 42,
+          "reason": null
+        },
+        "citation_resolution": {
+          "numerator": 121,
+          "denominator": 121,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 6,
+          "reason": null
+        },
+        "citation_membership": {
+          "numerator": 121,
+          "denominator": 121,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 6,
+          "reason": null
+        },
+        "citation_date": {
+          "numerator": 121,
+          "denominator": 121,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 6,
+          "reason": null
+        },
+        "support_precision": {
+          "numerator": 67,
+          "denominator": 74,
+          "value": null,
+          "pending": 4,
+          "excluded": 6,
+          "reason": "judgment-pending"
+        },
+        "citation_completeness": {
+          "numerator": 28,
+          "denominator": 42,
+          "value": null,
+          "pending": 4,
+          "excluded": 1,
+          "reason": "judgment-pending"
+        },
+        "retrieval_recall": {
+          "numerator": 71,
+          "denominator": 71,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 1,
+          "reason": null
+        },
+        "all_gold_recall": {
+          "numerator": 42,
+          "denominator": 42,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 1,
+          "reason": null
+        },
+        "attempted": 43,
+        "failures": 2
+      },
+      "strata": {
+        "multi-hop": {
+          "accuracy": {
+            "numerator": 19,
+            "denominator": 30,
+            "value": null,
+            "pending": 1,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "temporal": {
+            "numerator": 10,
+            "denominator": 15,
+            "value": null,
+            "pending": 1,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 15,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 50,
+            "denominator": 50,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 4,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 50,
+            "denominator": 50,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 4,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 50,
+            "denominator": 50,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 4,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 26,
+            "denominator": 28,
+            "value": null,
+            "pending": 1,
+            "excluded": 4,
+            "reason": "judgment-pending"
+          },
+          "citation_completeness": {
+            "numerator": 6,
+            "denominator": 15,
+            "value": null,
+            "pending": 1,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "retrieval_recall": {
+            "numerator": 37,
+            "denominator": 37,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 15,
+            "denominator": 15,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 15,
+          "failures": 2
+        },
+        "schedule-exemption": {
+          "accuracy": {
+            "numerator": 20,
+            "denominator": 30,
+            "value": null,
+            "pending": 3,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "temporal": {
+            "numerator": 10,
+            "denominator": 15,
+            "value": null,
+            "pending": 3,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 15,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 25,
+            "denominator": 25,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 25,
+            "denominator": 25,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 25,
+            "denominator": 25,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 15,
+            "denominator": 20,
+            "value": null,
+            "pending": 3,
+            "excluded": 2,
+            "reason": "judgment-pending"
+          },
+          "citation_completeness": {
+            "numerator": 10,
+            "denominator": 15,
+            "value": null,
+            "pending": 3,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "retrieval_recall": {
+            "numerator": 22,
+            "denominator": 22,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 15,
+            "denominator": 15,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 15,
+          "failures": 2
+        },
+        "temporal": {
+          "accuracy": {
+            "numerator": 18,
+            "denominator": 26,
+            "value": 0.6923076923076923,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "temporal": {
+            "numerator": 9,
+            "denominator": 13,
+            "value": 0.6923076923076923,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "required_abstention": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 12,
+            "reason": null
+          },
+          "citation_resolution": {
+            "numerator": 22,
+            "denominator": 22,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 5,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 22,
+            "denominator": 22,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 5,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 22,
+            "denominator": 22,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 5,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 14,
+            "denominator": 14,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 5,
+            "reason": null
+          },
+          "citation_completeness": {
+            "numerator": 8,
+            "denominator": 12,
+            "value": 0.6666666666666666,
+            "pending": 0,
+            "excluded": 1,
+            "reason": null
+          },
+          "retrieval_recall": {
+            "numerator": 12,
+            "denominator": 12,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 1,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 12,
+            "denominator": 12,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 1,
+            "reason": null
+          },
+          "attempted": 13,
+          "failures": 3
+        }
+      },
+      "candidate_strata": {
+        "multi-hop": {
+          "accuracy": {
+            "numerator": 22,
+            "denominator": 30,
+            "value": null,
+            "pending": 1,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "temporal": {
+            "numerator": 11,
+            "denominator": 15,
+            "value": null,
+            "pending": 1,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 15,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 58,
+            "denominator": 58,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 3,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 58,
+            "denominator": 58,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 3,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 58,
+            "denominator": 58,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 3,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 30,
+            "denominator": 32,
+            "value": null,
+            "pending": 1,
+            "excluded": 3,
+            "reason": "judgment-pending"
+          },
+          "citation_completeness": {
+            "numerator": 6,
+            "denominator": 15,
+            "value": null,
+            "pending": 1,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "retrieval_recall": {
+            "numerator": 37,
+            "denominator": 37,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 15,
+            "denominator": 15,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 15,
+          "failures": 1
+        },
+        "schedule-exemption": {
+          "accuracy": {
+            "numerator": 24,
+            "denominator": 30,
+            "value": null,
+            "pending": 3,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "temporal": {
+            "numerator": 12,
+            "denominator": 15,
+            "value": null,
+            "pending": 3,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 15,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 27,
+            "denominator": 27,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 27,
+            "denominator": 27,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 27,
+            "denominator": 27,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 17,
+            "denominator": 22,
+            "value": null,
+            "pending": 3,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "citation_completeness": {
+            "numerator": 12,
+            "denominator": 15,
+            "value": null,
+            "pending": 3,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "retrieval_recall": {
+            "numerator": 22,
+            "denominator": 22,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 15,
+            "denominator": 15,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 15,
+          "failures": 0
+        },
+        "temporal": {
+          "accuracy": {
+            "numerator": 22,
+            "denominator": 26,
+            "value": 0.8461538461538461,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "temporal": {
+            "numerator": 11,
+            "denominator": 13,
+            "value": 0.8461538461538461,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "required_abstention": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 12,
+            "reason": null
+          },
+          "citation_resolution": {
+            "numerator": 36,
+            "denominator": 36,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 3,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 36,
+            "denominator": 36,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 3,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 36,
+            "denominator": 36,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 3,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 20,
+            "denominator": 20,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 3,
+            "reason": null
+          },
+          "citation_completeness": {
+            "numerator": 10,
+            "denominator": 12,
+            "value": 0.8333333333333334,
+            "pending": 0,
+            "excluded": 1,
+            "reason": null
+          },
+          "retrieval_recall": {
+            "numerator": 12,
+            "denominator": 12,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 1,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 12,
+            "denominator": 12,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 1,
+            "reason": null
+          },
+          "attempted": 13,
+          "failures": 1
+        }
+      },
+      "all_case_judged_date_correctness": {
+        "numerator": 32,
+        "denominator": 43,
+        "value": null,
+        "pending": 4
+      },
+      "verifier": {
+        "candidate_claims": 74,
+        "rejected_claims": 12,
+        "released_claims": 62,
+        "rejection_rate": 0.16216216216216217,
+        "support_failures": 5,
+        "flagged_cases": 6,
+        "generation_calls_in_recorded_attempts": 42,
+        "support_calls_in_recorded_attempts": 37
+      },
+      "usage": {
+        "generation_input_tokens": 387175,
+        "generation_output_tokens": 69251,
+        "support_input_tokens": 108450,
+        "support_output_tokens": 31080,
+        "billed_cost": null
+      },
+      "human_review_required": [
+        "original/005",
+        "original/006",
+        "original/007",
+        "original/008",
+        "original/009",
+        "original/010",
+        "original/011",
+        "original/012",
+        "original/013",
+        "original/014",
+        "original/015",
+        "original/016",
+        "original/020",
+        "original/024",
+        "original/025",
+        "original/026",
+        "original/029",
+        "original/030",
+        "original/031",
+        "original/032",
+        "original/034",
+        "original/040",
+        "original/041",
+        "original/043",
+        "original/044",
+        "original/045",
+        "original/047",
+        "original/048",
+        "original/049"
+      ],
+      "human_review_completed": false,
+      "logical_sha256": "f893e55d2e94248506eeb255df94f5ceafadcde2d4687437cd83779defb0b48c",
+      "report_directory": "results/runs/generation-test-20261014T164952Z-9b212981/historical/plain_flat"
+    },
+    "fresh/directed": {
+      "kind": "Spec 006 generation evaluation; pending human review",
+      "system_type": "lexgraph",
+      "aggregate": {
+        "accuracy": {
+          "numerator": 220,
+          "denominator": 298,
+          "value": null,
+          "pending": 14,
+          "excluded": 0,
+          "reason": "judgment-pending"
+        },
+        "temporal": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "pending": 0,
+          "excluded": 149,
+          "reason": "not-applicable/zero-denominator"
+        },
+        "required_abstention": {
+          "numerator": 5,
+          "denominator": 5,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 144,
+          "reason": null
+        },
+        "citation_resolution": {
+          "numerator": 216,
+          "denominator": 216,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 29,
+          "reason": null
+        },
+        "citation_membership": {
+          "numerator": 216,
+          "denominator": 216,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 29,
+          "reason": null
+        },
+        "citation_date": {
+          "numerator": 216,
+          "denominator": 216,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 29,
+          "reason": null
+        },
+        "support_precision": {
+          "numerator": 183,
+          "denominator": 206,
+          "value": null,
+          "pending": 12,
+          "excluded": 29,
+          "reason": "judgment-pending"
+        },
+        "citation_completeness": {
+          "numerator": 162,
+          "denominator": 235,
+          "value": null,
+          "pending": 12,
+          "excluded": 5,
+          "reason": "judgment-pending"
+        },
+        "retrieval_recall": {
+          "numerator": 226,
+          "denominator": 235,
+          "value": 0.9617021276595744,
+          "pending": 0,
+          "excluded": 5,
+          "reason": null
+        },
+        "all_gold_recall": {
+          "numerator": 135,
+          "denominator": 144,
+          "value": 0.9375,
+          "pending": 0,
+          "excluded": 5,
+          "reason": null
+        },
+        "attempted": 149,
+        "failures": 15
+      },
+      "candidate_aggregate": {
+        "accuracy": {
+          "numerator": 225,
+          "denominator": 298,
+          "value": null,
+          "pending": 15,
+          "excluded": 0,
+          "reason": "judgment-pending"
+        },
+        "temporal": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "pending": 0,
+          "excluded": 149,
+          "reason": "not-applicable/zero-denominator"
+        },
+        "required_abstention": {
+          "numerator": 5,
+          "denominator": 5,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 144,
+          "reason": null
+        },
+        "citation_resolution": {
+          "numerator": 229,
+          "denominator": 229,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 27,
+          "reason": null
+        },
+        "citation_membership": {
+          "numerator": 229,
+          "denominator": 229,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 27,
+          "reason": null
+        },
+        "citation_date": {
+          "numerator": 229,
+          "denominator": 229,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 27,
+          "reason": null
+        },
+        "support_precision": {
+          "numerator": 192,
+          "denominator": 219,
+          "value": null,
+          "pending": 13,
+          "excluded": 27,
+          "reason": "judgment-pending"
+        },
+        "citation_completeness": {
+          "numerator": 165,
+          "denominator": 235,
+          "value": null,
+          "pending": 13,
+          "excluded": 5,
+          "reason": "judgment-pending"
+        },
+        "retrieval_recall": {
+          "numerator": 226,
+          "denominator": 235,
+          "value": 0.9617021276595744,
+          "pending": 0,
+          "excluded": 5,
+          "reason": null
+        },
+        "all_gold_recall": {
+          "numerator": 135,
+          "denominator": 144,
+          "value": 0.9375,
+          "pending": 0,
+          "excluded": 5,
+          "reason": null
+        },
+        "attempted": 149,
+        "failures": 13
+      },
+      "strata": {
+        "named-lookup": {
+          "accuracy": {
+            "numerator": 86,
+            "denominator": 100,
+            "value": null,
+            "pending": 3,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 50,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 50,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 47,
+            "denominator": 47,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 4,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 47,
+            "denominator": 47,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 4,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 47,
+            "denominator": 47,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 4,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 44,
+            "denominator": 47,
+            "value": null,
+            "pending": 3,
+            "excluded": 4,
+            "reason": "judgment-pending"
+          },
+          "citation_completeness": {
+            "numerator": 43,
+            "denominator": 50,
+            "value": null,
+            "pending": 3,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "retrieval_recall": {
+            "numerator": 50,
+            "denominator": 50,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 50,
+            "denominator": 50,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 50,
+          "failures": 4
+        },
+        "named-multi-provision": {
+          "accuracy": {
+            "numerator": 27,
+            "denominator": 40,
+            "value": null,
+            "pending": 3,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 20,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 20,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 56,
+            "denominator": 56,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 3,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 56,
+            "denominator": 56,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 3,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 56,
+            "denominator": 56,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 3,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 42,
+            "denominator": 51,
+            "value": null,
+            "pending": 3,
+            "excluded": 3,
+            "reason": "judgment-pending"
+          },
+          "citation_completeness": {
+            "numerator": 42,
+            "denominator": 60,
+            "value": null,
+            "pending": 3,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "retrieval_recall": {
+            "numerator": 60,
+            "denominator": 60,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 20,
+            "denominator": 20,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 20,
+          "failures": 3
+        },
+        "source-only-reference": {
+          "accuracy": {
+            "numerator": 4,
+            "denominator": 8,
+            "value": 0.5,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 4,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 4,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 12,
+            "denominator": 12,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 12,
+            "denominator": 12,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 12,
+            "denominator": 12,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 9,
+            "denominator": 9,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "citation_completeness": {
+            "numerator": 9,
+            "denominator": 15,
+            "value": 0.6,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "retrieval_recall": {
+            "numerator": 15,
+            "denominator": 15,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 4,
+          "failures": 2
+        },
+        "unnamed-multi-provision": {
+          "accuracy": {
+            "numerator": 19,
+            "denominator": 40,
+            "value": null,
+            "pending": 3,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 20,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 20,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 37,
+            "denominator": 37,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 7,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 37,
+            "denominator": 37,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 7,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 37,
+            "denominator": 37,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 7,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 31,
+            "denominator": 37,
+            "value": null,
+            "pending": 2,
+            "excluded": 7,
+            "reason": "judgment-pending"
+          },
+          "citation_completeness": {
+            "numerator": 31,
+            "denominator": 60,
+            "value": null,
+            "pending": 2,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "retrieval_recall": {
+            "numerator": 54,
+            "denominator": 60,
+            "value": 0.9,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 14,
+            "denominator": 20,
+            "value": 0.7,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 20,
+          "failures": 1
+        },
+        "unnamed-phrase-lookup": {
+          "accuracy": {
+            "numerator": 74,
+            "denominator": 100,
+            "value": null,
+            "pending": 5,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 50,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 50,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 64,
+            "denominator": 64,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 8,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 64,
+            "denominator": 64,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 8,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 64,
+            "denominator": 64,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 8,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 57,
+            "denominator": 62,
+            "value": null,
+            "pending": 4,
+            "excluded": 8,
+            "reason": "judgment-pending"
+          },
+          "citation_completeness": {
+            "numerator": 37,
+            "denominator": 50,
+            "value": null,
+            "pending": 4,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "retrieval_recall": {
+            "numerator": 47,
+            "denominator": 50,
+            "value": 0.94,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 47,
+            "denominator": 50,
+            "value": 0.94,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 50,
+          "failures": 5
+        },
+        "unsupported": {
+          "accuracy": {
+            "numerator": 10,
+            "denominator": 10,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 5,
+            "denominator": 5,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "citation_resolution": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_membership": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_date": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "support_precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_completeness": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "retrieval_recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "all_gold_recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "attempted": 5,
+          "failures": 0
+        }
+      },
+      "candidate_strata": {
+        "named-lookup": {
+          "accuracy": {
+            "numerator": 86,
+            "denominator": 100,
+            "value": null,
+            "pending": 3,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 50,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 50,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 47,
+            "denominator": 47,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 4,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 47,
+            "denominator": 47,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 4,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 47,
+            "denominator": 47,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 4,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 44,
+            "denominator": 47,
+            "value": null,
+            "pending": 3,
+            "excluded": 4,
+            "reason": "judgment-pending"
+          },
+          "citation_completeness": {
+            "numerator": 43,
+            "denominator": 50,
+            "value": null,
+            "pending": 3,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "retrieval_recall": {
+            "numerator": 50,
+            "denominator": 50,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 50,
+            "denominator": 50,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 50,
+          "failures": 4
+        },
+        "named-multi-provision": {
+          "accuracy": {
+            "numerator": 27,
+            "denominator": 40,
+            "value": null,
+            "pending": 3,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 20,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 20,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 56,
+            "denominator": 56,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 3,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 56,
+            "denominator": 56,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 3,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 56,
+            "denominator": 56,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 3,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 42,
+            "denominator": 51,
+            "value": null,
+            "pending": 3,
+            "excluded": 3,
+            "reason": "judgment-pending"
+          },
+          "citation_completeness": {
+            "numerator": 42,
+            "denominator": 60,
+            "value": null,
+            "pending": 3,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "retrieval_recall": {
+            "numerator": 60,
+            "denominator": 60,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 20,
+            "denominator": 20,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 20,
+          "failures": 3
+        },
+        "source-only-reference": {
+          "accuracy": {
+            "numerator": 4,
+            "denominator": 8,
+            "value": 0.5,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 4,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 4,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 12,
+            "denominator": 12,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 12,
+            "denominator": 12,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 12,
+            "denominator": 12,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 9,
+            "denominator": 9,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "citation_completeness": {
+            "numerator": 9,
+            "denominator": 15,
+            "value": 0.6,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "retrieval_recall": {
+            "numerator": 15,
+            "denominator": 15,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 4,
+          "failures": 2
+        },
+        "unnamed-multi-provision": {
+          "accuracy": {
+            "numerator": 20,
+            "denominator": 40,
+            "value": null,
+            "pending": 3,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 20,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 20,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 39,
+            "denominator": 39,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 7,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 39,
+            "denominator": 39,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 7,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 39,
+            "denominator": 39,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 7,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 32,
+            "denominator": 39,
+            "value": null,
+            "pending": 2,
+            "excluded": 7,
+            "reason": "judgment-pending"
+          },
+          "citation_completeness": {
+            "numerator": 32,
+            "denominator": 60,
+            "value": null,
+            "pending": 2,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "retrieval_recall": {
+            "numerator": 54,
+            "denominator": 60,
+            "value": 0.9,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 14,
+            "denominator": 20,
+            "value": 0.7,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 20,
+          "failures": 1
+        },
+        "unnamed-phrase-lookup": {
+          "accuracy": {
+            "numerator": 78,
+            "denominator": 100,
+            "value": null,
+            "pending": 6,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 50,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 50,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 75,
+            "denominator": 75,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 6,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 75,
+            "denominator": 75,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 6,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 75,
+            "denominator": 75,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 6,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 65,
+            "denominator": 73,
+            "value": null,
+            "pending": 5,
+            "excluded": 6,
+            "reason": "judgment-pending"
+          },
+          "citation_completeness": {
+            "numerator": 39,
+            "denominator": 50,
+            "value": null,
+            "pending": 5,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "retrieval_recall": {
+            "numerator": 47,
+            "denominator": 50,
+            "value": 0.94,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 47,
+            "denominator": 50,
+            "value": 0.94,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 50,
+          "failures": 3
+        },
+        "unsupported": {
+          "accuracy": {
+            "numerator": 10,
+            "denominator": 10,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 5,
+            "denominator": 5,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "citation_resolution": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_membership": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_date": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "support_precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_completeness": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "retrieval_recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "all_gold_recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "attempted": 5,
+          "failures": 0
+        }
+      },
+      "all_case_judged_date_correctness": {
+        "numerator": 120,
+        "denominator": 149,
+        "value": null,
+        "pending": 14
+      },
+      "verifier": {
+        "candidate_claims": 219,
+        "rejected_claims": 13,
+        "released_claims": 206,
+        "rejection_rate": 0.0593607305936073,
+        "support_failures": 2,
+        "flagged_cases": 10,
+        "generation_calls_in_recorded_attempts": 144,
+        "support_calls_in_recorded_attempts": 122
+      },
+      "usage": {
+        "generation_input_tokens": 923873,
+        "generation_output_tokens": 137990,
+        "support_input_tokens": 123380,
+        "support_output_tokens": 94317,
+        "billed_cost": null
+      },
+      "human_review_required": [
+        "fresh/004",
+        "fresh/006",
+        "fresh/010",
+        "fresh/018",
+        "fresh/020",
+        "fresh/024",
+        "fresh/025",
+        "fresh/026",
+        "fresh/029",
+        "fresh/031",
+        "fresh/032",
+        "fresh/033",
+        "fresh/034",
+        "fresh/042",
+        "fresh/043",
+        "fresh/047",
+        "fresh/048",
+        "fresh/054",
+        "fresh/058",
+        "fresh/064",
+        "fresh/066",
+        "fresh/068",
+        "fresh/071",
+        "fresh/078",
+        "fresh/080",
+        "fresh/085",
+        "fresh/088",
+        "fresh/095",
+        "fresh/100",
+        "fresh/103",
+        "fresh/104",
+        "fresh/106",
+        "fresh/107",
+        "fresh/110",
+        "fresh/111",
+        "fresh/112",
+        "fresh/117",
+        "fresh/122",
+        "fresh/126",
+        "fresh/129",
+        "fresh/133",
+        "fresh/134",
+        "fresh/137",
+        "fresh/139",
+        "fresh/142",
+        "fresh/143",
+        "fresh/144"
+      ],
+      "human_review_completed": false,
+      "logical_sha256": "39e048e145e82c0124ebec482ff5e109153350c71160b66a783f47ff273d7c8c",
+      "report_directory": "results/runs/generation-test-20261014T164952Z-9b212981/fresh/directed"
+    },
+    "fresh/routed_flat": {
+      "kind": "Spec 006 generation evaluation; pending human review",
+      "system_type": "flat_rag",
+      "aggregate": {
+        "accuracy": {
+          "numerator": 267,
+          "denominator": 298,
+          "value": null,
+          "pending": 3,
+          "excluded": 0,
+          "reason": "judgment-pending"
+        },
+        "temporal": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "pending": 0,
+          "excluded": 149,
+          "reason": "not-applicable/zero-denominator"
+        },
+        "required_abstention": {
+          "numerator": 5,
+          "denominator": 5,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 144,
+          "reason": null
+        },
+        "citation_resolution": {
+          "numerator": 234,
+          "denominator": 234,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 15,
+          "reason": null
+        },
+        "citation_membership": {
+          "numerator": 234,
+          "denominator": 234,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 15,
+          "reason": null
+        },
+        "citation_date": {
+          "numerator": 234,
+          "denominator": 234,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 15,
+          "reason": null
+        },
+        "support_precision": {
+          "numerator": 225,
+          "denominator": 230,
+          "value": null,
+          "pending": 2,
+          "excluded": 15,
+          "reason": "judgment-pending"
+        },
+        "citation_completeness": {
+          "numerator": 201,
+          "denominator": 235,
+          "value": null,
+          "pending": 2,
+          "excluded": 5,
+          "reason": "judgment-pending"
+        },
+        "retrieval_recall": {
+          "numerator": 224,
+          "denominator": 235,
+          "value": 0.9531914893617022,
+          "pending": 0,
+          "excluded": 5,
+          "reason": null
+        },
+        "all_gold_recall": {
+          "numerator": 135,
+          "denominator": 144,
+          "value": 0.9375,
+          "pending": 0,
+          "excluded": 5,
+          "reason": null
+        },
+        "attempted": 149,
+        "failures": 2
+      },
+      "candidate_aggregate": {
+        "accuracy": {
+          "numerator": 273,
+          "denominator": 298,
+          "value": null,
+          "pending": 3,
+          "excluded": 0,
+          "reason": "judgment-pending"
+        },
+        "temporal": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "pending": 0,
+          "excluded": 149,
+          "reason": "not-applicable/zero-denominator"
+        },
+        "required_abstention": {
+          "numerator": 5,
+          "denominator": 5,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 144,
+          "reason": null
+        },
+        "citation_resolution": {
+          "numerator": 245,
+          "denominator": 245,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 14,
+          "reason": null
+        },
+        "citation_membership": {
+          "numerator": 245,
+          "denominator": 245,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 14,
+          "reason": null
+        },
+        "citation_date": {
+          "numerator": 245,
+          "denominator": 245,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 14,
+          "reason": null
+        },
+        "support_precision": {
+          "numerator": 235,
+          "denominator": 241,
+          "value": null,
+          "pending": 2,
+          "excluded": 14,
+          "reason": "judgment-pending"
+        },
+        "citation_completeness": {
+          "numerator": 205,
+          "denominator": 235,
+          "value": null,
+          "pending": 2,
+          "excluded": 5,
+          "reason": "judgment-pending"
+        },
+        "retrieval_recall": {
+          "numerator": 224,
+          "denominator": 235,
+          "value": 0.9531914893617022,
+          "pending": 0,
+          "excluded": 5,
+          "reason": null
+        },
+        "all_gold_recall": {
+          "numerator": 135,
+          "denominator": 144,
+          "value": 0.9375,
+          "pending": 0,
+          "excluded": 5,
+          "reason": null
+        },
+        "attempted": 149,
+        "failures": 1
+      },
+      "strata": {
+        "named-lookup": {
+          "accuracy": {
+            "numerator": 96,
+            "denominator": 100,
+            "value": 0.96,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 50,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 50,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 48,
+            "denominator": 48,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 48,
+            "denominator": 48,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 48,
+            "denominator": 48,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 48,
+            "denominator": 48,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "citation_completeness": {
+            "numerator": 48,
+            "denominator": 50,
+            "value": 0.96,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "retrieval_recall": {
+            "numerator": 50,
+            "denominator": 50,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 50,
+            "denominator": 50,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 50,
+          "failures": 2
+        },
+        "named-multi-provision": {
+          "accuracy": {
+            "numerator": 40,
+            "denominator": 40,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 20,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 20,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 61,
+            "denominator": 61,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 61,
+            "denominator": 61,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 61,
+            "denominator": 61,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 60,
+            "denominator": 60,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "citation_completeness": {
+            "numerator": 60,
+            "denominator": 60,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "retrieval_recall": {
+            "numerator": 60,
+            "denominator": 60,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 20,
+            "denominator": 20,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 20,
+          "failures": 0
+        },
+        "source-only-reference": {
+          "accuracy": {
+            "numerator": 3,
+            "denominator": 8,
+            "value": 0.375,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 4,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 4,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 9,
+            "denominator": 9,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 1,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 9,
+            "denominator": 9,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 1,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 9,
+            "denominator": 9,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 1,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 6,
+            "denominator": 6,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 1,
+            "reason": null
+          },
+          "citation_completeness": {
+            "numerator": 6,
+            "denominator": 15,
+            "value": 0.4,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "retrieval_recall": {
+            "numerator": 11,
+            "denominator": 15,
+            "value": 0.7333333333333333,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 2,
+            "denominator": 4,
+            "value": 0.5,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 4,
+          "failures": 0
+        },
+        "unnamed-multi-provision": {
+          "accuracy": {
+            "numerator": 25,
+            "denominator": 40,
+            "value": null,
+            "pending": 2,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 20,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 20,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 43,
+            "denominator": 43,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 5,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 43,
+            "denominator": 43,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 5,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 43,
+            "denominator": 43,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 5,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 40,
+            "denominator": 43,
+            "value": null,
+            "pending": 1,
+            "excluded": 5,
+            "reason": "judgment-pending"
+          },
+          "citation_completeness": {
+            "numerator": 40,
+            "denominator": 60,
+            "value": null,
+            "pending": 1,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "retrieval_recall": {
+            "numerator": 55,
+            "denominator": 60,
+            "value": 0.9166666666666666,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 15,
+            "denominator": 20,
+            "value": 0.75,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 20,
+          "failures": 0
+        },
+        "unnamed-phrase-lookup": {
+          "accuracy": {
+            "numerator": 93,
+            "denominator": 100,
+            "value": null,
+            "pending": 1,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 50,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 50,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 73,
+            "denominator": 73,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 73,
+            "denominator": 73,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 73,
+            "denominator": 73,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 71,
+            "denominator": 73,
+            "value": null,
+            "pending": 1,
+            "excluded": 2,
+            "reason": "judgment-pending"
+          },
+          "citation_completeness": {
+            "numerator": 47,
+            "denominator": 50,
+            "value": null,
+            "pending": 1,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "retrieval_recall": {
+            "numerator": 48,
+            "denominator": 50,
+            "value": 0.96,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 48,
+            "denominator": 50,
+            "value": 0.96,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 50,
+          "failures": 0
+        },
+        "unsupported": {
+          "accuracy": {
+            "numerator": 10,
+            "denominator": 10,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 5,
+            "denominator": 5,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "citation_resolution": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_membership": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_date": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "support_precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_completeness": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "retrieval_recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "all_gold_recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "attempted": 5,
+          "failures": 0
+        }
+      },
+      "candidate_strata": {
+        "named-lookup": {
+          "accuracy": {
+            "numerator": 98,
+            "denominator": 100,
+            "value": 0.98,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 50,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 50,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 49,
+            "denominator": 49,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 1,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 49,
+            "denominator": 49,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 1,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 49,
+            "denominator": 49,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 1,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 49,
+            "denominator": 49,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 1,
+            "reason": null
+          },
+          "citation_completeness": {
+            "numerator": 49,
+            "denominator": 50,
+            "value": 0.98,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "retrieval_recall": {
+            "numerator": 50,
+            "denominator": 50,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 50,
+            "denominator": 50,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 50,
+          "failures": 1
+        },
+        "named-multi-provision": {
+          "accuracy": {
+            "numerator": 40,
+            "denominator": 40,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 20,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 20,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 61,
+            "denominator": 61,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 61,
+            "denominator": 61,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 61,
+            "denominator": 61,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 60,
+            "denominator": 60,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "citation_completeness": {
+            "numerator": 60,
+            "denominator": 60,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "retrieval_recall": {
+            "numerator": 60,
+            "denominator": 60,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 20,
+            "denominator": 20,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 20,
+          "failures": 0
+        },
+        "source-only-reference": {
+          "accuracy": {
+            "numerator": 5,
+            "denominator": 8,
+            "value": 0.625,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 4,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 4,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 11,
+            "denominator": 11,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 1,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 11,
+            "denominator": 11,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 1,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 11,
+            "denominator": 11,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 1,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 8,
+            "denominator": 8,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 1,
+            "reason": null
+          },
+          "citation_completeness": {
+            "numerator": 8,
+            "denominator": 15,
+            "value": 0.5333333333333333,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "retrieval_recall": {
+            "numerator": 11,
+            "denominator": 15,
+            "value": 0.7333333333333333,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 2,
+            "denominator": 4,
+            "value": 0.5,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 4,
+          "failures": 0
+        },
+        "unnamed-multi-provision": {
+          "accuracy": {
+            "numerator": 26,
+            "denominator": 40,
+            "value": null,
+            "pending": 2,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 20,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 20,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 45,
+            "denominator": 45,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 5,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 45,
+            "denominator": 45,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 5,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 45,
+            "denominator": 45,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 5,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 41,
+            "denominator": 45,
+            "value": null,
+            "pending": 1,
+            "excluded": 5,
+            "reason": "judgment-pending"
+          },
+          "citation_completeness": {
+            "numerator": 41,
+            "denominator": 60,
+            "value": null,
+            "pending": 1,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "retrieval_recall": {
+            "numerator": 55,
+            "denominator": 60,
+            "value": 0.9166666666666666,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 15,
+            "denominator": 20,
+            "value": 0.75,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 20,
+          "failures": 0
+        },
+        "unnamed-phrase-lookup": {
+          "accuracy": {
+            "numerator": 94,
+            "denominator": 100,
+            "value": null,
+            "pending": 1,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 50,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 50,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 79,
+            "denominator": 79,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 79,
+            "denominator": 79,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 79,
+            "denominator": 79,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 77,
+            "denominator": 79,
+            "value": null,
+            "pending": 1,
+            "excluded": 2,
+            "reason": "judgment-pending"
+          },
+          "citation_completeness": {
+            "numerator": 47,
+            "denominator": 50,
+            "value": null,
+            "pending": 1,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "retrieval_recall": {
+            "numerator": 48,
+            "denominator": 50,
+            "value": 0.96,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 48,
+            "denominator": 50,
+            "value": 0.96,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 50,
+          "failures": 0
+        },
+        "unsupported": {
+          "accuracy": {
+            "numerator": 10,
+            "denominator": 10,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 5,
+            "denominator": 5,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "citation_resolution": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_membership": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_date": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "support_precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_completeness": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "retrieval_recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "all_gold_recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "attempted": 5,
+          "failures": 0
+        }
+      },
+      "all_case_judged_date_correctness": {
+        "numerator": 144,
+        "denominator": 149,
+        "value": null,
+        "pending": 3
+      },
+      "verifier": {
+        "candidate_claims": 241,
+        "rejected_claims": 11,
+        "released_claims": 230,
+        "rejection_rate": 0.04564315352697095,
+        "support_failures": 1,
+        "flagged_cases": 11,
+        "generation_calls_in_recorded_attempts": 144,
+        "support_calls_in_recorded_attempts": 135
+      },
+      "usage": {
+        "generation_input_tokens": 1090639,
+        "generation_output_tokens": 161018,
+        "support_input_tokens": 133882,
+        "support_output_tokens": 108442,
+        "billed_cost": null
+      },
+      "human_review_required": [
+        "fresh/004",
+        "fresh/012",
+        "fresh/020",
+        "fresh/024",
+        "fresh/025",
+        "fresh/034",
+        "fresh/043",
+        "fresh/044",
+        "fresh/048",
+        "fresh/058",
+        "fresh/070",
+        "fresh/071",
+        "fresh/085",
+        "fresh/087",
+        "fresh/088",
+        "fresh/094",
+        "fresh/095",
+        "fresh/100",
+        "fresh/103",
+        "fresh/104",
+        "fresh/122",
+        "fresh/126",
+        "fresh/129",
+        "fresh/132",
+        "fresh/137",
+        "fresh/139",
+        "fresh/142",
+        "fresh/144"
+      ],
+      "human_review_completed": false,
+      "logical_sha256": "4737b900b5488f9d27a6d57f6c5797c89165f938c52b99c0053b8cd2077254bb",
+      "report_directory": "results/runs/generation-test-20261014T164952Z-9b212981/fresh/routed_flat"
+    },
+    "fresh/plain_flat": {
+      "kind": "Spec 006 generation evaluation; pending human review",
+      "system_type": "flat_rag",
+      "aggregate": {
+        "accuracy": {
+          "numerator": 253,
+          "denominator": 298,
+          "value": null,
+          "pending": 1,
+          "excluded": 0,
+          "reason": "judgment-pending"
+        },
+        "temporal": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "pending": 0,
+          "excluded": 149,
+          "reason": "not-applicable/zero-denominator"
+        },
+        "required_abstention": {
+          "numerator": 5,
+          "denominator": 5,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 144,
+          "reason": null
+        },
+        "citation_resolution": {
+          "numerator": 210,
+          "denominator": 210,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 24,
+          "reason": null
+        },
+        "citation_membership": {
+          "numerator": 210,
+          "denominator": 210,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 24,
+          "reason": null
+        },
+        "citation_date": {
+          "numerator": 210,
+          "denominator": 210,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 24,
+          "reason": null
+        },
+        "support_precision": {
+          "numerator": 208,
+          "denominator": 209,
+          "value": null,
+          "pending": 1,
+          "excluded": 24,
+          "reason": "judgment-pending"
+        },
+        "citation_completeness": {
+          "numerator": 181,
+          "denominator": 235,
+          "value": null,
+          "pending": 1,
+          "excluded": 5,
+          "reason": "judgment-pending"
+        },
+        "retrieval_recall": {
+          "numerator": 214,
+          "denominator": 235,
+          "value": 0.9106382978723404,
+          "pending": 0,
+          "excluded": 5,
+          "reason": null
+        },
+        "all_gold_recall": {
+          "numerator": 126,
+          "denominator": 144,
+          "value": 0.875,
+          "pending": 0,
+          "excluded": 5,
+          "reason": null
+        },
+        "attempted": 149,
+        "failures": 1
+      },
+      "candidate_aggregate": {
+        "accuracy": {
+          "numerator": 255,
+          "denominator": 298,
+          "value": null,
+          "pending": 1,
+          "excluded": 0,
+          "reason": "judgment-pending"
+        },
+        "temporal": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "pending": 0,
+          "excluded": 149,
+          "reason": "not-applicable/zero-denominator"
+        },
+        "required_abstention": {
+          "numerator": 5,
+          "denominator": 5,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 144,
+          "reason": null
+        },
+        "citation_resolution": {
+          "numerator": 218,
+          "denominator": 218,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 23,
+          "reason": null
+        },
+        "citation_membership": {
+          "numerator": 218,
+          "denominator": 218,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 23,
+          "reason": null
+        },
+        "citation_date": {
+          "numerator": 218,
+          "denominator": 218,
+          "value": 1.0,
+          "pending": 0,
+          "excluded": 23,
+          "reason": null
+        },
+        "support_precision": {
+          "numerator": 215,
+          "denominator": 217,
+          "value": null,
+          "pending": 1,
+          "excluded": 23,
+          "reason": "judgment-pending"
+        },
+        "citation_completeness": {
+          "numerator": 182,
+          "denominator": 235,
+          "value": null,
+          "pending": 1,
+          "excluded": 5,
+          "reason": "judgment-pending"
+        },
+        "retrieval_recall": {
+          "numerator": 214,
+          "denominator": 235,
+          "value": 0.9106382978723404,
+          "pending": 0,
+          "excluded": 5,
+          "reason": null
+        },
+        "all_gold_recall": {
+          "numerator": 126,
+          "denominator": 144,
+          "value": 0.875,
+          "pending": 0,
+          "excluded": 5,
+          "reason": null
+        },
+        "attempted": 149,
+        "failures": 1
+      },
+      "strata": {
+        "named-lookup": {
+          "accuracy": {
+            "numerator": 94,
+            "denominator": 100,
+            "value": null,
+            "pending": 1,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 50,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 50,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 48,
+            "denominator": 48,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 48,
+            "denominator": 48,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 48,
+            "denominator": 48,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 47,
+            "denominator": 48,
+            "value": null,
+            "pending": 1,
+            "excluded": 2,
+            "reason": "judgment-pending"
+          },
+          "citation_completeness": {
+            "numerator": 47,
+            "denominator": 50,
+            "value": null,
+            "pending": 1,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "retrieval_recall": {
+            "numerator": 49,
+            "denominator": 50,
+            "value": 0.98,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 49,
+            "denominator": 50,
+            "value": 0.98,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 50,
+          "failures": 0
+        },
+        "named-multi-provision": {
+          "accuracy": {
+            "numerator": 26,
+            "denominator": 40,
+            "value": 0.65,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 20,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 20,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 39,
+            "denominator": 39,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 7,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 39,
+            "denominator": 39,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 7,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 39,
+            "denominator": 39,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 7,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 39,
+            "denominator": 39,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 7,
+            "reason": null
+          },
+          "citation_completeness": {
+            "numerator": 39,
+            "denominator": 60,
+            "value": 0.65,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "retrieval_recall": {
+            "numerator": 53,
+            "denominator": 60,
+            "value": 0.8833333333333333,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 13,
+            "denominator": 20,
+            "value": 0.65,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 20,
+          "failures": 0
+        },
+        "source-only-reference": {
+          "accuracy": {
+            "numerator": 2,
+            "denominator": 8,
+            "value": 0.25,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 4,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 4,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 3,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 3,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 3,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 3,
+            "denominator": 3,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 3,
+            "reason": null
+          },
+          "citation_completeness": {
+            "numerator": 3,
+            "denominator": 15,
+            "value": 0.2,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "retrieval_recall": {
+            "numerator": 9,
+            "denominator": 15,
+            "value": 0.6,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 1,
+            "denominator": 4,
+            "value": 0.25,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 4,
+          "failures": 1
+        },
+        "unnamed-multi-provision": {
+          "accuracy": {
+            "numerator": 26,
+            "denominator": 40,
+            "value": 0.65,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 20,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 20,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 44,
+            "denominator": 44,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 5,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 44,
+            "denominator": 44,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 5,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 44,
+            "denominator": 44,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 5,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 44,
+            "denominator": 44,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 5,
+            "reason": null
+          },
+          "citation_completeness": {
+            "numerator": 44,
+            "denominator": 60,
+            "value": 0.7333333333333333,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "retrieval_recall": {
+            "numerator": 55,
+            "denominator": 60,
+            "value": 0.9166666666666666,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 15,
+            "denominator": 20,
+            "value": 0.75,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 20,
+          "failures": 0
+        },
+        "unnamed-phrase-lookup": {
+          "accuracy": {
+            "numerator": 95,
+            "denominator": 100,
+            "value": 0.95,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 50,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 50,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 75,
+            "denominator": 75,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 75,
+            "denominator": 75,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 75,
+            "denominator": 75,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 75,
+            "denominator": 75,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "citation_completeness": {
+            "numerator": 48,
+            "denominator": 50,
+            "value": 0.96,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "retrieval_recall": {
+            "numerator": 48,
+            "denominator": 50,
+            "value": 0.96,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 48,
+            "denominator": 50,
+            "value": 0.96,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 50,
+          "failures": 0
+        },
+        "unsupported": {
+          "accuracy": {
+            "numerator": 10,
+            "denominator": 10,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 5,
+            "denominator": 5,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "citation_resolution": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_membership": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_date": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "support_precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_completeness": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "retrieval_recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "all_gold_recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "attempted": 5,
+          "failures": 0
+        }
+      },
+      "candidate_strata": {
+        "named-lookup": {
+          "accuracy": {
+            "numerator": 95,
+            "denominator": 100,
+            "value": null,
+            "pending": 1,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 50,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 50,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 49,
+            "denominator": 49,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 1,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 49,
+            "denominator": 49,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 1,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 49,
+            "denominator": 49,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 1,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 47,
+            "denominator": 49,
+            "value": null,
+            "pending": 1,
+            "excluded": 1,
+            "reason": "judgment-pending"
+          },
+          "citation_completeness": {
+            "numerator": 47,
+            "denominator": 50,
+            "value": null,
+            "pending": 1,
+            "excluded": 0,
+            "reason": "judgment-pending"
+          },
+          "retrieval_recall": {
+            "numerator": 49,
+            "denominator": 50,
+            "value": 0.98,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 49,
+            "denominator": 50,
+            "value": 0.98,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 50,
+          "failures": 0
+        },
+        "named-multi-provision": {
+          "accuracy": {
+            "numerator": 26,
+            "denominator": 40,
+            "value": 0.65,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 20,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 20,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 39,
+            "denominator": 39,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 7,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 39,
+            "denominator": 39,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 7,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 39,
+            "denominator": 39,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 7,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 39,
+            "denominator": 39,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 7,
+            "reason": null
+          },
+          "citation_completeness": {
+            "numerator": 39,
+            "denominator": 60,
+            "value": 0.65,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "retrieval_recall": {
+            "numerator": 53,
+            "denominator": 60,
+            "value": 0.8833333333333333,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 13,
+            "denominator": 20,
+            "value": 0.65,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 20,
+          "failures": 0
+        },
+        "source-only-reference": {
+          "accuracy": {
+            "numerator": 2,
+            "denominator": 8,
+            "value": 0.25,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 4,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 4,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 3,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 3,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 3,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 3,
+            "denominator": 3,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 3,
+            "reason": null
+          },
+          "citation_completeness": {
+            "numerator": 3,
+            "denominator": 15,
+            "value": 0.2,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "retrieval_recall": {
+            "numerator": 9,
+            "denominator": 15,
+            "value": 0.6,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 1,
+            "denominator": 4,
+            "value": 0.25,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 4,
+          "failures": 1
+        },
+        "unnamed-multi-provision": {
+          "accuracy": {
+            "numerator": 26,
+            "denominator": 40,
+            "value": 0.65,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 20,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 20,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 45,
+            "denominator": 45,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 5,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 45,
+            "denominator": 45,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 5,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 45,
+            "denominator": 45,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 5,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 45,
+            "denominator": 45,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 5,
+            "reason": null
+          },
+          "citation_completeness": {
+            "numerator": 45,
+            "denominator": 60,
+            "value": 0.75,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "retrieval_recall": {
+            "numerator": 55,
+            "denominator": 60,
+            "value": 0.9166666666666666,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 15,
+            "denominator": 20,
+            "value": 0.75,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 20,
+          "failures": 0
+        },
+        "unnamed-phrase-lookup": {
+          "accuracy": {
+            "numerator": 96,
+            "denominator": 100,
+            "value": 0.96,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 50,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 50,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_resolution": {
+            "numerator": 81,
+            "denominator": 81,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "citation_membership": {
+            "numerator": 81,
+            "denominator": 81,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "citation_date": {
+            "numerator": 81,
+            "denominator": 81,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "support_precision": {
+            "numerator": 81,
+            "denominator": 81,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 2,
+            "reason": null
+          },
+          "citation_completeness": {
+            "numerator": 48,
+            "denominator": 50,
+            "value": 0.96,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "retrieval_recall": {
+            "numerator": 48,
+            "denominator": 50,
+            "value": 0.96,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "all_gold_recall": {
+            "numerator": 48,
+            "denominator": 50,
+            "value": 0.96,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "attempted": 50,
+          "failures": 0
+        },
+        "unsupported": {
+          "accuracy": {
+            "numerator": 10,
+            "denominator": 10,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "temporal": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "required_abstention": {
+            "numerator": 5,
+            "denominator": 5,
+            "value": 1.0,
+            "pending": 0,
+            "excluded": 0,
+            "reason": null
+          },
+          "citation_resolution": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_membership": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_date": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "support_precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "citation_completeness": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "retrieval_recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "all_gold_recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null,
+            "pending": 0,
+            "excluded": 5,
+            "reason": "not-applicable/zero-denominator"
+          },
+          "attempted": 5,
+          "failures": 0
+        }
+      },
+      "all_case_judged_date_correctness": {
+        "numerator": 147,
+        "denominator": 149,
+        "value": null,
+        "pending": 1
+      },
+      "verifier": {
+        "candidate_claims": 217,
+        "rejected_claims": 8,
+        "released_claims": 209,
+        "rejection_rate": 0.03686635944700461,
+        "support_failures": 0,
+        "flagged_cases": 8,
+        "generation_calls_in_recorded_attempts": 144,
+        "support_calls_in_recorded_attempts": 126
+      },
+      "usage": {
+        "generation_input_tokens": 1090300,
+        "generation_output_tokens": 138473,
+        "support_input_tokens": 119852,
+        "support_output_tokens": 98508,
+        "billed_cost": null
+      },
+      "human_review_required": [
+        "fresh/004",
+        "fresh/020",
+        "fresh/024",
+        "fresh/025",
+        "fresh/026",
+        "fresh/034",
+        "fresh/035",
+        "fresh/040",
+        "fresh/043",
+        "fresh/048",
+        "fresh/050",
+        "fresh/058",
+        "fresh/071",
+        "fresh/072",
+        "fresh/085",
+        "fresh/088",
+        "fresh/094",
+        "fresh/095",
+        "fresh/102",
+        "fresh/108",
+        "fresh/122",
+        "fresh/126",
+        "fresh/132",
+        "fresh/138",
+        "fresh/142",
+        "fresh/144"
+      ],
+      "human_review_completed": false,
+      "logical_sha256": "dc856d945d7d884f7a50d1d20d97866ae49f96c5c45c27f8d77114852bdbd3a7",
+      "report_directory": "results/runs/generation-test-20261014T164952Z-9b212981/fresh/plain_flat"
+    }
+  },
+  "this_execution_model_attempts": 175,
+  "this_execution_embedding_attempts": 0,
+  "owner_review_pack": "results/runs/generation-test-20261014T164952Z-9b212981/owner-review.md",
+  "tables_unchanged": true,
+  "table_fingerprints_before": {
+    "lexgraph_pk_v2": {
+      "baseline.chunk": "37:ccf0f9e9e6e5066dec16268a10ee27fd",
+      "baseline.vector_index": "1:919672934f92a9b6b33de1b089e7a8c2",
+      "lexgraph.amendment_instrument": "5:9a8917259c74da33dd03b4e4efaa905c",
+      "lexgraph.amendment_operation": "13:f0e18175695ec8242a15c14a43f26e20",
+      "lexgraph.amends": "13:63668c620da7e829b5997b75868eabfd",
+      "lexgraph.change_event": "25:4c9a6224ca9343c0b23c24e3bd4bff13",
+      "lexgraph.human_review": "1:dbc454c2814c11cac9b8289c98a7e017",
+      "lexgraph.ingestion_run": "1:9e9565dce9638dd26d992b37507823a3",
+      "lexgraph.node": "1781:a5d31565396042efc26bda7f26a8bfb0",
+      "lexgraph.source_acquisition": "152:581cc3a0477efa88d8acdbdd9167708a",
+      "lexgraph.source_snapshot": "149:f3b3912521f000f6aa4930a304ae7c5f",
+      "lexgraph.temporal_relation": "12:76a7c57761700e16defd520ce62b4465",
+      "lexgraph.text_version": "1761:93e18019177d4bb5d171f1cc04223d80",
+      "lexgraph.version_source": "1984:12d0410d8a44b30ad0044dacfa64c720"
+    },
+    "lexgraph_pk_expanded_v1": {
+      "baseline.chunk": "134:b621efc74de7cd0fe959e21e824c419f",
+      "baseline.vector_index": "1:63e4073d54185a4ef674998c5d2663ae"
+    },
+    "lexgraph_pk_directed_v2": {
+      "baseline.chunk": "259:56a761cc807f8545331bb53f226e4a1d",
+      "baseline.vector_index": "1:77c405f01bc01de32d47233bc70b915a"
+    }
+  },
+  "table_fingerprints_after": {
+    "lexgraph_pk_v2": {
+      "baseline.chunk": "37:ccf0f9e9e6e5066dec16268a10ee27fd",
+      "baseline.vector_index": "1:919672934f92a9b6b33de1b089e7a8c2",
+      "lexgraph.amendment_instrument": "5:9a8917259c74da33dd03b4e4efaa905c",
+      "lexgraph.amendment_operation": "13:f0e18175695ec8242a15c14a43f26e20",
+      "lexgraph.amends": "13:63668c620da7e829b5997b75868eabfd",
+      "lexgraph.change_event": "25:4c9a6224ca9343c0b23c24e3bd4bff13",
+      "lexgraph.human_review": "1:dbc454c2814c11cac9b8289c98a7e017",
+      "lexgraph.ingestion_run": "1:9e9565dce9638dd26d992b37507823a3",
+      "lexgraph.node": "1781:a5d31565396042efc26bda7f26a8bfb0",
+      "lexgraph.source_acquisition": "152:581cc3a0477efa88d8acdbdd9167708a",
+      "lexgraph.source_snapshot": "149:f3b3912521f000f6aa4930a304ae7c5f",
+      "lexgraph.temporal_relation": "12:76a7c57761700e16defd520ce62b4465",
+      "lexgraph.text_version": "1761:93e18019177d4bb5d171f1cc04223d80",
+      "lexgraph.version_source": "1984:12d0410d8a44b30ad0044dacfa64c720"
+    },
+    "lexgraph_pk_expanded_v1": {
+      "baseline.chunk": "134:b621efc74de7cd0fe959e21e824c419f",
+      "baseline.vector_index": "1:63e4073d54185a4ef674998c5d2663ae"
+    },
+    "lexgraph_pk_directed_v2": {
+      "baseline.chunk": "259:56a761cc807f8545331bb53f226e4a1d",
+      "baseline.vector_index": "1:77c405f01bc01de32d47233bc70b915a"
+    }
+  }
+}

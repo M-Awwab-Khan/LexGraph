@@ -1,0 +1,52 @@
+{
+  "kind": "Independent cached generation/support/judge pipeline replay",
+  "original_batch": "results/runs/generation-test-20261014T164952Z-9b212981",
+  "replay_batch": "results/runs/generation-pipeline-replay-60b23638",
+  "configuration_sha256": "923c3f99ceddd647c8b971aebfad4a4ed1cef60f9dc005e21320d5ddc5301420",
+  "systems": [
+    {
+      "panel": "historical",
+      "mode": "graph_v1",
+      "reexecuted_successful_attempts": 34,
+      "generation_support_only_replays": 1,
+      "logical_sha256": "478e5974ac8f8f75507e574bfb13ffd4350740c423992e4e21d3ca91e9b3e539",
+      "exact_match": true
+    },
+    {
+      "panel": "historical",
+      "mode": "plain_flat",
+      "reexecuted_successful_attempts": 32,
+      "generation_support_only_replays": 4,
+      "logical_sha256": "f893e55d2e94248506eeb255df94f5ceafadcde2d4687437cd83779defb0b48c",
+      "exact_match": true
+    }
+  ],
+  "model_provider_attempts": 0,
+  "embedding_provider_attempts": 0,
+  "preserved_unreplayed_failure_ids": [
+    "historical/graph_v1/original/030",
+    "historical/graph_v1/original/037",
+    "historical/graph_v1/original/040",
+    "historical/graph_v1/original/042",
+    "historical/graph_v1/original/044",
+    "historical/graph_v1/original/048",
+    "historical/graph_v1/original/049",
+    "historical/graph_v1/original/050",
+    "historical/plain_flat/original/005",
+    "historical/plain_flat/original/007",
+    "historical/plain_flat/original/008",
+    "historical/plain_flat/original/025",
+    "historical/plain_flat/original/032",
+    "historical/plain_flat/original/040",
+    "historical/plain_flat/original/041"
+  ],
+  "preserved_unreplayed_judgment_failure_ids": [
+    "historical/graph_v1/original/041",
+    "historical/plain_flat/original/031",
+    "historical/plain_flat/original/044",
+    "historical/plain_flat/original/045",
+    "historical/plain_flat/original/049"
+  ],
+  "all_report_hashes_match": true,
+  "logical_sha256": "e77f081a889dc56e8a1e11b4c02fe6f36e7f5b8a067797e04ad21db1d03a5fbc"
+}
