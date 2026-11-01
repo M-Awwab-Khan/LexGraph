@@ -2,7 +2,7 @@
 
 **Feature Branch:** `004-graph-query`
 **Created:** 2026-10-12
-**Status:** Specified; implementation authorized by the owner.
+**Status:** Implemented and accepted for the bounded approved graph; see docs/graph-query-acceptance.json.
 **Input:** Handoff section 9, constitution 1.0.0, accepted Specs 001–003.
 
 ## User Scenarios & Testing
@@ -33,7 +33,8 @@ text effect (2017-01-07), and test the 2017 and 2019 relationship boundaries.
 
 **Acceptance scenarios:**
 1. History reports chronological predecessor IDs, coverage windows, sourced
-   events, exact operations and separate instrument dates. It never invents a
+   events, exact operation identities/targets/source hashes and separate instrument dates.
+   Raw source-operation transcriptions are not independently reviewed wording. It never invents a
    commencement event for the beginning of reviewed demonstration coverage.
 2. Exemptions retain Article 8(1)/(2), via 8(3)(b), and entry-specific qualification.
    Article 8 wording stays unknown. No blanket statutory exemption is inferred.

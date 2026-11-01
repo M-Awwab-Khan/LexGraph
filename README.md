@@ -1,13 +1,13 @@
 # LexGraph-PK
 
 Temporal, citation-constrained constitutional Q&A for Pakistan. The repository
-has a local Postgres graph, a tested ingestion pipeline and two approved specs.
+has a local Postgres graph, tested ingestion and a deterministic query API.
 The offline evaluation harness is implemented; a QA application remains to build.
 
 Read [handoff](HANDOFF_LexGraphPK.md), [constitution](constitution.md),
 [decisions](docs/decisions.md) and [actual spike findings](spikes/history-reconstruction.md).
 
-## Current state — 2026-10-11
+## Current state — 2026-10-12
 
 Shell downloads work. Git is initialized and the initial scaffold is committed.
 152 original source snapshots are retained locally with SHA-256 and provenance,
@@ -27,8 +27,10 @@ expired text, incomplete transcriptions and revival dates are documented.
 [Spec 001](specs/001-schema-ingestion/spec.md) and
 [Spec 002](specs/002-evaluation/spec.md), are owner-approved. Spec 001 is implemented and accepted for the bounded approved scope and
 reconciled current structural inventory. **Spec 003 is implemented and accepted for the bounded baseline**, including
-owner-reviewed dev calibration and held-out judgments. Spec 004 has not started. Work one implementation spec at
-a time. LEGAL-UQA (619 rows) is acquired but quarantined for unknown reviewed
+owner-reviewed dev calibration and held-out judgments. Spec 004 now implements
+the accepted deterministic graph query library and CLI, with 85/85 query cases
+and 36/36 relation boundary checks passing.
+Work one implementation spec at a time. LEGAL-UQA (619 rows) is acquired but quarantined for unknown reviewed
 dates/evidence mappings. The owner approved all 50 original gold questions. The
 offline harness and generic model boundary pass 19 tests; held-out baseline/control runs and required human reviews are complete.
 
@@ -37,7 +39,7 @@ confirmed in the prior session. Generic command instructions are in
 `.specify/commands/`; automatic Codex slash registration is not configured.
 The owner selected generic Gemini/Vertex access and unlimited spending. Vertex
 credentials and model settings are copied locally with owner authorization;
-live-provider verification and publication remain open.
+live Vertex runs and owner-reviewed failure retries are complete; publication remains open.
 
 ## Repeat the source experiment
 
@@ -98,3 +100,23 @@ schema corrections. [Results](results/flat-baseline-heldout.json),
 [baseline workflow](docs/flat-baseline.md) preserve run/configuration hashes,
 limitations and approval records. Raw answers, vectors, review packs and credentials
 remain ignored. Post-run reliability fixes have not replaced or rerun these scores.
+
+
+## Query the reviewed graph
+
+[Spec 004 query API](docs/graph-query.md) provides dated provision lookup,
+amendment history, cross-references, scoped exemptions and structural children.
+It uses code and the existing Postgres graph, with no AI calls:
+
+```sh
+python3 -m src.graph get_article article/175/clause/3/proviso --as-of 2019-01-07
+python3 -m src.graph exemptions article/8 --as-of 2017-01-07
+python3 -m src.graph children article/175 --as-of 2017-01-07 --recursive
+```
+
+Reviewed absence is distinct from unknown coverage; whole Article 175 and
+Article 8 remain unverified. See the query documentation for exact scope and
+structural/date limitations. [Sequential retry results](results/flat-baseline-sequential-retry.json)
+record the separately owner-approved flat baseline follow-up (81.4% accuracy;
+control 11.6%), without replacing the first-run results above. No graph-generated
+answer comparison has run. Spec 005 has not started.
