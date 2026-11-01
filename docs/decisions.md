@@ -80,3 +80,62 @@ metadata, findings and spec drafts. The acquired rights page reserves HTML
 formatting/presentation rights and attributes historical note wording to its
 1986 editor. Publication of HTML, notes or derived datasets remains a separate
 owner/licensing decision; no legal conclusion about redistribution is asserted.
+
+## ADR 010 — Owner-approved tiers and immutable review (2026-10-10)
+
+Record the owner's exact wording/scope approval and pin original candidate text,
+dates and evidence hashes. Derive verified Tier A/B slices only; keep all original
+whole-article predecessor candidates and the Article 8 chain Tier C, unverified
+and excluded from eval. The Tier C instruction limits the general wording
+approval. Approval cannot authorize later edits with different bytes.
+
+## ADR 011 — Bounded amended-text coverage (2026-10-10)
+
+Use explicit coverage windows, not operational legal-force certification. For
+Article 6/90 retain only Apr 18 and Apr 19, 2010 as boundary demo days; these
+coverage limits are not additional legal commencement dates. Article 175(1)
+starts Apr 19, 2010, changes Jan 1, 2011 and Nov 13, 2025, and ends exclusively
+Nov 22, 2025 (the Nov 21 source edition). Keep proviso and Schedule timelines
+independent. Expiry boundaries are exclusive Jan 7, 2017/2019. Nothing certifies
+present-day 2026 text or the abeyance/revival period.
+
+## ADR 012 — Local Postgres and source ambiguity quarantine (2026-10-10)
+
+Use the cached pgvector pg17 image in an isolated Docker container with a named
+volume and no published ports. Run migrations/load through container-local psql.
+Do not silently repair duplicate clause labels in Articles 63, 260 and 274:
+retain whole display text unverified, stop clause extraction and log discrepancies.
+Structural IDs and source hashes are deterministic; two fresh imports and repeat
+imports are compared independently from database run timestamps.
+
+## ADR 013 — Primary inventory supersedes discovery assumptions (2026-10-11)
+
+The frozen HTML scan's 308 identifiers omitted four multi-letter displayed IDs.
+Independent primary-PDF contents reconciliation finds 329 identifiers: 312 HTML
+entries and 17 inactive entries absent from HTML, including 203CC and 270AAA.
+Keep the original inventory unchanged as acquisition evidence. Add only sourced
+primary status displays for missing inactive entries; stop if an active primary
+entry is absent. The count measures identities including omissions, not active
+articles. Reconciliation certifies structural coverage, not all current wording.
+
+## ADR 014 — Context identities and quarantine satisfy structural scope (2026-10-11)
+
+Separate Article 63's proviso after (l) and Article 260's quoted definitions using
+explicit structural context IDs; do not pretend these are new numbered clauses.
+Normalize superscript/bracket annotation around labels, while retaining source
+body brackets. Article 274 repeats (2) in HTML although the primary printed page
+182 labels (3); quarantine HTML clause extraction rather than silently correcting
+it. Fourth Schedule part II repeats entry 13 after label normalization: quarantine
+that entry identity while preserving the whole display. These do not block A/B
+history, and remain outside evaluation as unverified displays.
+
+## ADR 015 — Immutable dataset revisions and explicit change events (2026-10-11)
+
+Load parser revision 001.2 into `lexgraph_pk_v2`, with independent reproduction
+`lexgraph_pk_v2_repro`; preserve earlier databases. Stable logical identities
+remain the same while parser metadata can be compared across immutable datasets.
+Every reviewed version has a dated amendment/expiry event or an explicit earliest
+coverage baseline. Baseline dates are demonstration limits, not commencement.
+Postgres checks event dates against effective/sunset instrument dates. Broad
+unknown/proposal/order context never creates dated AMENDS. No extra historical
+wording is promoted by this revision; existing owner approval suffices.

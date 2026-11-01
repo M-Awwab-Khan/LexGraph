@@ -1,0 +1,362 @@
+{
+  "review_id": "owner-2026-10-10-scope-v1",
+  "reviewer": "project owner (conversation approval)",
+  "recorded_at": "2026-10-10T12:40:31.316350+00:00",
+  "approval_text": "Initial history scope: approve Codex's proposal with changes. Tier A (target verified): Articles 6 and 90 around the 2010 change (18th Amendment, 19 Apr 2010), plus Article 175(1) in 2010, 2011 and 2025. Tier B (stress test): Article 175(3) proviso chain and First Schedule sub-part III entries 6–9 (2015–2017) and 6–7 (2017–2019). Tier C (store as unverified context, exclude from eval): 1973, 1976 and 1985 predecessors, and the Article 8 text chain, because they sit in the abeyance and revival window. I approve the reconstructed wording and dates. and also your created specs",
+  "specs_approved": [
+    "001-schema-ingestion",
+    "002-evaluation"
+  ],
+  "scope": {
+    "A": {
+      "provisions": [
+        "article/6",
+        "article/90",
+        "article/175/clause/1"
+      ],
+      "purpose": "target verified amended-text evidence"
+    },
+    "B": {
+      "provisions": [
+        "article/175/clause/3/proviso",
+        "schedule/1/part/I/subpart/III/entry/6",
+        "schedule/1/part/I/subpart/III/entry/7",
+        "schedule/1/part/I/subpart/III/entry/8",
+        "schedule/1/part/I/subpart/III/entry/9"
+      ],
+      "purpose": "reviewed stress tests; independent sunset and retroactive insertion"
+    },
+    "C": {
+      "purpose": "unverified historical context; excluded from evaluations",
+      "dates": [
+        "1973",
+        "1976",
+        "1985"
+      ],
+      "provisions": [
+        "article/8"
+      ]
+    }
+  },
+  "reviewed_candidates": [
+    {
+      "candidate_id": "spike:article:6:1973-08-14",
+      "text_sha256": "078f3b4fa0840c9e4597867d41885a0cc3d34825fd64327cabd5ccf4077b3f1c",
+      "text_change_date": "1973-08-14",
+      "source_hashes": [
+        "0608513c948f06e67f09feb0e65bd767677a15c827df45c328c3950eb0982f8c",
+        "2a7782f31de94ba3c21c4a74ae0f21c1a96992462105b9e1da0900d9aa04b5d9",
+        "521f108f8d0f850509cfdef1374a1e8e74493c96bb54225288ca02e668570c6b",
+        "99a6f159ee399b7da1c5684652bdd0fe415cf063bb1043022c8ea64b3851b9e2"
+      ]
+    },
+    {
+      "candidate_id": "spike:article:6:1985-03-02",
+      "text_sha256": "563567bc74e16a42a91427ecb94505dc7195e5381bbb45fd2a25d7a5878fb56e",
+      "text_change_date": "1985-03-02",
+      "source_hashes": [
+        "0608513c948f06e67f09feb0e65bd767677a15c827df45c328c3950eb0982f8c",
+        "2a7782f31de94ba3c21c4a74ae0f21c1a96992462105b9e1da0900d9aa04b5d9",
+        "99a6f159ee399b7da1c5684652bdd0fe415cf063bb1043022c8ea64b3851b9e2"
+      ]
+    },
+    {
+      "candidate_id": "spike:article:6:2010-04-19",
+      "text_sha256": "9b8bac386917507ffb4f7472f67a2a61fc6b2dff1cabb12bd143c28a479ea2fc",
+      "text_change_date": "2010-04-19",
+      "source_hashes": [
+        "0608513c948f06e67f09feb0e65bd767677a15c827df45c328c3950eb0982f8c",
+        "2a7782f31de94ba3c21c4a74ae0f21c1a96992462105b9e1da0900d9aa04b5d9",
+        "99a6f159ee399b7da1c5684652bdd0fe415cf063bb1043022c8ea64b3851b9e2"
+      ]
+    },
+    {
+      "candidate_id": "spike:article:6:2025-11-13",
+      "text_sha256": "b219e6cec02d4fa1c159b68ac62a844679077fb19c657018abb7b63879320c90",
+      "text_change_date": "2025-11-13",
+      "source_hashes": [
+        "0608513c948f06e67f09feb0e65bd767677a15c827df45c328c3950eb0982f8c",
+        "2a7782f31de94ba3c21c4a74ae0f21c1a96992462105b9e1da0900d9aa04b5d9",
+        "303d09fab0516c1fd723f36f5a401fbab872091fe1b5213a192e172b39b275d1",
+        "99a6f159ee399b7da1c5684652bdd0fe415cf063bb1043022c8ea64b3851b9e2"
+      ]
+    },
+    {
+      "candidate_id": "spike:article:8:1973-08-14",
+      "text_sha256": "aea655860ae080df1c4a7ed7811dd798ef6fa2e26c182375060af3ff7fe252e6",
+      "text_change_date": "1973-08-14",
+      "source_hashes": [
+        "0608513c948f06e67f09feb0e65bd767677a15c827df45c328c3950eb0982f8c",
+        "521f108f8d0f850509cfdef1374a1e8e74493c96bb54225288ca02e668570c6b",
+        "8a774054634893f7e56bfde041d9aa7b258fff9b1395f18ddb68f648880aaa4c",
+        "a336b994235d9495f342494df5e61e4b7f5cd74cbd504200290b60578a0a00ac",
+        "a78b0ae3c996e3ad7392abaa9c92ce4a0eda0ac460f5afc6ff20f39d38c0b50a",
+        "aafa374ee68e44997ee93e01ff8930901943be31a99bd4fce878edf5e210fe22"
+      ]
+    },
+    {
+      "candidate_id": "spike:article:8:1974-05-04",
+      "text_sha256": "45cfe0ef8e5fb19105e182bf15fdb15080c79dc4342bc82b05e3e7e37af3bb3a",
+      "text_change_date": "1974-05-04",
+      "source_hashes": [
+        "0608513c948f06e67f09feb0e65bd767677a15c827df45c328c3950eb0982f8c",
+        "8a774054634893f7e56bfde041d9aa7b258fff9b1395f18ddb68f648880aaa4c",
+        "a336b994235d9495f342494df5e61e4b7f5cd74cbd504200290b60578a0a00ac",
+        "a78b0ae3c996e3ad7392abaa9c92ce4a0eda0ac460f5afc6ff20f39d38c0b50a",
+        "aafa374ee68e44997ee93e01ff8930901943be31a99bd4fce878edf5e210fe22"
+      ]
+    },
+    {
+      "candidate_id": "spike:article:8:1975-11-21",
+      "text_sha256": "b29342e21b1a1241bdf6eb520814ce66fa4b5287add38481ec705421c219833c",
+      "text_change_date": "1975-11-21",
+      "source_hashes": [
+        "0608513c948f06e67f09feb0e65bd767677a15c827df45c328c3950eb0982f8c",
+        "8a774054634893f7e56bfde041d9aa7b258fff9b1395f18ddb68f648880aaa4c",
+        "a336b994235d9495f342494df5e61e4b7f5cd74cbd504200290b60578a0a00ac",
+        "a78b0ae3c996e3ad7392abaa9c92ce4a0eda0ac460f5afc6ff20f39d38c0b50a",
+        "aafa374ee68e44997ee93e01ff8930901943be31a99bd4fce878edf5e210fe22"
+      ]
+    },
+    {
+      "candidate_id": "spike:article:8:1985-03-02",
+      "text_sha256": "38426305a248a24f252e82c09750a5fe254df6f3fafcc7546e85a21edd1195fd",
+      "text_change_date": "1985-03-02",
+      "source_hashes": [
+        "0608513c948f06e67f09feb0e65bd767677a15c827df45c328c3950eb0982f8c",
+        "8a774054634893f7e56bfde041d9aa7b258fff9b1395f18ddb68f648880aaa4c",
+        "a336b994235d9495f342494df5e61e4b7f5cd74cbd504200290b60578a0a00ac",
+        "a78b0ae3c996e3ad7392abaa9c92ce4a0eda0ac460f5afc6ff20f39d38c0b50a",
+        "aafa374ee68e44997ee93e01ff8930901943be31a99bd4fce878edf5e210fe22"
+      ]
+    },
+    {
+      "candidate_id": "spike:article:90:1973-08-14",
+      "text_sha256": "9333222663e122b0f80713af5dce66e278be878da4f3bdad03f14c04289afb35",
+      "text_change_date": "1973-08-14",
+      "source_hashes": [
+        "0608513c948f06e67f09feb0e65bd767677a15c827df45c328c3950eb0982f8c",
+        "2ae6a88b7c85943230e7e92ebe7bf88a678d5f94bca449bdb0683cbaa3290829",
+        "521f108f8d0f850509cfdef1374a1e8e74493c96bb54225288ca02e668570c6b",
+        "5e1e19e59e2be68c875132153942ad0d9d573bd2de74fece1641287849ec9a53",
+        "99a6f159ee399b7da1c5684652bdd0fe415cf063bb1043022c8ea64b3851b9e2"
+      ]
+    },
+    {
+      "candidate_id": "spike:article:90:1985-03-02",
+      "text_sha256": "4cc74de825a2863fd8eeae8979675ef93aad123d18407960a420ab788c0aa53d",
+      "text_change_date": "1985-03-02",
+      "source_hashes": [
+        "0608513c948f06e67f09feb0e65bd767677a15c827df45c328c3950eb0982f8c",
+        "2ae6a88b7c85943230e7e92ebe7bf88a678d5f94bca449bdb0683cbaa3290829",
+        "5e1e19e59e2be68c875132153942ad0d9d573bd2de74fece1641287849ec9a53",
+        "99a6f159ee399b7da1c5684652bdd0fe415cf063bb1043022c8ea64b3851b9e2"
+      ]
+    },
+    {
+      "candidate_id": "spike:article:90:1985-11-09",
+      "text_sha256": "fecfabc037bba6e5982c98ffa079cfd470cd9ab1532b8f5359ab30cc7163c859",
+      "text_change_date": "1985-11-09",
+      "source_hashes": [
+        "0608513c948f06e67f09feb0e65bd767677a15c827df45c328c3950eb0982f8c",
+        "2ae6a88b7c85943230e7e92ebe7bf88a678d5f94bca449bdb0683cbaa3290829",
+        "5e1e19e59e2be68c875132153942ad0d9d573bd2de74fece1641287849ec9a53",
+        "99a6f159ee399b7da1c5684652bdd0fe415cf063bb1043022c8ea64b3851b9e2"
+      ]
+    },
+    {
+      "candidate_id": "spike:article:90:2010-04-19",
+      "text_sha256": "c164409329b1d62e5b6d51713ea489657d4cb9819108a86f2b6d02d69a71248c",
+      "text_change_date": "2010-04-19",
+      "source_hashes": [
+        "0608513c948f06e67f09feb0e65bd767677a15c827df45c328c3950eb0982f8c",
+        "2ae6a88b7c85943230e7e92ebe7bf88a678d5f94bca449bdb0683cbaa3290829",
+        "5e1e19e59e2be68c875132153942ad0d9d573bd2de74fece1641287849ec9a53",
+        "99a6f159ee399b7da1c5684652bdd0fe415cf063bb1043022c8ea64b3851b9e2"
+      ]
+    },
+    {
+      "candidate_id": "spike:article:175:1973-08-14",
+      "text_sha256": "1dbc926c8374bc216a2c281e251de4b433a3a272ddf830bd6f45ce25261cfd45",
+      "text_change_date": "1973-08-14",
+      "source_hashes": [
+        "0608513c948f06e67f09feb0e65bd767677a15c827df45c328c3950eb0982f8c",
+        "0b01cbbbf8ad8f32d385a942f36279110151666531cfd897ee0a127e967deade",
+        "1a6740ea1af759b4baa5ddf50ef9a242475876eaa5e996f765dff8f0ecd170f1",
+        "303d09fab0516c1fd723f36f5a401fbab872091fe1b5213a192e172b39b275d1",
+        "44b7d39c986cf3aada7406e3f5aaf98cd3d4294610c1bc26250b2b91779a8b03",
+        "521f108f8d0f850509cfdef1374a1e8e74493c96bb54225288ca02e668570c6b",
+        "8876b51f0dbc964b3f9ec6c7c70dc4e9c6e5e1cb59f80310017b76dcaa002c82",
+        "99a6f159ee399b7da1c5684652bdd0fe415cf063bb1043022c8ea64b3851b9e2",
+        "ae72b6fc44d91a6a834425c2d5e161893449c35902e275a90a4fb7a0e4f5aed7",
+        "cbc3133c075b15dcbb3f644b1890080ff47041fdb5a1370b659f77943d7725f8"
+      ]
+    },
+    {
+      "candidate_id": "spike:article:175:1976-09-13",
+      "text_sha256": "f7f46241c6bc11a402f86e79e3660a6f5645dd7b4bf467b74951de44a1f7685c",
+      "text_change_date": "1976-09-13",
+      "source_hashes": [
+        "0608513c948f06e67f09feb0e65bd767677a15c827df45c328c3950eb0982f8c",
+        "0b01cbbbf8ad8f32d385a942f36279110151666531cfd897ee0a127e967deade",
+        "1a6740ea1af759b4baa5ddf50ef9a242475876eaa5e996f765dff8f0ecd170f1",
+        "303d09fab0516c1fd723f36f5a401fbab872091fe1b5213a192e172b39b275d1",
+        "44b7d39c986cf3aada7406e3f5aaf98cd3d4294610c1bc26250b2b91779a8b03",
+        "8876b51f0dbc964b3f9ec6c7c70dc4e9c6e5e1cb59f80310017b76dcaa002c82",
+        "99a6f159ee399b7da1c5684652bdd0fe415cf063bb1043022c8ea64b3851b9e2",
+        "ae72b6fc44d91a6a834425c2d5e161893449c35902e275a90a4fb7a0e4f5aed7",
+        "cbc3133c075b15dcbb3f644b1890080ff47041fdb5a1370b659f77943d7725f8"
+      ]
+    },
+    {
+      "candidate_id": "spike:article:175:1985-03-02",
+      "text_sha256": "7ba4928530a897e82513ba563c1baf8c1ab8ce4ffa64ff4e3414ea4fdc10b75b",
+      "text_change_date": "1985-03-02",
+      "source_hashes": [
+        "0608513c948f06e67f09feb0e65bd767677a15c827df45c328c3950eb0982f8c",
+        "0b01cbbbf8ad8f32d385a942f36279110151666531cfd897ee0a127e967deade",
+        "1a6740ea1af759b4baa5ddf50ef9a242475876eaa5e996f765dff8f0ecd170f1",
+        "303d09fab0516c1fd723f36f5a401fbab872091fe1b5213a192e172b39b275d1",
+        "44b7d39c986cf3aada7406e3f5aaf98cd3d4294610c1bc26250b2b91779a8b03",
+        "8876b51f0dbc964b3f9ec6c7c70dc4e9c6e5e1cb59f80310017b76dcaa002c82",
+        "99a6f159ee399b7da1c5684652bdd0fe415cf063bb1043022c8ea64b3851b9e2",
+        "ae72b6fc44d91a6a834425c2d5e161893449c35902e275a90a4fb7a0e4f5aed7",
+        "cbc3133c075b15dcbb3f644b1890080ff47041fdb5a1370b659f77943d7725f8"
+      ]
+    },
+    {
+      "candidate_id": "spike:article:175:2010-04-19",
+      "text_sha256": "d9fa0a4361a5b94c31e97107314f9d39f87310aafba22357dfb7b5b210315982",
+      "text_change_date": "2010-04-19",
+      "source_hashes": [
+        "0608513c948f06e67f09feb0e65bd767677a15c827df45c328c3950eb0982f8c",
+        "0b01cbbbf8ad8f32d385a942f36279110151666531cfd897ee0a127e967deade",
+        "1a6740ea1af759b4baa5ddf50ef9a242475876eaa5e996f765dff8f0ecd170f1",
+        "303d09fab0516c1fd723f36f5a401fbab872091fe1b5213a192e172b39b275d1",
+        "44b7d39c986cf3aada7406e3f5aaf98cd3d4294610c1bc26250b2b91779a8b03",
+        "8876b51f0dbc964b3f9ec6c7c70dc4e9c6e5e1cb59f80310017b76dcaa002c82",
+        "99a6f159ee399b7da1c5684652bdd0fe415cf063bb1043022c8ea64b3851b9e2",
+        "ae72b6fc44d91a6a834425c2d5e161893449c35902e275a90a4fb7a0e4f5aed7",
+        "cbc3133c075b15dcbb3f644b1890080ff47041fdb5a1370b659f77943d7725f8"
+      ]
+    },
+    {
+      "candidate_id": "spike:article:175:2011-01-01",
+      "text_sha256": "7414d02626a59c48588e8e2304f7adc5d6698a8ba6212a327b702702a74974a4",
+      "text_change_date": "2011-01-01",
+      "source_hashes": [
+        "0608513c948f06e67f09feb0e65bd767677a15c827df45c328c3950eb0982f8c",
+        "0b01cbbbf8ad8f32d385a942f36279110151666531cfd897ee0a127e967deade",
+        "1a6740ea1af759b4baa5ddf50ef9a242475876eaa5e996f765dff8f0ecd170f1",
+        "303d09fab0516c1fd723f36f5a401fbab872091fe1b5213a192e172b39b275d1",
+        "44b7d39c986cf3aada7406e3f5aaf98cd3d4294610c1bc26250b2b91779a8b03",
+        "8876b51f0dbc964b3f9ec6c7c70dc4e9c6e5e1cb59f80310017b76dcaa002c82",
+        "99a6f159ee399b7da1c5684652bdd0fe415cf063bb1043022c8ea64b3851b9e2",
+        "ae72b6fc44d91a6a834425c2d5e161893449c35902e275a90a4fb7a0e4f5aed7",
+        "cbc3133c075b15dcbb3f644b1890080ff47041fdb5a1370b659f77943d7725f8"
+      ]
+    },
+    {
+      "candidate_id": "spike:article:175:2015-01-07",
+      "text_sha256": "273f71f7f245b081468375720eb9755d71d85ca3dcd273c4caec7f5107eb73a8",
+      "text_change_date": "2015-01-07",
+      "source_hashes": [
+        "0608513c948f06e67f09feb0e65bd767677a15c827df45c328c3950eb0982f8c",
+        "0b01cbbbf8ad8f32d385a942f36279110151666531cfd897ee0a127e967deade",
+        "1a6740ea1af759b4baa5ddf50ef9a242475876eaa5e996f765dff8f0ecd170f1",
+        "303d09fab0516c1fd723f36f5a401fbab872091fe1b5213a192e172b39b275d1",
+        "44b7d39c986cf3aada7406e3f5aaf98cd3d4294610c1bc26250b2b91779a8b03",
+        "8876b51f0dbc964b3f9ec6c7c70dc4e9c6e5e1cb59f80310017b76dcaa002c82",
+        "99a6f159ee399b7da1c5684652bdd0fe415cf063bb1043022c8ea64b3851b9e2",
+        "ae72b6fc44d91a6a834425c2d5e161893449c35902e275a90a4fb7a0e4f5aed7",
+        "cbc3133c075b15dcbb3f644b1890080ff47041fdb5a1370b659f77943d7725f8"
+      ]
+    },
+    {
+      "candidate_id": "spike:article:175:2017-01-07",
+      "text_sha256": "83e671c5496e16a07631e24b5a71908e6cfbcbe282a3b91e71248123cb674f3d",
+      "text_change_date": "2017-01-07",
+      "source_hashes": [
+        "0608513c948f06e67f09feb0e65bd767677a15c827df45c328c3950eb0982f8c",
+        "0b01cbbbf8ad8f32d385a942f36279110151666531cfd897ee0a127e967deade",
+        "1a6740ea1af759b4baa5ddf50ef9a242475876eaa5e996f765dff8f0ecd170f1",
+        "303d09fab0516c1fd723f36f5a401fbab872091fe1b5213a192e172b39b275d1",
+        "44b7d39c986cf3aada7406e3f5aaf98cd3d4294610c1bc26250b2b91779a8b03",
+        "8876b51f0dbc964b3f9ec6c7c70dc4e9c6e5e1cb59f80310017b76dcaa002c82",
+        "99a6f159ee399b7da1c5684652bdd0fe415cf063bb1043022c8ea64b3851b9e2",
+        "ae72b6fc44d91a6a834425c2d5e161893449c35902e275a90a4fb7a0e4f5aed7",
+        "cbc3133c075b15dcbb3f644b1890080ff47041fdb5a1370b659f77943d7725f8"
+      ]
+    },
+    {
+      "candidate_id": "spike:article:175:2019-01-07",
+      "text_sha256": "7414d02626a59c48588e8e2304f7adc5d6698a8ba6212a327b702702a74974a4",
+      "text_change_date": "2019-01-07",
+      "source_hashes": [
+        "0608513c948f06e67f09feb0e65bd767677a15c827df45c328c3950eb0982f8c",
+        "0b01cbbbf8ad8f32d385a942f36279110151666531cfd897ee0a127e967deade",
+        "1a6740ea1af759b4baa5ddf50ef9a242475876eaa5e996f765dff8f0ecd170f1",
+        "303d09fab0516c1fd723f36f5a401fbab872091fe1b5213a192e172b39b275d1",
+        "44b7d39c986cf3aada7406e3f5aaf98cd3d4294610c1bc26250b2b91779a8b03",
+        "8876b51f0dbc964b3f9ec6c7c70dc4e9c6e5e1cb59f80310017b76dcaa002c82",
+        "99a6f159ee399b7da1c5684652bdd0fe415cf063bb1043022c8ea64b3851b9e2",
+        "ae72b6fc44d91a6a834425c2d5e161893449c35902e275a90a4fb7a0e4f5aed7",
+        "cbc3133c075b15dcbb3f644b1890080ff47041fdb5a1370b659f77943d7725f8"
+      ]
+    },
+    {
+      "candidate_id": "spike:article:175:2025-11-13",
+      "text_sha256": "6b403af253a57be502bf5015815e622fbe4e75067d946b43f9b76c1617aaa60e",
+      "text_change_date": "2025-11-13",
+      "source_hashes": [
+        "0608513c948f06e67f09feb0e65bd767677a15c827df45c328c3950eb0982f8c",
+        "0b01cbbbf8ad8f32d385a942f36279110151666531cfd897ee0a127e967deade",
+        "1a6740ea1af759b4baa5ddf50ef9a242475876eaa5e996f765dff8f0ecd170f1",
+        "303d09fab0516c1fd723f36f5a401fbab872091fe1b5213a192e172b39b275d1",
+        "44b7d39c986cf3aada7406e3f5aaf98cd3d4294610c1bc26250b2b91779a8b03",
+        "8876b51f0dbc964b3f9ec6c7c70dc4e9c6e5e1cb59f80310017b76dcaa002c82",
+        "99a6f159ee399b7da1c5684652bdd0fe415cf063bb1043022c8ea64b3851b9e2",
+        "ae72b6fc44d91a6a834425c2d5e161893449c35902e275a90a4fb7a0e4f5aed7",
+        "cbc3133c075b15dcbb3f644b1890080ff47041fdb5a1370b659f77943d7725f8"
+      ]
+    }
+  ],
+  "reviewed_schedule_events": [
+    {
+      "event_date": "2015-01-07",
+      "entries_sha256": "7f2e85f6e092e3431845fb7cc9c9e45b427e08866f0ddac7e238cc837f85b49b",
+      "source_hashes": [
+        "1a6740ea1af759b4baa5ddf50ef9a242475876eaa5e996f765dff8f0ecd170f1",
+        "44b7d39c986cf3aada7406e3f5aaf98cd3d4294610c1bc26250b2b91779a8b03",
+        "ae72b6fc44d91a6a834425c2d5e161893449c35902e275a90a4fb7a0e4f5aed7",
+        "afdafb081da22c83e10cf3b17b285634d07982dfc8c42ac04dfe60b60f97cb67"
+      ]
+    },
+    {
+      "event_date": "2017-01-07",
+      "entries_sha256": "d16208ee3a26cc1761c6a455cbc63d2f0f2116d252fe4e40313d258d7d0759f6",
+      "source_hashes": [
+        "1a6740ea1af759b4baa5ddf50ef9a242475876eaa5e996f765dff8f0ecd170f1",
+        "44b7d39c986cf3aada7406e3f5aaf98cd3d4294610c1bc26250b2b91779a8b03",
+        "ae72b6fc44d91a6a834425c2d5e161893449c35902e275a90a4fb7a0e4f5aed7",
+        "afdafb081da22c83e10cf3b17b285634d07982dfc8c42ac04dfe60b60f97cb67"
+      ]
+    },
+    {
+      "event_date": "2019-01-07",
+      "entries_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "source_hashes": [
+        "1a6740ea1af759b4baa5ddf50ef9a242475876eaa5e996f765dff8f0ecd170f1",
+        "44b7d39c986cf3aada7406e3f5aaf98cd3d4294610c1bc26250b2b91779a8b03",
+        "ae72b6fc44d91a6a834425c2d5e161893449c35902e275a90a4fb7a0e4f5aed7",
+        "afdafb081da22c83e10cf3b17b285634d07982dfc8c42ac04dfe60b60f97cb67"
+      ]
+    }
+  ],
+  "limits": [
+    "Tier C remains verified:false regardless of general wording/date approval",
+    "approval covers existing candidate bytes and dates, not later edits",
+    "amended-text evidence does not certify operational legal force during suspensions/emergencies",
+    "full current corpus and full First Schedule history are not approved as verified"
+  ]
+}

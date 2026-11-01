@@ -1,7 +1,7 @@
 # Implementation Plan: Schema and ingestion
 
-**Status:** Proposed; awaits spec review and historical coverage decision.
-**Spec:** [spec.md](spec.md). No implementation acceptance has passed.
+**Status:** Implemented for owner-approved scope; final acceptance evidence in docs/ingestion-acceptance.json.
+**Spec:** [spec.md](spec.md). See the SC-001–006 acceptance report.
 
 ## Constitution check
 
@@ -12,7 +12,7 @@ integrity will be implemented in later specs, never relaxed by ingestion.
 
 ## Design approach
 
-Use Python and Postgres + pgvector. Finalize SQL after owner chooses coverage.
+Use Python and Postgres + pgvector. Owner scope and SQL schema are recorded.
 Prefer immutable version rows with date-range exclusion constraints per provision;
 use stable compound structural identifiers for Schedule parts/sub-parts/items.
 Keep sourced date assertions and approved resolutions separately. Compare article
@@ -35,8 +35,9 @@ SC-001–006 report, with legal review separately signed by the owner.
 
 ## Dependencies / risks
 
-Need DB provisioning details, coverage review, human fixtures and Gazette
-reconciliation. Original raw bytes remain local; provide a URL/hash acquisition
+Database, bounded fixture approval, source replay and structural primary-edition
+reconciliation are complete. Unknown instruments and conflicting current displays
+stay quarantined; legal-wording/currentness certification is not asserted. Original raw bytes remain local; provide a URL/hash acquisition
 manifest for reproducibility until publication rights are resolved. Offline
 spike scripts are experiments and are not silently promoted to the parser.
 

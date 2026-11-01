@@ -37,11 +37,93 @@ Specify 1.1.3 and generic Spec Kit initialization were confirmed in the previous
 session. Isolated synthetic snapshot checks passed then. That session's DNS/Git
 blockers are superseded by the successful acquisition/initialization above.
 
-## What has not been validated
+## Scoped Spec 001 implementation
 
-No human approval of wording/dates, full Schedule history, continuous legal-force
-history, primary-source reconciliation of the full current corpus, production
-parser, Postgres schema or graph invariants. Specs 001 and 002 are drafts and their
-acceptance checks have not run. No LEGAL-UQA dataset acquisition, original gold
-approval, evaluation harness, model/provider configuration or benchmark scores.
-Spec 003 and all later features remain unstarted.
+Owner approval and exclusions are pinned in `docs/reviews/owner-2026-10-10.json`.
+The following supersedes historical statements about zero verified versions and
+an absent database above; the original experiment output is still unverified.
+
+- Python source/spike/ingestion checks: **24 passed in 13.08s**.
+- PostgreSQL 17 runs in isolated container `lexgraph-pk-db`, with no published
+  ports and persistent volume `lexgraph-pk-data`. Cached image digest:
+  `pgvector/pgvector@sha256:be400b50812ab2cc908ed78593fda2e51e3b45fe774fa637f1c7b16e68531d95`.
+- Enabled extensions: vector 0.8.3, btree_gist 1.7, pgcrypto 1.3.
+- Final database `lexgraph_pk` loaded the deterministic bundle
+  `7d477c9951eb27115f6064323c5b6e1f932a17f0f25b398b75474c7a6647344f`.
+- 1,688 structural nodes; 308 article identities; 1,668 text versions:
+  Tier A 7, Tier B 18, Tier C 21, Tier U 1,622. Only A/B are verified and
+  evaluation eligible. Twelve reviewed qualified temporal relations.
+- Every pinned approval/source is validated before the transaction. Half-open
+  boundaries, no extrapolation, independent Article 175(1), sunset/restoration,
+  qualification scope, missing source, bad hash, proposed instrument, operation
+  date conflicts, overlaps and predecessors have deterministic Python checks.
+- Two independently initialized databases produced identical per-table logical
+  fingerprints. Reimport returned `unchanged` and preserved every row count.
+- Database rejection checks insert a sentinel then force an invalid transaction;
+  full fingerprints must remain unchanged after failure. **7 passed in 38.77s** with `LEXGRAPH_DB_TESTS=1 python3 -m pytest
+  tests/test_postgres_ingestion.py -q`. Checks cover cycles, dangling parents,
+  immutable Tier C review, overlaps, incorrect AMENDS dates and proposed acts.
+
+| Criterion | Current evidence | Status |
+| --- | --- | --- |
+| SC-001 | Source hashes/lengths and pinned provenance pass; full date/status assertion classification incomplete | Partial |
+| SC-002 | 308 articles and 7 schedules reconcile to HTML inventory; 3 clause ambiguities quarantined; primary full-edition reconciliation incomplete | Pending |
+| SC-003 | Approved Tier A/B wording/date fixture pins match; Tier C excluded | Pass for approved subset |
+| SC-004 | Python invariants and temporal boundaries pass; SQL constraints reject invalid records | Pass for approved subset |
+| SC-005 | Two clean database imports match; repeat is unchanged | Pass |
+| SC-006 | Mutated source/review, missing source, ambiguous operation, proposed/status and date failures tested | Pass for tested fixtures |
+
+## What remains
+
+No full Schedule history, continuous operational legal-force history, complete
+primary-source reconciliation of current text, Preamble/Annex parser coverage,
+or general amendment/status extraction. Clause ambiguity remains in Articles
+63, 260 and 274. Spec 001 acceptance is incomplete; Spec 002 is approved but
+unimplemented. No LEGAL-UQA acquisition, original gold answers, evaluation
+harness, model/provider setup or benchmark scores. Spec 003 remains unstarted.
+
+## Final Spec 001 acceptance — 2026-10-11
+
+This section supersedes the implementation gaps reported above for the previous
+001.1 parser revision. The [machine-readable report](ingestion-acceptance.json)
+contains bundle identity, per-table database fingerprints, source classification,
+all primary reconciliation records and declared exclusions.
+
+- Python source/parser/review/operation checks: **28 passed in 29.83s**.
+- Final Postgres checks: **11 passed in 80.68s**, including deferred event
+  requirements, temporal boundaries, repeat imports and transaction rollback.
+- Final graph: **329 article identities**, **1,781 nodes**, **1,761 versions**:
+  A 7, B 18, C 21, U 1,715. Only the unchanged 25 A/B versions are reviewed;
+  no extra historical wording was promoted.
+- Primary-PDF contents independently reconcile 312 HTML identities plus 17
+  inactive primary-only entries. Four multi-letter HTML identities were absent
+  from the original 308-item discovery scan. The original inventory is preserved.
+- Preamble/Annex, annotated clause labels, proviso context and definition context
+  parse successfully. Whole Article 274 and Fourth Schedule displays are retained,
+  but ambiguous clause/entry identities are quarantined and reported.
+- All 152 frozen acquisitions revalidate original hashes and lengths. URL/hash
+  pairs and nonempty locators are required for every text, operation, instrument,
+  relation, structural node and change event.
+- Eight exact raw-source reconstruction recipes match the previously approved
+  Article 6/90/175 fixtures. Scan insertions remain human-approved pinned text.
+- Five dated enacted instruments, 13 AMENDS operations, 12 scoped temporal links
+  and 25 dated events (13 amendment, 5 expiry, 7 coverage-baseline) load atomically.
+- Production revision `lexgraph_pk_v2` and independent `lexgraph_pk_v2_repro`
+  match all 12 logical table fingerprints (run timestamps excluded). Repeat imports return `unchanged`.
+  Earlier imports/databases are preserved rather than edited in place.
+- Final deferred-event constraints require each reviewed version to have a dated
+  change event at commit; dates must match the linked instrument or reviewed
+  earliest coverage baseline. Exact approved-scope comparison rejects a modified
+  reviewed text even when its hash has been recomputed.
+
+SC-001–006 pass for bounded owner-approved ingestion and reconciled current
+structural identity coverage. Passing does not certify all current wording,
+operational legal-force history or 2026 currency. Unknown/proposed documents
+cannot create dated AMENDS. Source defects outside approved scope remain
+quarantined; no inferred fixes or unsupported legal dates are emitted.
+Spec 002 implementation and Spec 003 remain unstarted.
+
+The final normalized fingerprint comparison, including the ingestion manifest,
+was rerun after expansion: **1 passed, 10 deselected in 18.68s**. Both databases
+match all 12 tables with only ingestion-run timestamps excluded. Whitespace and
+constitution mirror checks passed; raw and derived legal text remain ignored.
