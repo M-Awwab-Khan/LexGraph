@@ -2,12 +2,12 @@
 
 Temporal, citation-constrained constitutional Q&A for Pakistan. The repository
 has a local Postgres graph, a tested ingestion pipeline and two approved specs.
-A QA application and evaluation harness have not been built.
+The offline evaluation harness is implemented; a QA application remains to build.
 
 Read [handoff](HANDOFF_LexGraphPK.md), [constitution](constitution.md),
 [decisions](docs/decisions.md) and [actual spike findings](spikes/history-reconstruction.md).
 
-## Current state — 2026-10-10
+## Current state — 2026-10-11
 
 Shell downloads work. Git is initialized and the initial scaffold is committed.
 152 original source snapshots are retained locally with SHA-256 and provenance,
@@ -28,13 +28,16 @@ expired text, incomplete transcriptions and revival dates are documented.
 [Spec 002](specs/002-evaluation/spec.md), are owner-approved. Spec 001 is implemented and accepted for the bounded approved scope and
 reconciled current structural inventory. **Spec 003 has not been started**;
 the handoff requires a report/review stop first. Work one implementation spec at
-a time. LEGAL-UQA, original gold questions, harness and model systems
-have not been built/acquired; no benchmark results exist.
+a time. LEGAL-UQA (619 rows) is acquired but quarantined for unknown reviewed
+dates/evidence mappings. The owner approved all 50 original gold questions. The
+offline harness and generic model boundary pass 19 tests; no benchmark results exist.
 
 The owner selected Postgres + pgvector and Spec Kit. Specify CLI 1.1.3 was
 confirmed in the prior session. Generic command instructions are in
 `.specify/commands/`; automatic Codex slash registration is not configured.
-LLM provider/budget and publication remain open.
+The owner selected generic Gemini/Vertex access and unlimited spending. Vertex
+credentials and model settings are copied locally with owner authorization;
+live-provider verification and publication remain open.
 
 ## Repeat the source experiment
 
@@ -75,4 +78,6 @@ python3 -m pytest tests/test_source_spike.py tests/test_ingestion.py -q
 The loader uses container-local `psql` in `lexgraph-pk-db`, database
 `lexgraph_pk_v2`; no database port is published. Raw and generated text stay ignored.
 [Acceptance evidence](docs/ingestion-acceptance.json) and known source quarantines
-are documented. Spec 002 is approved and remains unimplemented; Spec 003 is unstarted.
+are documented. Spec 002 offline implementation is complete; Spec 003 is unstarted. See
+[evaluation workflow](docs/evaluation.md) for acquisition, approval, split,
+fixture checks and remaining model-run dependencies.

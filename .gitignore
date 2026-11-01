@@ -19,3 +19,10 @@ data/processed/spike/
 
 # Ingestion output contains source-derived legal text; publication remains pending.
 data/processed/ingest/
+
+# Dataset/legal review text and model outputs remain local pending publication.
+data/processed/evaluation/
+results/runs/
+
+# Local service-account credentials.
+.credentials/

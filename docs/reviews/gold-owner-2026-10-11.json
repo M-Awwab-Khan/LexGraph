@@ -1,0 +1,361 @@
+{
+  "review_id": "owner-gold-2026-10-11-v1",
+  "reviewer": "project owner (conversation approval)",
+  "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+  "approval_text": "yes i saw, and i approve it",
+  "approved_pack_sha256": "cd56708e2391bf415552e771ec35bfbd3fa241e303e25b46d488c88407267d3c",
+  "graph_bundle_sha256": "307f55af06865dff11ea777080bba710230aff1cefa51df3a7ffb0b30c6aa0f6",
+  "scope": "all 50 proposed original questions, gold answers, dates and evidence in owner-review.md",
+  "approvals": {
+    "original/001": {
+      "case_sha256": "32cd32ed601c85d767cefed6eb6d3ff52c53b3896f2fea250134a6889839089e",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/002": {
+      "case_sha256": "baf4395173d61d21db5963da975bc79e66fde59a072f45b552b9b08f136b00e1",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/003": {
+      "case_sha256": "9c513bc06ae3d6e5a54d8264c3af199437a063ca9b0a97a8583bd5b377d09469",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/004": {
+      "case_sha256": "31f83608f8f554b763dab9bf4663afdf6153a9a51dc4bc477a6235355d7695eb",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/005": {
+      "case_sha256": "f8d435a0fadf4c868ff8784952f5a695c073bd0acd4942d932b956077e206417",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/006": {
+      "case_sha256": "2d00016ae23636e4f4d316de845e84d0de1b247e92b205dbfbd1e9c915c0c9d0",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/007": {
+      "case_sha256": "b5ddcc44726e735feb9f617193e05bb084e04ac073407552474f2551b4d24fc2",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/008": {
+      "case_sha256": "06b32f6443f1fe01ecfa9c9957b9d9fc43598445cb0da93c8b8c8822c7933362",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/009": {
+      "case_sha256": "ea3b20656c98a796ab4783b1a8791f4a85f5d514fe59e2a20093d990865a19e3",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/010": {
+      "case_sha256": "c5426404df9e43e9c8791c4d65bc0e645abbf080a85bf285215360e0d3582db6",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/011": {
+      "case_sha256": "47e2aa5b149986645697a21e3f18cb8b14caa84294a3ab6bc9a558056dcb607f",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/012": {
+      "case_sha256": "0474caf3af156132fbfd0d43b2ac6aaf38d8318db08d96dee111a5a4ad0a67a4",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/013": {
+      "case_sha256": "1b06cc2fb355f3b75fcad1721f1aac7a977f69e6a7255f5e7650eeee0fa66881",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/014": {
+      "case_sha256": "d116d084feb884dcfb6a17895bfe8a17e3cbeeec69846e2f477a6a6c0b084903",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/015": {
+      "case_sha256": "45aa0edb8d38dcff78978ab6f5841be15f33f8f1cd4bd977544111c95a677aad",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/016": {
+      "case_sha256": "9aa766bb958f915b8aa9bdd63b80b71cae18a455d75a1e2acba4fe7cf4a43ad6",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/017": {
+      "case_sha256": "1952fe040a06fd7416733fcfdb44c13d222921026a3e8f855fbd0bb13e6a4976",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/018": {
+      "case_sha256": "4c738714da51ee8840d217d341004b9ac9699883e70924511f3c9bf67ede5a60",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/019": {
+      "case_sha256": "d73cd1f69109fd9b134fbb1e5673c6f33f47f2c9da7ad229e09484b52a79d74d",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/020": {
+      "case_sha256": "73aa1cccfd2b1af144fd351b404c81b2e5b4c2e279c7043e40d9c46316b1b508",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/021": {
+      "case_sha256": "c69c247e3c872200494fe2591a13e64a0412be2c8758c367709e7b49afcc857d",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/022": {
+      "case_sha256": "164d0098fe1f147f3f52199b2d53046cf3de300caf3976641ef0775e1124f3c4",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/023": {
+      "case_sha256": "79754f995cf4cec78506dbf4a7b2c3ee4b9777cb34a0421d15810f838e167f63",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/024": {
+      "case_sha256": "1f2a87efb930bb20880bc7ffb097bbd3c95a25e3a5242315612713fdb74f520d",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/025": {
+      "case_sha256": "3cf89824b2055d530dbe01f42bb41fe586be2abb4f77107c76decabc6c68542b",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/026": {
+      "case_sha256": "5b739dc1cb50fa79618b67fe7690a8dbb4a3975fe43abb664d2052e3b2dc3bb7",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/027": {
+      "case_sha256": "c2d3fdea5b46c2d59f8f9dea6bc5069d4c87b12243dee14093b9a558d341ddd3",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/028": {
+      "case_sha256": "3ee2c599a25b3484d730226013ab0f76ec8d761b2b3d505a03f9f9f450d88119",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/029": {
+      "case_sha256": "976222472969bbbbb8862cd7de404dc3ea79dbe44afcbf3b604bfb3fea9b913a",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/030": {
+      "case_sha256": "e81055c13be595f456c36700bcf9b41e49a7453a32f56b41462c61becbc3dbcb",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/031": {
+      "case_sha256": "e4406101acb8a3f4bf1e915e55557557b846e5c7bf552a69d8ef655c21163687",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/032": {
+      "case_sha256": "924718a6c71f60b893e395f37b337f6db661e03566c56171833ae8a77959ad32",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/033": {
+      "case_sha256": "d22534911318e8fe7009017cf2b282d194374708dc60085c4df2698c0d7db5b6",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/034": {
+      "case_sha256": "b060f42f1346120a6e156e5de3d03405248db8379282230f4c99711ef82b5a8d",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/035": {
+      "case_sha256": "6ee63a989583904da1210eb161544e9a77730f1f146aa6538bcb802d9840d713",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/036": {
+      "case_sha256": "0751aead1f4ce8898ef06df58d46be3f875086290690b3d3d97bd06386c1c888",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/037": {
+      "case_sha256": "32916f3d7513a80071d31660c29f1ebd91db50ef4cffe700ecf4014f9dc7ec90",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/038": {
+      "case_sha256": "552b780b3c2c01e8a5291ea8635b1377e51ed9b533687863746f409f985f74b4",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/039": {
+      "case_sha256": "f8ee3d2ce5688a863effeba29837de539b1ccff7f4e7d680538e8d9c52815767",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/040": {
+      "case_sha256": "45ee86cc7e51ba30376d4cf2994cd256b473244b0846a1a224d4a3fe9d689da2",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/041": {
+      "case_sha256": "b83b5534c39bf7ee094978652bd3eb62deb4d7ec88ac241f88a1f801e82fdf69",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/042": {
+      "case_sha256": "6b7283a9bb84f1a6ecc552333d345cd5ccd20e64fcbb93f4af660668fbb62d7f",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/043": {
+      "case_sha256": "b56b468ee77162e65c02c7f064377aeaea4a7f6c26fbe31df6de7fd66eaa90c4",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/044": {
+      "case_sha256": "0d610eb98a9b3dbd9d2f44a0a92e7277a3288706daa198c0c93b5fb7207ce998",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/045": {
+      "case_sha256": "7f414414feb9e82edb5b646edd1bd982d97a143ab3566dbfb4488e53bc527f51",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/046": {
+      "case_sha256": "eb7d03e08453c807c89e0b07ef2118e7e3788877fde86414ae78990da5cd42f8",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/047": {
+      "case_sha256": "b9bfda3915701cd2d87f37cebbb8b9381a73a3c8677af2af71f971bb8e366c08",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/048": {
+      "case_sha256": "e4074729a08acaacf493b91aab92a8d2ce2f8ee8174fd8d3c6d83088c616e89c",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/049": {
+      "case_sha256": "ea3811994e6aedd37b9deb6dc5b6f1b5d0934447fea3af08def8aa03e142dcfa",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    },
+    "original/050": {
+      "case_sha256": "9031ee45101e868947444157685f6118095fd0b8dadd1bc969138c7f8b29cb28",
+      "reviewer": "project owner (conversation approval)",
+      "reviewed_at": "2026-10-11T16:10:12.624396+00:00",
+      "judgment_approved": false,
+      "fixture_only": false
+    }
+  }
+}

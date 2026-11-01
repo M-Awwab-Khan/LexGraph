@@ -1,0 +1,97 @@
+{
+  "auxiliary_sources": [
+    {
+      "requested_url": "https://arxiv.org/html/2410.13013v1",
+      "sha256": "9fdfcd7efee80d4cc4fac272b73420bd22af00a2b3d118e327805ec5eb56a69a",
+      "size_bytes": 112418
+    },
+    {
+      "requested_url": "https://huggingface.co/api/datasets/nlp-anonymous-researcher/LEGAL-UQA",
+      "sha256": "22af418ab544d6e39c4a38c836d4a61625dd097ca1177f3c9e99e64898469fd8",
+      "size_bytes": 1369
+    },
+    {
+      "requested_url": "https://na.gov.pk/uploads/documents/63ea176f52421_610.pdf",
+      "sha256": "6567dd45406289ae019200ce2b242f060cc4c477da679d1d1dcba45e4241dcc9",
+      "size_bytes": 1489779
+    },
+    {
+      "requested_url": "https://raw.githubusercontent.com/nlp-anonymous-researcher/LEGAL-UQA/66467028fd51b2bd7fe3a763c6ab83ce301042d7/LICENSE",
+      "sha256": "98f7f4860fa51f2b3a2b7fa1f78f75e8a434c3274bfefcffd8036276d0d1b75f",
+      "size_bytes": 1070
+    },
+    {
+      "requested_url": "https://raw.githubusercontent.com/nlp-anonymous-researcher/LEGAL-UQA/66467028fd51b2bd7fe3a763c6ab83ce301042d7/data/augmented_datasets/qa_dataset_eng_v1.csv",
+      "sha256": "930c89a0fee9756df7b0fb671b5170d63191a6b7b4fc25f5ed120de43588a040",
+      "size_bytes": 153172
+    },
+    {
+      "requested_url": "https://raw.githubusercontent.com/nlp-anonymous-researcher/LEGAL-UQA/66467028fd51b2bd7fe3a763c6ab83ce301042d7/data/document_chunks/article_wise_chunks_eng_urdu_processed.csv",
+      "sha256": "aa8850195436fc16e774e1bb884edaefa8734fc14541550374a339afbe90f8f8",
+      "size_bytes": 1490989
+    }
+  ],
+  "author_csv_qa_rows": 621,
+  "author_csv_repeated_question_texts": {
+    "What two types of expenditure must be shown separately in the Annual Budget Statement?": 2,
+    "Who is responsible for authenticating the schedule of authorized expenditure?": 2
+  },
+  "author_context_exact_matches": 619,
+  "artifact_reconciliation": "621 author CSV rows include two repeated question texts; HF has the same 619 unique question texts. All HF English contexts match author context IDs exactly. Answers in duplicate CSV rows are not silently merged.",
+  "dataset": "LEGAL-UQA",
+  "author_association": "paper 2410.13013v1 footnote 2 links this distribution",
+  "revision": "80b563b0b837d8337ea8eb9700de6caca18bbc09",
+  "author_repository_revision": "66467028fd51b2bd7fe3a763c6ab83ce301042d7",
+  "sources": [
+    {
+      "requested_url": "https://huggingface.co/datasets/nlp-anonymous-researcher/LEGAL-UQA/resolve/80b563b0b837d8337ea8eb9700de6caca18bbc09/data/train-00000-of-00001.parquet",
+      "resolved_url": "https://us.aws.cdn.hf.co/xet-bridge-us/670c2709091966a088f3a5f2/a15a920abe5938c12d5e4b89fa7d5d438137431e236dac54a7825203cafc60e5?xip=4dljAYcEXFg&X-Xet-Cas-Uid=public&response-content-disposition=inline%3B+filename*%3DUTF-8%27%27train-00000-of-00001.parquet%3B+filename%3D%22train-00000-of-00001.parquet%22%3B&user_id=public&Expires=1791737387&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjcwYzI3MDkwOTE5NjZhMDg4ZjNhNWYyL2ExNWE5MjBhYmU1OTM4YzEyZDVlNGI4OWZhN2Q1ZDQzODEzNzQzMWUyMzZkYWM1NGE3ODI1MjAzY2FmYzYwZTVcXD94aXA9NGRsakFZY0VYRmcmWC1YZXQtQ2FzLVVpZD1wdWJsaWMmcmVzcG9uc2UtY29udGVudC1kaXNwb3NpdGlvbj1pbmxpbmUlM0IrZmlsZW5hbWUlMkElM0RVVEYtOCUyNyUyN3RyYWluLTAwMDAwLW9mLTAwMDAxLnBhcnF1ZXQlM0IrZmlsZW5hbWUlM0QlMjJ0cmFpbi0wMDAwMC1vZi0wMDAwMS5wYXJxdWV0JTIyJTNCJnVzZXJfaWQ9cHVibGljIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJFcG9jaFRpbWUiOjE3OTE3MzczODd9fX1dfQ__&Signature=MEYCIQCktvOTgt4Ssvfkck6hp0ch5-1REokYj8xOcq2z7J2G2QIhANWtnQV-m35GXy7FgIOOXgMu4wOl4B2bsrZc9eDSblMP&Key-Pair-Id=01KXEF4KZ1B6FV465MAWR4M21F&Hash-Algorithm=SHA256",
+      "sha256": "32c41961769354b3c751b4878e3223696dfbdb1ee7b8a165d34915b492132df7",
+      "size_bytes": 479803,
+      "retrieved_at": "2026-10-11T15:49:49.429989+00:00"
+    },
+    {
+      "requested_url": "https://huggingface.co/datasets/nlp-anonymous-researcher/LEGAL-UQA/resolve/80b563b0b837d8337ea8eb9700de6caca18bbc09/data/validation-00000-of-00001.parquet",
+      "resolved_url": "https://us.aws.cdn.hf.co/xet-bridge-us/670c2709091966a088f3a5f2/df3c8031ed650456cc0ba5f6feb5aab53eb91a809d6922339429a96b203e09ab?user_id=public&X-Xet-Cas-Uid=public&response-content-disposition=inline%3B+filename*%3DUTF-8%27%27validation-00000-of-00001.parquet%3B+filename%3D%22validation-00000-of-00001.parquet%22%3B&xip=4dljAYcEXFg&Expires=1791737387&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjcwYzI3MDkwOTE5NjZhMDg4ZjNhNWYyL2RmM2M4MDMxZWQ2NTA0NTZjYzBiYTVmNmZlYjVhYWI1M2ViOTFhODA5ZDY5MjIzMzk0MjlhOTZiMjAzZTA5YWJcXD91c2VyX2lkPXB1YmxpYyZYLVhldC1DYXMtVWlkPXB1YmxpYyZyZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQitmaWxlbmFtZSUyQSUzRFVURi04JTI3JTI3dmFsaWRhdGlvbi0wMDAwMC1vZi0wMDAwMS5wYXJxdWV0JTNCK2ZpbGVuYW1lJTNEJTIydmFsaWRhdGlvbi0wMDAwMC1vZi0wMDAwMS5wYXJxdWV0JTIyJTNCJnhpcD00ZGxqQVljRVhGZyIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiRXBvY2hUaW1lIjoxNzkxNzM3Mzg3fX19XX0_&Signature=MEYCIQDWjRkUkrkNph4ZhV94i-4mODtbRyQjcFRLfOz58vH-wwIhAKQ4L4cLTqkH3fakfDHpDDuH9YskoY-4GfnUI53%7E1PVO&Key-Pair-Id=01KXEF4KZ1B6FV465MAWR4M21F&Hash-Algorithm=SHA256",
+      "sha256": "3f89585d10d34901a55d3d6f5854a235f4215c21d6d493a163ad1cefb3f48200",
+      "size_bytes": 221578,
+      "retrieved_at": "2026-10-11T15:49:49.346603+00:00"
+    }
+  ],
+  "count": 619,
+  "split_counts": {
+    "train": 495,
+    "validation": 124
+  },
+  "duplicate_row_ids": 0,
+  "duplicate_english_questions": 0,
+  "missing_required_fields": 0,
+  "context_indices": 305,
+  "context_ids_with_multiple_english_texts": [],
+  "author_context_csv_rows": 312,
+  "unused_context_indices": [
+    100,
+    138,
+    139,
+    158,
+    216,
+    224,
+    272
+  ],
+  "date_policy": {
+    "paper_bibliography_year": 2023,
+    "linked_PDF_edition_cutoff": "2018-05-31",
+    "linked_PDF_preface_date": "2022-04-28",
+    "as_of": null,
+    "status": "unreviewed; row-level text alignment required"
+  },
+  "license": {
+    "author_repository": "MIT; saved LICENSE at pinned repository revision",
+    "huggingface_distribution": "no explicit license declaration in dataset card/API",
+    "redistribution": "pending; author code license not silently assigned to HF dataset"
+  },
+  "quarantined": 619,
+  "temporal_scoring_eligible": 0,
+  "normalization": "preserve all original fields and row IDs, retain upstream split separately",
+  "cases_sha256": "50fceb0fd5032b78f8b23e2894ff6778c9c5dd266556eddbd316849bea1ca5dd"
+}

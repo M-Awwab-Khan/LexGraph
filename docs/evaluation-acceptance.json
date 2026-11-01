@@ -1,0 +1,76 @@
+{
+  "status": "offline implementation accepted; real comparisons pending",
+  "recorded_at": "2026-10-11T16:18:20.860624+00:00",
+  "graph_bundle_sha256": "307f55af06865dff11ea777080bba710230aff1cefa51df3a7ffb0b30c6aa0f6",
+  "original_pack_sha256": "cd56708e2391bf415552e771ec35bfbd3fa241e303e25b46d488c88407267d3c",
+  "split_sha256": "757269a238945363ed78109fe126bb0bc8245b60de58b2076e0f822c0f511790",
+  "gold_approval_ledger": "docs/reviews/gold-owner-2026-10-11.json",
+  "gold_approval_sha256": "be143845329dff34a9a87fd82acca4a163eb2ad61381103dab2f8fefc7f21723",
+  "benchmark_revision": "80b563b0b837d8337ea8eb9700de6caca18bbc09",
+  "benchmark_cases_sha256": "50fceb0fd5032b78f8b23e2894ff6778c9c5dd266556eddbd316849bea1ca5dd",
+  "benchmark_rows": 619,
+  "benchmark_quarantined": 619,
+  "benchmark_eligible": 0,
+  "originals": {
+    "count": 50,
+    "approved": 50,
+    "answerable": 46,
+    "required_abstention": 4,
+    "strata": {
+      "temporal": 20,
+      "multi-hop": 15,
+      "schedule-exemption": 15
+    },
+    "executable_split": {
+      "dev": 7,
+      "test": 43
+    }
+  },
+  "fixture": {
+    "cases": 11,
+    "intentional_timeouts": 1,
+    "repeat_logical_match": true,
+    "logical_sha256": "65aa8c731b7583767089798675d1cf1cfac5516c5a66bcf8e4b8f8efef2926fc",
+    "benchmark_results": false
+  },
+  "tests": {
+    "command": "python3 -m pytest tests/test_evaluation.py -q",
+    "passed": 19,
+    "seconds": 2.31
+  },
+  "model_calls": 0,
+  "real_runs": 0,
+  "provider_decision": "eval/provider-config.json",
+  "criteria": {
+    "SC-001": "PASS: 619 imported with reconciliation and counted quarantine",
+    "SC-002": "PASS: 50 owner-approved dated originals, 46 answerable plus 4 abstentions",
+    "SC-003": "PASS: exact gold hashes and reviewed dated evidence validate; rejection tests pass",
+    "SC-004": "PASS: synthetic fixtures have expected metrics and failure denominators",
+    "SC-005": "PASS: repeated smoke reports identical logically, zero model/network calls",
+    "SC-006": "PASS offline: every attempted fixture retained with strata/config/cost metadata; real run manifests enforced",
+    "SC-007": "NOT EXERCISED: zero real runs; human sample selector/protocol implemented, real calibration/review pending"
+  },
+  "limitations": [
+    "All LEGAL-UQA rows need reviewed as_of/evidence alignment and gold approval",
+    "No original multi-hop/Schedule dev cases: connected family held out; judge calibration gap recorded",
+    "Vertex credentials/models configured locally; no live SDK/API verification",
+    "No real baseline/graph performance results; no model-output human reviews",
+    "Dataset/source redistribution pending licensing review"
+  ],
+  "next_gate": "Report to owner before starting Spec 003; Spec 003 remains unstarted",
+  "ci_selection": {
+    "command": "python3 -m pytest tests/test_evaluation.py -m 'not local_sources' -q",
+    "passed": 16,
+    "deselected_local_source_tests": 3,
+    "seconds": 0.83,
+    "hosted_ci_executed": false
+  },
+  "credentials_update": {
+    "source": "owner-authorized medi-connect web environment",
+    "values_logged": false,
+    "credentials_ignored": true,
+    "permissions_verified": true,
+    "model_calls": 0,
+    "evaluation_regression_tests_passed": 19
+  }
+}

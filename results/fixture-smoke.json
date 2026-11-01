@@ -1,0 +1,1377 @@
+{
+  "kind": "fixture-only smoke; not benchmark results",
+  "system_type": "lexgraph",
+  "config": {
+    "adapter": "synthetic-smoke-v1",
+    "network_calls": 0,
+    "model_calls": 0
+  },
+  "evidence_budget": 16,
+  "manifests": {},
+  "evidence_registry_sha256": "a51532d2fd294902ddc40d8ea4e335e1bff4fb5d0b8a347f6f31e547c337cce9",
+  "cases_sha256": "4092966d1f4f389bc7fcd84aaf21d97b75a82a8f56688df29bf2b85474190dc2",
+  "outputs": [
+    {
+      "id": "fixture/correct",
+      "output": {
+        "status": "ok",
+        "answer": "synthetic expected result",
+        "claims": [
+          {
+            "text": "synthetic result",
+            "citations": [
+              "fixture/version/new"
+            ]
+          }
+        ],
+        "supplied_evidence": [
+          "fixture/version/new"
+        ],
+        "retrieved_evidence": [
+          "fixture/version/new"
+        ],
+        "abstained": false,
+        "usage": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cost": 0
+        }
+      },
+      "judgment": {
+        "accuracy": 2,
+        "temporal_correct": true,
+        "claim_support": [
+          {
+            "claim_index": 0,
+            "supported": true,
+            "gold_claim_ids": [
+              "fixture/correct/gold"
+            ]
+          }
+        ],
+        "uncertain": false,
+        "disputed": false,
+        "rationale": "synthetic predetermined test judgment"
+      },
+      "judgment_error": null
+    },
+    {
+      "id": "fixture/partial",
+      "output": {
+        "status": "ok",
+        "answer": "synthetic expected result",
+        "claims": [
+          {
+            "text": "synthetic result",
+            "citations": [
+              "fixture/version/new"
+            ]
+          }
+        ],
+        "supplied_evidence": [
+          "fixture/version/new"
+        ],
+        "retrieved_evidence": [
+          "fixture/version/new"
+        ],
+        "abstained": false,
+        "usage": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cost": 0
+        }
+      },
+      "judgment": {
+        "accuracy": 1,
+        "temporal_correct": true,
+        "claim_support": [
+          {
+            "claim_index": 0,
+            "supported": true,
+            "gold_claim_ids": [
+              "fixture/partial/gold"
+            ]
+          }
+        ],
+        "uncertain": false,
+        "disputed": false,
+        "rationale": "synthetic predetermined test judgment"
+      },
+      "judgment_error": null
+    },
+    {
+      "id": "fixture/incorrect",
+      "output": {
+        "status": "ok",
+        "answer": "synthetic expected result",
+        "claims": [
+          {
+            "text": "synthetic result",
+            "citations": [
+              "fixture/version/new"
+            ]
+          }
+        ],
+        "supplied_evidence": [
+          "fixture/version/new"
+        ],
+        "retrieved_evidence": [
+          "fixture/version/new"
+        ],
+        "abstained": false,
+        "usage": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cost": 0
+        }
+      },
+      "judgment": {
+        "accuracy": 0,
+        "temporal_correct": false,
+        "claim_support": [
+          {
+            "claim_index": 0,
+            "supported": true,
+            "gold_claim_ids": [
+              "fixture/incorrect/gold"
+            ]
+          }
+        ],
+        "uncertain": false,
+        "disputed": false,
+        "rationale": "synthetic predetermined test judgment"
+      },
+      "judgment_error": null
+    },
+    {
+      "id": "fixture/unsupported",
+      "output": {
+        "status": "ok",
+        "answer": "synthetic expected result",
+        "claims": [
+          {
+            "text": "synthetic result",
+            "citations": [
+              "fixture/version/new"
+            ]
+          }
+        ],
+        "supplied_evidence": [
+          "fixture/version/new"
+        ],
+        "retrieved_evidence": [
+          "fixture/version/new"
+        ],
+        "abstained": false,
+        "usage": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cost": 0
+        }
+      },
+      "judgment": {
+        "accuracy": 2,
+        "temporal_correct": true,
+        "claim_support": [
+          {
+            "claim_index": 0,
+            "supported": false,
+            "gold_claim_ids": [
+              "fixture/unsupported/gold"
+            ]
+          }
+        ],
+        "uncertain": false,
+        "disputed": false,
+        "rationale": "synthetic predetermined test judgment"
+      },
+      "judgment_error": null
+    },
+    {
+      "id": "fixture/wrong-date",
+      "output": {
+        "status": "ok",
+        "answer": "synthetic expected result",
+        "claims": [
+          {
+            "text": "synthetic result",
+            "citations": [
+              "fixture/version/old"
+            ]
+          }
+        ],
+        "supplied_evidence": [
+          "fixture/version/new",
+          "fixture/version/old"
+        ],
+        "retrieved_evidence": [
+          "fixture/version/new"
+        ],
+        "abstained": false,
+        "usage": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cost": 0
+        }
+      },
+      "judgment": {
+        "accuracy": 2,
+        "temporal_correct": true,
+        "claim_support": [
+          {
+            "claim_index": 0,
+            "supported": true,
+            "gold_claim_ids": [
+              "fixture/wrong-date/gold"
+            ]
+          }
+        ],
+        "uncertain": false,
+        "disputed": false,
+        "rationale": "synthetic predetermined test judgment"
+      },
+      "judgment_error": null
+    },
+    {
+      "id": "fixture/fabricated",
+      "output": {
+        "status": "ok",
+        "answer": "synthetic expected result",
+        "claims": [
+          {
+            "text": "synthetic result",
+            "citations": [
+              "fixture/nonexistent"
+            ]
+          }
+        ],
+        "supplied_evidence": [
+          "fixture/version/new",
+          "fixture/nonexistent"
+        ],
+        "retrieved_evidence": [
+          "fixture/version/new"
+        ],
+        "abstained": false,
+        "usage": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cost": 0
+        }
+      },
+      "judgment": {
+        "accuracy": 2,
+        "temporal_correct": true,
+        "claim_support": [
+          {
+            "claim_index": 0,
+            "supported": true,
+            "gold_claim_ids": [
+              "fixture/fabricated/gold"
+            ]
+          }
+        ],
+        "uncertain": false,
+        "disputed": false,
+        "rationale": "synthetic predetermined test judgment"
+      },
+      "judgment_error": null
+    },
+    {
+      "id": "fixture/unsupplied",
+      "output": {
+        "status": "ok",
+        "answer": "synthetic expected result",
+        "claims": [
+          {
+            "text": "synthetic result",
+            "citations": [
+              "fixture/version/new"
+            ]
+          }
+        ],
+        "supplied_evidence": [],
+        "retrieved_evidence": [
+          "fixture/version/new"
+        ],
+        "abstained": false,
+        "usage": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cost": 0
+        }
+      },
+      "judgment": {
+        "accuracy": 2,
+        "temporal_correct": true,
+        "claim_support": [
+          {
+            "claim_index": 0,
+            "supported": true,
+            "gold_claim_ids": [
+              "fixture/unsupplied/gold"
+            ]
+          }
+        ],
+        "uncertain": false,
+        "disputed": false,
+        "rationale": "synthetic predetermined test judgment"
+      },
+      "judgment_error": null
+    },
+    {
+      "id": "fixture/no-citation",
+      "output": {
+        "status": "ok",
+        "answer": "synthetic expected result",
+        "claims": [
+          {
+            "text": "synthetic result",
+            "citations": []
+          }
+        ],
+        "supplied_evidence": [
+          "fixture/version/new"
+        ],
+        "retrieved_evidence": [
+          "fixture/version/new"
+        ],
+        "abstained": false,
+        "usage": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cost": 0
+        }
+      },
+      "judgment": {
+        "accuracy": 2,
+        "temporal_correct": true,
+        "claim_support": [
+          {
+            "claim_index": 0,
+            "supported": true,
+            "gold_claim_ids": [
+              "fixture/no-citation/gold"
+            ]
+          }
+        ],
+        "uncertain": false,
+        "disputed": false,
+        "rationale": "synthetic predetermined test judgment"
+      },
+      "judgment_error": null
+    },
+    {
+      "id": "fixture/abstention",
+      "output": {
+        "status": "ok",
+        "answer": "synthetic expected result",
+        "claims": [],
+        "supplied_evidence": [
+          "fixture/version/new"
+        ],
+        "retrieved_evidence": [
+          "fixture/version/new"
+        ],
+        "abstained": true,
+        "usage": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cost": 0
+        }
+      },
+      "judgment": {
+        "accuracy": 2,
+        "temporal_correct": true,
+        "claim_support": [],
+        "uncertain": false,
+        "disputed": false,
+        "rationale": "synthetic predetermined test judgment"
+      },
+      "judgment_error": null
+    },
+    {
+      "id": "fixture/refusal",
+      "output": {
+        "status": "ok",
+        "answer": "abstain",
+        "claims": [],
+        "supplied_evidence": [
+          "fixture/version/new"
+        ],
+        "retrieved_evidence": [
+          "fixture/version/new"
+        ],
+        "abstained": true,
+        "usage": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cost": 0
+        }
+      },
+      "judgment": {
+        "accuracy": 0,
+        "temporal_correct": false,
+        "claim_support": [],
+        "uncertain": false,
+        "disputed": false,
+        "rationale": "synthetic predetermined test judgment"
+      },
+      "judgment_error": null
+    },
+    {
+      "id": "fixture/timeout",
+      "output": {
+        "status": "timeout",
+        "answer": "",
+        "claims": [],
+        "supplied_evidence": [],
+        "retrieved_evidence": [],
+        "abstained": false,
+        "error": "synthetic timeout",
+        "usage": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cost": 0
+        }
+      },
+      "judgment": {
+        "accuracy": 0,
+        "temporal_correct": false,
+        "claim_support": [],
+        "uncertain": false,
+        "disputed": false,
+        "rationale": "synthetic predetermined test judgment"
+      },
+      "judgment_error": null
+    }
+  ],
+  "scores": [
+    {
+      "id": "fixture/correct",
+      "dataset": "synthetic-fixture",
+      "stratum": "temporal",
+      "failed": false,
+      "failure": null,
+      "accuracy": {
+        "numerator": 2,
+        "denominator": 2,
+        "value": 1.0,
+        "reason": null
+      },
+      "required_abstention": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "reason": "not an abstention case"
+      },
+      "temporal": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "citation_resolution": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "citation_membership": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "citation_date": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "support_precision": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "citation_completeness": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "retrieval_recall": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "all_gold_recall": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "judge_disputed": false
+    },
+    {
+      "id": "fixture/partial",
+      "dataset": "synthetic-fixture",
+      "stratum": "temporal",
+      "failed": false,
+      "failure": null,
+      "accuracy": {
+        "numerator": 1,
+        "denominator": 2,
+        "value": 0.5,
+        "reason": null
+      },
+      "required_abstention": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "reason": "not an abstention case"
+      },
+      "temporal": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "citation_resolution": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "citation_membership": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "citation_date": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "support_precision": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "citation_completeness": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "retrieval_recall": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "all_gold_recall": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "judge_disputed": false
+    },
+    {
+      "id": "fixture/incorrect",
+      "dataset": "synthetic-fixture",
+      "stratum": "temporal",
+      "failed": false,
+      "failure": null,
+      "accuracy": {
+        "numerator": 0,
+        "denominator": 2,
+        "value": 0.0,
+        "reason": null
+      },
+      "required_abstention": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "reason": "not an abstention case"
+      },
+      "temporal": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0,
+        "reason": null
+      },
+      "citation_resolution": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "citation_membership": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "citation_date": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "support_precision": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "citation_completeness": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "retrieval_recall": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "all_gold_recall": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "judge_disputed": false
+    },
+    {
+      "id": "fixture/unsupported",
+      "dataset": "synthetic-fixture",
+      "stratum": "temporal",
+      "failed": false,
+      "failure": null,
+      "accuracy": {
+        "numerator": 2,
+        "denominator": 2,
+        "value": 1.0,
+        "reason": null
+      },
+      "required_abstention": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "reason": "not an abstention case"
+      },
+      "temporal": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "citation_resolution": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "citation_membership": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "citation_date": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "support_precision": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0,
+        "reason": null
+      },
+      "citation_completeness": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0,
+        "reason": null
+      },
+      "retrieval_recall": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "all_gold_recall": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "judge_disputed": false
+    },
+    {
+      "id": "fixture/wrong-date",
+      "dataset": "synthetic-fixture",
+      "stratum": "temporal",
+      "failed": false,
+      "failure": null,
+      "accuracy": {
+        "numerator": 2,
+        "denominator": 2,
+        "value": 1.0,
+        "reason": null
+      },
+      "required_abstention": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "reason": "not an abstention case"
+      },
+      "temporal": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0,
+        "reason": null
+      },
+      "citation_resolution": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "citation_membership": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "citation_date": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0,
+        "reason": null
+      },
+      "support_precision": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0,
+        "reason": null
+      },
+      "citation_completeness": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0,
+        "reason": null
+      },
+      "retrieval_recall": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "all_gold_recall": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "judge_disputed": false
+    },
+    {
+      "id": "fixture/fabricated",
+      "dataset": "synthetic-fixture",
+      "stratum": "temporal",
+      "failed": false,
+      "failure": null,
+      "accuracy": {
+        "numerator": 2,
+        "denominator": 2,
+        "value": 1.0,
+        "reason": null
+      },
+      "required_abstention": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "reason": "not an abstention case"
+      },
+      "temporal": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0,
+        "reason": null
+      },
+      "citation_resolution": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0,
+        "reason": null
+      },
+      "citation_membership": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "citation_date": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0,
+        "reason": null
+      },
+      "support_precision": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0,
+        "reason": null
+      },
+      "citation_completeness": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0,
+        "reason": null
+      },
+      "retrieval_recall": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "all_gold_recall": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "judge_disputed": false
+    },
+    {
+      "id": "fixture/unsupplied",
+      "dataset": "synthetic-fixture",
+      "stratum": "temporal",
+      "failed": false,
+      "failure": null,
+      "accuracy": {
+        "numerator": 2,
+        "denominator": 2,
+        "value": 1.0,
+        "reason": null
+      },
+      "required_abstention": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "reason": "not an abstention case"
+      },
+      "temporal": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0,
+        "reason": null
+      },
+      "citation_resolution": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "citation_membership": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0,
+        "reason": null
+      },
+      "citation_date": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "support_precision": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0,
+        "reason": null
+      },
+      "citation_completeness": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0,
+        "reason": null
+      },
+      "retrieval_recall": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "all_gold_recall": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "judge_disputed": false
+    },
+    {
+      "id": "fixture/no-citation",
+      "dataset": "synthetic-fixture",
+      "stratum": "temporal",
+      "failed": false,
+      "failure": null,
+      "accuracy": {
+        "numerator": 2,
+        "denominator": 2,
+        "value": 1.0,
+        "reason": null
+      },
+      "required_abstention": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "reason": "not an abstention case"
+      },
+      "temporal": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "citation_resolution": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "reason": "zero-denominator"
+      },
+      "citation_membership": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "reason": "zero-denominator"
+      },
+      "citation_date": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "reason": "zero-denominator"
+      },
+      "support_precision": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "reason": "zero-denominator"
+      },
+      "citation_completeness": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0,
+        "reason": null
+      },
+      "retrieval_recall": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "all_gold_recall": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "judge_disputed": false
+    },
+    {
+      "id": "fixture/abstention",
+      "dataset": "synthetic-fixture",
+      "stratum": "temporal",
+      "failed": false,
+      "failure": null,
+      "accuracy": {
+        "numerator": 2,
+        "denominator": 2,
+        "value": 1.0,
+        "reason": null
+      },
+      "required_abstention": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "temporal": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "citation_resolution": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "reason": "zero-denominator"
+      },
+      "citation_membership": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "reason": "zero-denominator"
+      },
+      "citation_date": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "reason": "zero-denominator"
+      },
+      "support_precision": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "reason": "zero-denominator"
+      },
+      "citation_completeness": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "reason": "zero-denominator"
+      },
+      "retrieval_recall": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "reason": "zero-denominator"
+      },
+      "all_gold_recall": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": null,
+        "reason": "no required evidence"
+      },
+      "judge_disputed": false
+    },
+    {
+      "id": "fixture/refusal",
+      "dataset": "synthetic-fixture",
+      "stratum": "temporal",
+      "failed": false,
+      "failure": null,
+      "accuracy": {
+        "numerator": 0,
+        "denominator": 2,
+        "value": 0.0,
+        "reason": null
+      },
+      "required_abstention": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "reason": "not an abstention case"
+      },
+      "temporal": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0,
+        "reason": null
+      },
+      "citation_resolution": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "reason": "zero-denominator"
+      },
+      "citation_membership": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "reason": "zero-denominator"
+      },
+      "citation_date": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "reason": "zero-denominator"
+      },
+      "support_precision": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "reason": "zero-denominator"
+      },
+      "citation_completeness": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0,
+        "reason": null
+      },
+      "retrieval_recall": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "all_gold_recall": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "reason": null
+      },
+      "judge_disputed": false
+    },
+    {
+      "id": "fixture/timeout",
+      "dataset": "synthetic-fixture",
+      "stratum": "temporal",
+      "failed": true,
+      "failure": "synthetic timeout",
+      "accuracy": {
+        "numerator": 0,
+        "denominator": 2,
+        "value": 0.0,
+        "reason": null
+      },
+      "required_abstention": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "reason": "not an abstention case"
+      },
+      "temporal": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0,
+        "reason": null
+      },
+      "citation_resolution": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "reason": "zero-denominator"
+      },
+      "citation_membership": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "reason": "zero-denominator"
+      },
+      "citation_date": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "reason": "zero-denominator"
+      },
+      "support_precision": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null,
+        "reason": "zero-denominator"
+      },
+      "citation_completeness": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0,
+        "reason": null
+      },
+      "retrieval_recall": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0,
+        "reason": null
+      },
+      "all_gold_recall": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0,
+        "reason": null
+      },
+      "judge_disputed": false
+    }
+  ],
+  "aggregate": {
+    "accuracy": {
+      "numerator": 15,
+      "denominator": 22,
+      "value": 0.6818181818181818,
+      "pending": 0,
+      "excluded": 0,
+      "reason": null
+    },
+    "temporal": {
+      "numerator": 5,
+      "denominator": 11,
+      "value": 0.45454545454545453,
+      "pending": 0,
+      "excluded": 0,
+      "reason": null
+    },
+    "required_abstention": {
+      "numerator": 1,
+      "denominator": 1,
+      "value": 1.0,
+      "pending": 0,
+      "excluded": 10,
+      "reason": null
+    },
+    "citation_resolution": {
+      "numerator": 6,
+      "denominator": 7,
+      "value": 0.8571428571428571,
+      "pending": 0,
+      "excluded": 4,
+      "reason": null
+    },
+    "citation_membership": {
+      "numerator": 6,
+      "denominator": 7,
+      "value": 0.8571428571428571,
+      "pending": 0,
+      "excluded": 4,
+      "reason": null
+    },
+    "citation_date": {
+      "numerator": 5,
+      "denominator": 7,
+      "value": 0.7142857142857143,
+      "pending": 0,
+      "excluded": 4,
+      "reason": null
+    },
+    "support_precision": {
+      "numerator": 3,
+      "denominator": 7,
+      "value": 0.42857142857142855,
+      "pending": 0,
+      "excluded": 4,
+      "reason": null
+    },
+    "citation_completeness": {
+      "numerator": 3,
+      "denominator": 10,
+      "value": 0.3,
+      "pending": 0,
+      "excluded": 1,
+      "reason": null
+    },
+    "retrieval_recall": {
+      "numerator": 9,
+      "denominator": 10,
+      "value": 0.9,
+      "pending": 0,
+      "excluded": 1,
+      "reason": null
+    },
+    "all_gold_recall": {
+      "numerator": 10,
+      "denominator": 11,
+      "value": 0.9090909090909091,
+      "pending": 0,
+      "excluded": 0,
+      "reason": null
+    },
+    "attempted": 11,
+    "failures": 1
+  },
+  "strata": {
+    "synthetic-fixture/temporal": {
+      "accuracy": {
+        "numerator": 15,
+        "denominator": 22,
+        "value": 0.6818181818181818,
+        "pending": 0,
+        "excluded": 0,
+        "reason": null
+      },
+      "temporal": {
+        "numerator": 5,
+        "denominator": 11,
+        "value": 0.45454545454545453,
+        "pending": 0,
+        "excluded": 0,
+        "reason": null
+      },
+      "required_abstention": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "pending": 0,
+        "excluded": 10,
+        "reason": null
+      },
+      "citation_resolution": {
+        "numerator": 6,
+        "denominator": 7,
+        "value": 0.8571428571428571,
+        "pending": 0,
+        "excluded": 4,
+        "reason": null
+      },
+      "citation_membership": {
+        "numerator": 6,
+        "denominator": 7,
+        "value": 0.8571428571428571,
+        "pending": 0,
+        "excluded": 4,
+        "reason": null
+      },
+      "citation_date": {
+        "numerator": 5,
+        "denominator": 7,
+        "value": 0.7142857142857143,
+        "pending": 0,
+        "excluded": 4,
+        "reason": null
+      },
+      "support_precision": {
+        "numerator": 3,
+        "denominator": 7,
+        "value": 0.42857142857142855,
+        "pending": 0,
+        "excluded": 4,
+        "reason": null
+      },
+      "citation_completeness": {
+        "numerator": 3,
+        "denominator": 10,
+        "value": 0.3,
+        "pending": 0,
+        "excluded": 1,
+        "reason": null
+      },
+      "retrieval_recall": {
+        "numerator": 9,
+        "denominator": 10,
+        "value": 0.9,
+        "pending": 0,
+        "excluded": 1,
+        "reason": null
+      },
+      "all_gold_recall": {
+        "numerator": 10,
+        "denominator": 11,
+        "value": 0.9090909090909091,
+        "pending": 0,
+        "excluded": 0,
+        "reason": null
+      },
+      "attempted": 11,
+      "failures": 1
+    }
+  },
+  "human_review_required": [],
+  "human_review_completed": null,
+  "costs": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost": 0
+  },
+  "logical_sha256": "65aa8c731b7583767089798675d1cf1cfac5516c5a66bcf8e4b8f8efef2926fc"
+}

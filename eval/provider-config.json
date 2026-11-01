@@ -1,0 +1,18 @@
+{
+  "framework": "langchain-compatible invoke interface",
+  "preferred_backends": [
+    "Gemini API",
+    "Vertex AI"
+  ],
+  "generation_model": "gemini-3.8-flash",
+  "judge_model": "gemini-3.8-flash",
+  "spending_cap": null,
+  "spending_cap_policy": "unlimited, explicitly approved by owner",
+  "credentials": "Copied with owner authorization from medi-connect; ignored local ADC file and .env",
+  "model_calls_performed": 0,
+  "owner_statement": "for now use a generic interface like langchain/langgraph for model interaction, i will put in my gemini api key/vertex ai api key to use it, the spending cap is unlimited",
+  "recorded_at": "2026-10-11T16:10:12.624396+00:00",
+  "embedding_model": "gemini-embedding-2",
+  "configured_backend": "Vertex AI",
+  "credential_values_logged": false
+}
