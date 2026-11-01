@@ -1,0 +1,184 @@
+{
+  "status": "complete with preserved evaluation-only numeric order failure and separate unchanged-retrieval audit; Spec006 unstarted",
+  "approval": "docs/reviews/directed-fresh-owner.json",
+  "retrieval_freeze": "docs/directed-retrieval-implementation.json",
+  "runner_freeze": "docs/directed-confirmation-implementation.json",
+  "live_run": "results/runs/directed-fresh-20261014T112053Z-c4d6a27c",
+  "replay_run": "results/runs/directed-fresh-20261014T113414Z-2bb617d5",
+  "logical_sha256": "a64a1bf7cf9bf1575185e7df1236e0b8c929587260c630bd155911f17dbe81b0",
+  "regression_tests_passed": 152,
+  "fresh_questions": 149,
+  "fresh_families": 90,
+  "combined_text_units": 220,
+  "combined_reference_assertions": 39,
+  "index_units": 259,
+  "document_calls": 125,
+  "query_calls": 144,
+  "provider_failures": 0,
+  "frozen_evaluation_failures": 1,
+  "evaluation_failure_ids": [
+    "fresh/048"
+  ],
+  "conditional_numeric_audit_cases": [
+    "fresh/048"
+  ],
+  "numeric_audit_changes_retrieval": false,
+  "replay_equal": true,
+  "replay_model_calls": 0,
+  "old_databases_unchanged": true,
+  "fresh_database_unchanged_during_queries": true,
+  "graph_relation_closure": true,
+  "graph_date_validity": {
+    "numerator": 2288,
+    "denominator": 2288,
+    "value": 1.0,
+    "reason": null
+  },
+  "production_cli_checks": [
+    "unknown target, no evidence/provider",
+    "numeric-order case returns required gold evidence with cached vector"
+  ],
+  "primary_first_run": {
+    "directed16": {
+      "attempted": 149,
+      "failures": 1,
+      "max_evidence_units": 16,
+      "unique_ids": true,
+      "closed_relations": true,
+      "gold_unit_recall": {
+        "numerator": 225,
+        "denominator": 235,
+        "value": 0.9574468085106383,
+        "reason": null
+      },
+      "all_required_recall": {
+        "numerator": 134,
+        "denominator": 144,
+        "value": 0.9305555555555556,
+        "reason": null
+      },
+      "date_validity": {
+        "numerator": 2288,
+        "denominator": 2288,
+        "value": 1.0,
+        "reason": null
+      },
+      "required_unknown": {
+        "numerator": 5,
+        "denominator": 5,
+        "value": 1.0,
+        "reason": null
+      },
+      "article_family_count": 90,
+      "family_macro_gold_recall": 0.9658458208458209,
+      "family_macro_all_required": 0.9322222222222223
+    },
+    "routed_flat16": {
+      "attempted": 149,
+      "failures": 1,
+      "max_evidence_units": 16,
+      "unique_ids": true,
+      "closed_relations": true,
+      "gold_unit_recall": {
+        "numerator": 223,
+        "denominator": 235,
+        "value": 0.948936170212766,
+        "reason": null
+      },
+      "all_required_recall": {
+        "numerator": 134,
+        "denominator": 144,
+        "value": 0.9305555555555556,
+        "reason": null
+      },
+      "date_validity": {
+        "numerator": 2288,
+        "denominator": 2288,
+        "value": 1.0,
+        "reason": null
+      },
+      "required_unknown": {
+        "numerator": 5,
+        "denominator": 5,
+        "value": 1.0,
+        "reason": null
+      },
+      "article_family_count": 90,
+      "family_macro_gold_recall": 0.9658539608539608,
+      "family_macro_all_required": 0.9377777777777778
+    },
+    "plain_flat16": {
+      "attempted": 149,
+      "failures": 1,
+      "max_evidence_units": 16,
+      "unique_ids": true,
+      "closed_relations": true,
+      "gold_unit_recall": {
+        "numerator": 213,
+        "denominator": 235,
+        "value": 0.9063829787234042,
+        "reason": null
+      },
+      "all_required_recall": {
+        "numerator": 125,
+        "denominator": 144,
+        "value": 0.8680555555555556,
+        "reason": null
+      },
+      "date_validity": {
+        "numerator": 2288,
+        "denominator": 2288,
+        "value": 1.0,
+        "reason": null
+      },
+      "required_unknown": {
+        "numerator": 5,
+        "denominator": 5,
+        "value": 1.0,
+        "reason": null
+      },
+      "article_family_count": 90,
+      "family_macro_gold_recall": 0.9291193066193066,
+      "family_macro_all_required": 0.8711111111111112
+    },
+    "v1_graph16": {
+      "attempted": 149,
+      "failures": 1,
+      "max_evidence_units": 16,
+      "unique_ids": true,
+      "closed_relations": true,
+      "gold_unit_recall": {
+        "numerator": 190,
+        "denominator": 235,
+        "value": 0.8085106382978723,
+        "reason": null
+      },
+      "all_required_recall": {
+        "numerator": 106,
+        "denominator": 144,
+        "value": 0.7361111111111112,
+        "reason": null
+      },
+      "date_validity": {
+        "numerator": 1257,
+        "denominator": 1257,
+        "value": 1.0,
+        "reason": null
+      },
+      "required_unknown": {
+        "numerator": 5,
+        "denominator": 5,
+        "value": 1.0,
+        "reason": null
+      },
+      "article_family_count": 90,
+      "family_macro_gold_recall": 0.8275700688200688,
+      "family_macro_all_required": 0.7151851851851851
+    }
+  },
+  "report_sha256": {
+    "results/directed-fresh.json": "5575642a3601b59607fd0bd55c4fe46d32c7633143e3ba1af442cbae118e9af7",
+    "results/directed-fresh-replay.json": "4364d0982257e8a21f2c7fbbe1277531372ac9e1263c4ed358c0d80a77cfb2b6",
+    "results/directed-numeric-audit.json": "e15f45784efc622ee52badda4f22312f84481bcd3bdfd4986771a1f56ba842b7"
+  }
+}

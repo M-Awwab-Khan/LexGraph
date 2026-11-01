@@ -7,7 +7,7 @@ The offline evaluation harness is implemented; a QA application remains to build
 Read [handoff](HANDOFF_LexGraphPK.md), [constitution](constitution.md),
 [decisions](docs/decisions.md) and [actual spike findings](spikes/history-reconstruction.md).
 
-## Current state — 2026-10-13
+## Current state — 2026-10-14
 
 Shell downloads work. Git is initialized and the initial scaffold is committed.
 152 original source snapshots are retained locally with SHA-256 and provenance,
@@ -120,7 +120,7 @@ structural/date limitations. [Sequential retry results](results/flat-baseline-se
 record the separately owner-approved flat baseline follow-up (81.4% accuracy;
 control 11.6%), without replacing the first-run results above. No graph-generated
 answer comparison has run. Spec 005 retrieval is now implemented and measured;
-Spec 006 has not started.
+Spec 006 implementation and development calibration are in progress.
 
 
 ## Retrieve graph evidence
@@ -146,3 +146,28 @@ source excerpts across 80 articles and 168 new held-out/41 development questions
 The owner approved both review packs, and the [expanded comparison](docs/expanded-retrieval-results.md)
 is complete. Graph leads at budgets 4/8; flat leads at the primary budget 16
 (97.2% recall versus graph's 89.9%). The original benchmark remains unchanged.
+
+The [Spec 005 directed-retrieval follow-up](docs/directed-retrieval.md) now handles
+named targets and fills disconnected context from vector search. On a separately
+approved fresh panel, primary-budget recall is **95.7% directed**, **94.9% routed
+flat**, **90.6% plain flat**, and **80.9% graph v1**. Those frozen scores retain
+one evaluation-only numeric-order failure; its independent zero-call diagnosis
+is reported separately. See [fresh results](docs/directed-fresh-results.md).
+Generation and citation-support verification remain Spec 006 work.
+
+The [complete benchmark comparison](docs/benchmark-comparison.md) collects all
+answer/retrieval panels, budgets, development candidates and conditional audits,
+with exact fractions and source-file hashes. Different panels remain separate.
+
+## Generate and verify cited answers
+
+[Spec 006 generation and verifier](docs/citation-generation.md) adds canonical
+claim citations, deterministic ID/date/source checks and separate semantic support
+assessment. Only passed claims become answer prose; rejected claims retain visible
+flags. New answer benchmarks require development calibration and human judgment
+review. Existing retrieval/baseline scores remain unchanged.
+
+```sh
+.venv/bin/python -m src.generation "What does Article 10A provide?" --as-of 2025-11-21
+.venv/bin/python scripts/run_generation_evaluation.py --split dev
+```

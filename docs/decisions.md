@@ -346,7 +346,7 @@ Expanded retrieval attempted 209 cases (168 test/41 dev) with zero query failure
 Primary held-out graph16 recall is 257/286 (89.9%), flat16 278/286 (97.2%);
 all-required coverage is 131/158 versus 150/158. Graph leads at smaller predefined
 budgets: graph4 86.7% versus flat4 47.6%; graph8 88.1% versus flat8 72.7%.
-At16 reference recall is 42/42 versus 41/42, lookup 93/94 for both, and broad
+At 16 reference recall is 42/42 versus 41/42, lookup 93/94 for both, and broad
 multi-provision recall 122/150 versus 144/150. All 29 graph gold-unit misses were
 outside the visited two-hop neighborhood; neither budget nor node cap caused
 them. Do not describe this as overall superiority or generated-answer accuracy.
@@ -356,3 +356,54 @@ with zero model calls and unchanged database fingerprints. A document read
 timeout was explicitly resumed; a strict unused-tail numeric check was corrected
 after 31 dev cases and before any held-out scoring, with no retrieval change.
 No held-out-driven traversal/ranking tuning or Spec 006 work is included.
+
+## ADR 034 — Directed retrieval and dev-only selection (2026-10-14)
+
+The owner authorized a small Spec 005 follow-up before generation. Add v2 source
+modules; keep every frozen legacy source/result unchanged. Resolve explicit dated
+targets to independent reviewed versions, retain unknown/partial coverage, follow
+reviewed links when requested, and fill disconnected context from vector ranking.
+Compare a routed-flat control with identical parsing to isolate routing effects.
+Dev-only calibration uses 41 approved cases, zero provider calls and zero held-out
+queries. Choose reference-first by the predefined dev macro metrics/tie break.
+At 16 both v2 and routed-flat cover 71/71 units and 41/41 cases. Freeze in 48d8978
+before fresh question authoring; do not label direct lookup as graph superiority.
+
+## ADR 035 — Fresh approval and preserved numeric-validation limitation (2026-10-14)
+
+Author 100 unverified source units from 90 previously unused article families,
+25 reference mappings and 149 fresh questions after the retrieval freeze. Stop
+ambiguous Article 185. The owner explicitly approved both packs, point dates and
+all mappings including one flagged local resolution. Record exact hashes and
+actual approval origin per unit in a separate joint projection; store its 259-unit
+index in lexgraph_pk_directed_v2, reusing 134 document vectors and embedding 125 new
+ones. Freeze the confirmation runner in c21d5a9 before calls. All 144 covered query
+requests succeed; five out-of-point cases use no provider. The frozen harness
+rejects one near-tied rank-order comparison (fresh/048) and counts it as a failure
+for every system. Keep that first report and its matching zero-call replay.
+Separately audit unchanged native/reference retrieval on the saved vector:
+selected evidence sets and all deterministic metrics match across 12 system/budget
+outputs. The production CLI returns its gold evidence successfully. This is a
+post-run validation diagnosis, not a new blind benchmark or ranking change.
+Primary first-run recall: v2 225/235, routed-flat 223/235, plain-flat 213/235,
+v1 190/235. Four source-only reference cases show 15/15 versus 11/15 routed and 9/15
+plain. Report this small graph-specific sample and residual unnamed-query losses;
+do not claim answer accuracy. Both older stores, source freezes and gold/results
+are preserved. All 152 regression checks pass; no Spec 006 work is included.
+
+## ADR 036 — Claim-only generation, fail-closed verification and fair controls (2026-10-14)
+
+Owner authorized Spec 006. Keep frozen retrieval, gold and prior benchmark outputs
+unchanged. Generate atomic claims with canonical evidence IDs and render prose
+in code so an uncited free summary cannot bypass verification. Check ID membership,
+review/date/content integrity and relation source closure deterministically, then
+assess support with a separate gold-free model call. Withhold unsupported/uncertain
+claims while retaining their text and flags for UI/review. A separate blinded gold
+judge measures released and candidate answers; report precision and completeness
+separately. Same-model generation/support/judging has correlated-error limitations.
+Compare directed/routed/plain flat with identical generation/verifier/budget and
+corpus; historical graph/flat is a separate panel. Calibration selection before
+calls: all seven original dev plus deterministic type-stratified seven expanded
+cases (3 lookup, 2 multi-provision, 2 reference). New held-out answer calls wait
+for owner review of these actual calibration outputs. No new legal/gold approval
+or Spec 007 work is needed for implementation.
