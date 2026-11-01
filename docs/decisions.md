@@ -309,3 +309,50 @@ four gold abstention cases; original/019 can retrieve unrelated evidence despite
 requested unverified wording. Future generation must test semantic support and
 abstain, not equate nonempty retrieval with answerability. Preserve every original
 baseline/gold/split and label these scores as retrieval-only, not answer accuracy.
+
+## ADR 031 — Expand source coverage before generation (2026-10-13)
+
+The owner selected expansion of reviewed corpus and new test families before
+Spec 006. Prepare a separate versioned edition-point panel: 120 unverified
+excerpts across 80 articles, 14 proposed references and 168 held-out/41 dev
+questions, grouped into disjoint article families. Source date comes from the
+pinned primary PDF preface (21 November 2025), not acquisition time; point coverage
+does not establish commencement or operational force. Stop extraction for
+ambiguous Articles 59/89. Five local-reference gold cases need explicit review.
+Require new hash-bound corpus and gold approval before loading/embedding/scoring.
+Compare equal unique-evidence budgets 4/8/16 (primary16), preserve legacy results
+and graph defaults, and report template/family dependence and any losses. Larger
+question counts and larger corpus do not constitute a graph superiority claim.
+
+## ADR 032 — Approve and isolate the expanded retrieval panel (2026-10-14)
+
+The owner replied "yes aproved" to the concrete corpus/gold review request,
+including the proposed edition-point dates, 14 reference mappings and five flagged
+local-reference cases. Record exact pack/corpus/gold hashes in the new owner
+ledger; preserve the signed candidate artifacts unchanged and create a separate
+reviewed projection. The frozen legacy index caps ranking at 100 chunks, so add
+a versioned exact-ranking adapter supporting this 134-unit corpus. Keep the
+three-seed/two-hop/64-node expansion code unchanged. Store the new index in
+lexgraph_pk_expanded_v1 and use a validated projected graph snapshot; never replace
+the accepted legacy graph/database/index. Freeze implementation in bcd0ac0 before
+expanded model calls. Sequential document/query calls have one HTTP attempt and
+checksum caches; all query failures remain in every system's denominator.
+Docker Desktop was inactive on resume and was restarted with only the project
+container before acquisition of any expanded vectors.
+
+## ADR 033 — Preserve budget trade-offs and traversal misses (2026-10-14)
+
+Expanded retrieval attempted 209 cases (168 test/41 dev) with zero query failures.
+Primary held-out graph16 recall is 257/286 (89.9%), flat16 278/286 (97.2%);
+all-required coverage is 131/158 versus 150/158. Graph leads at smaller predefined
+budgets: graph4 86.7% versus flat4 47.6%; graph8 88.1% versus flat8 72.7%.
+At16 reference recall is 42/42 versus 41/42, lookup 93/94 for both, and broad
+multi-provision recall 122/150 versus 144/150. All 29 graph gold-unit misses were
+outside the visited two-hop neighborhood; neither budget nor node cap caused
+them. Do not describe this as overall superiority or generated-answer accuracy.
+Preserve 1 win/22 losses/135 ties at primary budget, family macro scores and the
+unchanged original historical panel. Cached replay matches the live logical hash
+with zero model calls and unchanged database fingerprints. A document read
+timeout was explicitly resumed; a strict unused-tail numeric check was corrected
+after 31 dev cases and before any held-out scoring, with no retrieval change.
+No held-out-driven traversal/ranking tuning or Spec 006 work is included.

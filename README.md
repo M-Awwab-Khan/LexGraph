@@ -140,3 +140,9 @@ on this small corpus. All live attempts succeeded, all selected units were dated
 correctly, and cached replay used zero model calls. These are retrieval scores;
 answer generation/semantic verification remain Spec 006 work. See the workflow
 for the two incomplete cases and the nonempty-but-unanswerable dev case.
+
+An [expanded evaluation draft](docs/expanded-evaluation.md) adds 120 proposed
+source excerpts across 80 articles and 168 new held-out/41 development questions.
+The owner approved both review packs, and the [expanded comparison](docs/expanded-retrieval-results.md)
+is complete. Graph leads at budgets 4/8; flat leads at the primary budget 16
+(97.2% recall versus graph's 89.9%). The original benchmark remains unchanged.

@@ -1,0 +1,19 @@
+{
+  "status": "partial development run preserved; no held-out scoring",
+  "run_directory": "results/runs/expanded-retrieval-20261014T010338Z-d5a2a667",
+  "completed_dev_cases": 31,
+  "heldout_cases": 0,
+  "query_embedding_calls": 31,
+  "failure": {
+    "id": "expanded/042",
+    "exception_type": "ValueError",
+    "cause": "Strict full-rank parity; positions 76/77 swapped below every selected flat budget"
+  },
+  "maximum_observed_distance_error": 2.8419793640654945e-07,
+  "correction": "Keep exact selected top16 order and exact graph expansion; allow only numerically tied unused tail swaps and distance errors <=1e-6",
+  "retrieval_behavior_changed": false,
+  "settings_changed": false,
+  "old_implementation": "docs/expanded-implementation-v1.json",
+  "new_implementation": "docs/expanded-implementation.json",
+  "source_documentation": "https://github.com/pgvector/pgvector#vector-type"
+}

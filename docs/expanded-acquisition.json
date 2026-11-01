@@ -1,0 +1,31 @@
+{
+  "kind": "Expanded document acquisition attempt audit, separate from query scoring",
+  "recorded_at": "2026-10-14T01:02:38.956452+00:00",
+  "attempts": [
+    {
+      "attempt": "initial acquisition",
+      "successful_documents": 120,
+      "provider_attempts": 121,
+      "failed_document_position": 121,
+      "failure": {
+        "exception_type": "httpx.ReadTimeout",
+        "http_status": null
+      },
+      "question_evaluations": 0,
+      "action": "Preserve 120 cached successful vectors; explicit sequential resume of missing documents"
+    },
+    {
+      "attempt": "explicit sequential resume",
+      "successful_documents": 14,
+      "provider_attempts": 14,
+      "failures": 0,
+      "reused_cached_documents": 120
+    }
+  ],
+  "status": "complete",
+  "first_startup_issue": "Docker Desktop inactive; restarted service and project container before model calls",
+  "total_successful_documents": 134,
+  "total_document_provider_attempts": 135,
+  "total_document_failures": 1,
+  "failed_attempts_preserved": true
+}
