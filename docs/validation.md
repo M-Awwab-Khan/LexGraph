@@ -202,3 +202,26 @@ Hosted CI not run. Constitution mirror and whitespace checks pass.
 See docs/graph-query.md and docs/graph-query-acceptance.json for API semantics
 and limits. These are deterministic fact/query checks, not generated-answer
 benchmark accuracy. Spec 005 has not started.
+
+## Spec 005 — date-aware graph retrieval (2026-10-13)
+
+Contract/defaults frozen in cadd30c; implementation 60eda8e before live results.
+25/25 frozen date cases and 4/4 approved seed closures passed. Full offline
+regressions: 152 passed in 16.57s; DB regressions: 14 passed in 49.11s; CI
+selection: 116 passed, 8 local-source cases deselected in 0.57s. Synthetic smoke
+logical hash unchanged (11 fixtures, including intentional timeout).
+
+All 50 originals attempted, seven dev/43 held-out; 47 live sequential embeddings
+with 3-second pauses, one HTTP attempt each, zero provider failures; three global
+coverage skips. No generation/judge call. Live/reference rank and expansion
+parity passed for 47 queries and five stored-vector date checks. All 14 graph/
+baseline fingerprints unchanged. Cached replay made zero provider attempts and
+matched logical hash `2324bcfcc6134622c0bd33e9b77a59901d5c0ca809627e4f6409483c0dbecfd4`.
+
+Held-out required-unit recall: graph 69/71, flat16 71/71, seed-only 57/71. All
+graph units date-valid; relation support closed. Graph does not beat flat16.
+Misses original/025 and original/031 remain; dev original/019 has unrelated
+evidence rather than no-evidence status. These are retrieval metrics, not
+correct-answer/abstention judgments. Original gold/split and baseline files
+unchanged; no held-out tuning. Source/code/contract hashes and whitespace/
+constitution-mirror checks pass. Hosted CI not executed. Spec 006 not started.

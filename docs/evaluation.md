@@ -143,4 +143,4 @@ model quality. Eleven fixtures exercise correct/partial/incorrect/unsupported,
 wrong-date/fabricated/unsupplied/missing citations, abstention/refusal and an
 intentional timeout. Repeat runs match logically. [Acceptance metadata](evaluation-acceptance.json)
 records the original SC-001–006 offline checks and subsequent live review completion.
-[Spec 003 acceptance](flat-baseline-acceptance.json) records the completed baseline and human-review gates. [Spec 004 deterministic graph queries](graph-query.md) are accepted. Spec 005 has not started.
+[Spec 003 acceptance](flat-baseline-acceptance.json) records the completed baseline and human-review gates. [Spec 004 deterministic graph queries](graph-query.md) are accepted. [Spec 005 retrieval-only measurements](graph-retrieval.md) are complete. Spec 006 has not started.

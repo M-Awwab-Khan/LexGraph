@@ -104,4 +104,5 @@ run is not claimed. Original gold/split and baseline results remain unchanged.
 
 Only the existing 25 reviewed A/B versions and 12 reviewed relations are legal
 answer evidence. Tier U/C wording is excluded throughout. Broader historical
-coverage, currentness certification, source publication and Spec 005 remain open.
+coverage, currentness certification and source publication remain open.
+[Spec 005 graph retrieval](graph-retrieval.md) is now complete; Spec 006 remains unstarted.

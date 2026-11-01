@@ -275,3 +275,37 @@ annotations, not as-known-at-time reconstruction or operational legal force.
 Source operations expose IDs/targets/locators/hashes; their raw transcriptions,
 including scanned passages, are not promoted to reviewed wording. No new gold,
 source acquisition, verification scope or model-backed performance claim follows.
+
+## ADR 028 — Reuse frozen vectors and measure graph expansion separately (2026-10-13)
+
+The owner authorized Spec 005. Freeze defaults and 25 date/four closure expectations
+in cadd30c, then implementation in 60eda8e before live outputs. Reuse the 37-unit
+accepted index, excluding relation documents from provision entry ranking. Select
+three seeds, traverse up to two hops/64 nodes, and atomically close relation
+support within 16 unique units. Parent/child and reverse relation traversal are
+navigation, not new legal assertions. Preserve canonical direction/qualification,
+absence and independent clause coverage. Amendment/structure metadata is noncitation
+context. Query embeddings use one HTTP attempt, sequential pacing and a checksum
+cache; no generation/judge calls or database writes occur.
+
+## ADR 029 — Ambiguous years are not guessed legal dates (2026-10-13)
+
+Full ISO/calendar dates and explicit as_of resolve directly. Before/after uses
+sourced amended-text effect; assent requires explicit wording. Retrospective
+23rd effect remains distinct from assent/knowledge-at-time. Year/range/conflicting
+phrases default to UTC today with warnings and candidate range under the handoff.
+Unsourced amendment or unsupported relative date returns needs_clarification
+without a model call. No natural-language model/date hallucination is introduced.
+
+## ADR 030 — Preserve retrieval deficits rather than tune held-out cases (2026-10-13)
+
+All 50 original cases attempted, 47 actual query embeddings and three local date
+coverage skips; zero failures. Held-out gold-unit recall: graph 69/71, flat16 71/71,
+seed-only 57/71. Graph does not beat full flat retrieval; at most 14 active units
+fit the flat budget. Expansion diagnostic is not equal-final-budget superiority.
+Graph misses the absent proviso in original/025 and 2025 clause 1 in original/031;
+no depth/ranking/gold tuning follows. Global no-evidence handling catches three of
+four gold abstention cases; original/019 can retrieve unrelated evidence despite
+requested unverified wording. Future generation must test semantic support and
+abstain, not equate nonempty retrieval with answerability. Preserve every original
+baseline/gold/split and label these scores as retrieval-only, not answer accuracy.

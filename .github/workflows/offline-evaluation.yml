@@ -11,5 +11,5 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install -r requirements-eval.txt
-      - run: python -m pytest tests/test_evaluation.py tests/test_baseline.py tests/test_graph_queries.py -m 'not local_sources' -q
+      - run: python -m pytest tests/test_evaluation.py tests/test_baseline.py tests/test_graph_queries.py tests/test_retrieval.py -m 'not local_sources' -q
       - run: python -m eval.harness.smoke

@@ -29,3 +29,6 @@ results/runs/
 
 # Baseline corpus/vectors contain source-derived text.
 data/processed/baseline/
+
+# Query embeddings, retrieval evidence and local replay artifacts.
+data/processed/retrieval/

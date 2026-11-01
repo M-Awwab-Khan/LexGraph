@@ -1,0 +1,348 @@
+{
+  "version": "retrieval-contract-v1",
+  "graph_bundle_sha256": "307f55af06865dff11ea777080bba710230aff1cefa51df3a7ffb0b30c6aa0f6",
+  "config": {
+    "entry_k": 3,
+    "max_hops": 2,
+    "evidence_budget": 16,
+    "node_limit": 64
+  },
+  "date_cases": [
+    {
+      "id": "date/001",
+      "question": "What applies as of 2017-01-07?",
+      "as_of": null,
+      "today": "2026-10-13",
+      "expected": {
+        "as_of": "2017-01-07",
+        "assumed_date": false,
+        "resolution": "calendar-date"
+      }
+    },
+    {
+      "id": "date/002",
+      "question": "What applied on 7 January 2017?",
+      "as_of": null,
+      "today": "2026-10-13",
+      "expected": {
+        "as_of": "2017-01-07",
+        "assumed_date": false,
+        "resolution": "calendar-date"
+      }
+    },
+    {
+      "id": "date/003",
+      "question": "What applied on January 7, 2017?",
+      "as_of": null,
+      "today": "2026-10-13",
+      "expected": {
+        "as_of": "2017-01-07",
+        "assumed_date": false,
+        "resolution": "calendar-date"
+      }
+    },
+    {
+      "id": "date/004",
+      "question": "What was the wording before the 18th Amendment?",
+      "as_of": null,
+      "today": "2026-10-13",
+      "expected": {
+        "as_of": "2010-04-18",
+        "assumed_date": false,
+        "resolution": "amendment-effect"
+      }
+    },
+    {
+      "id": "date/005",
+      "question": "What was the wording after the 18th Amendment?",
+      "as_of": null,
+      "today": "2026-10-13",
+      "expected": {
+        "as_of": "2010-04-19",
+        "assumed_date": false,
+        "resolution": "amendment-effect"
+      }
+    },
+    {
+      "id": "date/006",
+      "question": "What was the wording before the 19th Amendment?",
+      "as_of": null,
+      "today": "2026-10-13",
+      "expected": {
+        "as_of": "2010-12-31",
+        "assumed_date": false,
+        "resolution": "amendment-effect"
+      }
+    },
+    {
+      "id": "date/007",
+      "question": "What was the wording after the 19th Amendment?",
+      "as_of": null,
+      "today": "2026-10-13",
+      "expected": {
+        "as_of": "2011-01-01",
+        "assumed_date": false,
+        "resolution": "amendment-effect"
+      }
+    },
+    {
+      "id": "date/008",
+      "question": "What was the wording before the 21th Amendment?",
+      "as_of": null,
+      "today": "2026-10-13",
+      "expected": {
+        "as_of": "2015-01-06",
+        "assumed_date": false,
+        "resolution": "amendment-effect"
+      }
+    },
+    {
+      "id": "date/009",
+      "question": "What was the wording after the 21th Amendment?",
+      "as_of": null,
+      "today": "2026-10-13",
+      "expected": {
+        "as_of": "2015-01-07",
+        "assumed_date": false,
+        "resolution": "amendment-effect"
+      }
+    },
+    {
+      "id": "date/010",
+      "question": "What was the wording before the 23th Amendment?",
+      "as_of": null,
+      "today": "2026-10-13",
+      "expected": {
+        "as_of": "2017-01-06",
+        "assumed_date": false,
+        "resolution": "amendment-effect"
+      }
+    },
+    {
+      "id": "date/011",
+      "question": "What was the wording after the 23th Amendment?",
+      "as_of": null,
+      "today": "2026-10-13",
+      "expected": {
+        "as_of": "2017-01-07",
+        "assumed_date": false,
+        "resolution": "amendment-effect"
+      }
+    },
+    {
+      "id": "date/012",
+      "question": "What was the wording before the 27th Amendment?",
+      "as_of": null,
+      "today": "2026-10-13",
+      "expected": {
+        "as_of": "2025-11-12",
+        "assumed_date": false,
+        "resolution": "amendment-effect"
+      }
+    },
+    {
+      "id": "date/013",
+      "question": "What was the wording after the 27th Amendment?",
+      "as_of": null,
+      "today": "2026-10-13",
+      "expected": {
+        "as_of": "2025-11-13",
+        "assumed_date": false,
+        "resolution": "amendment-effect"
+      }
+    },
+    {
+      "id": "date/014",
+      "question": "Before the eighteenth Amendment?",
+      "as_of": null,
+      "today": "2026-10-13",
+      "expected": {
+        "as_of": "2010-04-18",
+        "assumed_date": false,
+        "resolution": "amendment-effect"
+      }
+    },
+    {
+      "id": "date/015",
+      "question": "After the twenty-third Amendment?",
+      "as_of": null,
+      "today": "2026-10-13",
+      "expected": {
+        "as_of": "2017-01-07",
+        "assumed_date": false,
+        "resolution": "amendment-effect"
+      }
+    },
+    {
+      "id": "date/016",
+      "question": "Before the 23rd Amendment assent?",
+      "as_of": null,
+      "today": "2026-10-13",
+      "expected": {
+        "as_of": "2017-03-29",
+        "assumed_date": false,
+        "resolution": "amendment-assent"
+      }
+    },
+    {
+      "id": "date/017",
+      "question": "What applies currently?",
+      "as_of": null,
+      "today": "2026-10-13",
+      "expected": {
+        "as_of": "2026-10-13",
+        "assumed_date": false,
+        "resolution": "current"
+      }
+    },
+    {
+      "id": "date/018",
+      "question": "What applies today?",
+      "as_of": null,
+      "today": "2026-10-13",
+      "expected": {
+        "as_of": "2026-10-13",
+        "assumed_date": false,
+        "resolution": "current"
+      }
+    },
+    {
+      "id": "date/019",
+      "question": "What is the wording?",
+      "as_of": null,
+      "today": "2026-10-13",
+      "expected": {
+        "as_of": "2026-10-13",
+        "assumed_date": true,
+        "resolution": "default-today"
+      }
+    },
+    {
+      "id": "date/020",
+      "question": "What applied in 2015?",
+      "as_of": null,
+      "today": "2026-10-13",
+      "expected": {
+        "as_of": "2026-10-13",
+        "assumed_date": true,
+        "resolution": "ambiguous-today"
+      }
+    },
+    {
+      "id": "date/021",
+      "question": "What applied between 2015 and 2017?",
+      "as_of": null,
+      "today": "2026-10-13",
+      "expected": {
+        "as_of": "2026-10-13",
+        "assumed_date": true,
+        "resolution": "ambiguous-today"
+      }
+    },
+    {
+      "id": "date/022",
+      "question": "Compare 2015-01-07 and 2019-01-07.",
+      "as_of": null,
+      "today": "2026-10-13",
+      "expected": {
+        "as_of": "2026-10-13",
+        "assumed_date": true,
+        "resolution": "ambiguous-today"
+      }
+    },
+    {
+      "id": "date/023",
+      "question": "Before the 99th Amendment?",
+      "as_of": null,
+      "today": "2026-10-13",
+      "expected": {
+        "as_of": "2026-10-13",
+        "assumed_date": true,
+        "resolution": "unsupported-today"
+      }
+    },
+    {
+      "id": "date/024",
+      "question": "What applied yesterday?",
+      "as_of": null,
+      "today": "2026-10-13",
+      "expected": {
+        "as_of": "2026-10-13",
+        "assumed_date": true,
+        "resolution": "unsupported-today"
+      }
+    },
+    {
+      "id": "date/025",
+      "question": "As of 2019-01-07?",
+      "as_of": "2017-01-07",
+      "today": "2026-10-13",
+      "expected": {
+        "as_of": "2017-01-07",
+        "assumed_date": false,
+        "resolution": "explicit"
+      }
+    }
+  ],
+  "closure_cases": [
+    {
+      "id": "closure/001",
+      "seed_version_ids": [
+        "article/175/clause/3/proviso/version/2015-01-06/5ad38304b535c298/B"
+      ],
+      "as_of": "2015-01-06",
+      "expected_evidence_ids": [
+        "article/175/clause/3/proviso/version/2015-01-06/5ad38304b535c298/B"
+      ]
+    },
+    {
+      "id": "closure/002",
+      "seed_version_ids": [
+        "article/175/clause/3/proviso/version/2015-01-07/386aa962db81184a/B"
+      ],
+      "as_of": "2015-01-07",
+      "expected_evidence_ids": [
+        "article/175/clause/3/proviso/version/2015-01-07/386aa962db81184a/B",
+        "exempts/schedule/1/part/I/subpart/III/entry/6/version/2015-01-07/d1bf7dea396e2ca1/B",
+        "exempts/schedule/1/part/I/subpart/III/entry/7/version/2015-01-07/91d6c5742d1d1b80/B",
+        "exempts/schedule/1/part/I/subpart/III/entry/8/version/2015-01-07/45dc90d1208a0a7e/B",
+        "exempts/schedule/1/part/I/subpart/III/entry/9/version/2015-01-07/ba536b6bb894d817/B",
+        "refers-to/schedule/1/part/I/subpart/III/entry/6/version/2015-01-07/d1bf7dea396e2ca1/B",
+        "refers-to/schedule/1/part/I/subpart/III/entry/7/version/2015-01-07/91d6c5742d1d1b80/B",
+        "refers-to/schedule/1/part/I/subpart/III/entry/8/version/2015-01-07/45dc90d1208a0a7e/B",
+        "refers-to/schedule/1/part/I/subpart/III/entry/9/version/2015-01-07/ba536b6bb894d817/B",
+        "schedule/1/part/I/subpart/III/entry/6/version/2015-01-07/d1bf7dea396e2ca1/B",
+        "schedule/1/part/I/subpart/III/entry/7/version/2015-01-07/91d6c5742d1d1b80/B",
+        "schedule/1/part/I/subpart/III/entry/8/version/2015-01-07/45dc90d1208a0a7e/B",
+        "schedule/1/part/I/subpart/III/entry/9/version/2015-01-07/ba536b6bb894d817/B"
+      ]
+    },
+    {
+      "id": "closure/003",
+      "seed_version_ids": [
+        "article/175/clause/3/proviso/version/2017-01-07/e94c0d94b0591955/B"
+      ],
+      "as_of": "2017-01-07",
+      "expected_evidence_ids": [
+        "article/175/clause/3/proviso/version/2017-01-07/e94c0d94b0591955/B",
+        "exempts/schedule/1/part/I/subpart/III/entry/6/version/2017-01-07/d1bf7dea396e2ca1/B",
+        "exempts/schedule/1/part/I/subpart/III/entry/7/version/2017-01-07/f15caaec590e2da4/B",
+        "refers-to/schedule/1/part/I/subpart/III/entry/6/version/2017-01-07/d1bf7dea396e2ca1/B",
+        "refers-to/schedule/1/part/I/subpart/III/entry/7/version/2017-01-07/f15caaec590e2da4/B",
+        "schedule/1/part/I/subpart/III/entry/6/version/2017-01-07/d1bf7dea396e2ca1/B",
+        "schedule/1/part/I/subpart/III/entry/7/version/2017-01-07/f15caaec590e2da4/B"
+      ]
+    },
+    {
+      "id": "closure/004",
+      "seed_version_ids": [
+        "article/175/clause/3/proviso/version/2019-01-07/5ad38304b535c298/B"
+      ],
+      "as_of": "2019-01-07",
+      "expected_evidence_ids": [
+        "article/175/clause/3/proviso/version/2019-01-07/5ad38304b535c298/B"
+      ]
+    }
+  ],
+  "sha256": "45183e0f6962322f23e617df9ff5f2881077a3163017459ebeb4366306538ea0"
+}
